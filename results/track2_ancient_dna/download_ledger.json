@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "label": "AADR v66.p1 2M .ind",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/13994516",
+      "bytes": 1018119
+    },
+    {
+      "label": "AADR v66.p1 2M .anno",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/13994518",
+      "bytes": 13450350
+    },
+    {
+      "label": "UCSC hg38ToHg19.over.chain.gz",
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHg19.over.chain.gz",
+      "bytes": 1246411
+    },
+    {
+      "label": "HGDP GRCh38 targeted fetch (18 stretches)",
+      "url": "https://ngs.sanger.ac.uk/production/hgdp/hgdp_wgs.20190516/",
+      "bytes": 132186530
+    },
+    {
+      "label": "EVA archaic VCFs (Denisova, Vindija, AltaiNea) at 54 stretches",
+      "url": "https://cdna.eva.mpg.de/neandertal/Vindija/VCF/",
+      "bytes": 168209333
+    },
+    {
+      "label": "EVA archaic test probe (chr10)",
+      "url": "https://cdna.eva.mpg.de/neandertal/Vindija/VCF/Denisova/chr10_mq25_mapab100.vcf.gz",
+      "bytes": 1063534
+    },
+    {
+      "label": "AADR v66.p1 2M .snp binary-search intervals (54 stretches)",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/13994517",
+      "bytes": 1266365
+    },
+    {
+      "label": "AADR v66.p1 2M .geno targeted TGENO rows (135 individuals)",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/13994830",
+      "bytes": 72301680
+    },
+    {
+      "label": "UCSC hg19 sequence API for 24 CDS codon translations",
+      "url": "https://api.genome.ucsc.edu/getData/sequence",
+      "bytes": 3852
+    }
+  ],
+  "total_bytes": 390746174
+}

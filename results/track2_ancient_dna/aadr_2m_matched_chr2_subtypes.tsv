@@ -1,0 +1,3 @@
+stretch_id	chrom	pos38	pos19	strand_38to19	ref38	alt38	subtypeA_allele_19	subtypeB_allele_19	af_A	af_B	is_transversion	denisova_gt	vindija_gt	aadr_snp_idx	rsid	aadr_a1	aadr_a2	subA_is_a1
+34kb_afr10_ge50_chr2_129332000	2	128594461	129352035	+	A	G	A	G	0.0	1.0	False	GG	GG	237790	rs841310	A	G	True
+34kb_afr10_ge50_chr2_129332000	2	128603893	129361467	+	C	T	C	T	0.0	0.9286	False	CC	CC	237801	rs114819525	C	T	True

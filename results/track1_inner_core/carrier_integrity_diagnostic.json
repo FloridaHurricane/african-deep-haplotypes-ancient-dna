@@ -1,0 +1,1054 @@
+{
+ "per_stretch": [
+  {
+   "id": "34kb_afr08_ge65_chr7_88156000",
+   "n_hom": 2,
+   "min_frac_intact": 0.9915254237288136,
+   "carriers": [
+    {
+     "sample": "HGDP01094",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01032",
+     "pop": "San",
+     "frac_def_hom_deep": 0.9915254237288136,
+     "nondeep_edge_frac": 0.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr10_66426000",
+   "n_hom": 2,
+   "min_frac_intact": 0.9069767441860465,
+   "carriers": [
+    {
+     "sample": "HGDP00462",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.9069767441860465,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01415",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 0.9882352941176471,
+     "nondeep_edge_frac": 0.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr14_41646000",
+   "n_hom": 4,
+   "min_frac_intact": 0.9852941176470589,
+   "carriers": [
+    {
+     "sample": "HGDP01094",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00462",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.9852941176470589,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00920",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00478",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.9852941176470589,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr8_101694000",
+   "n_hom": 5,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP00459",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00905",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01415",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00461",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00928",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "20kb_afr10_ge42_chr13_111740000",
+   "n_hom": 4,
+   "min_frac_intact": 0.7358490566037735,
+   "carriers": [
+    {
+     "sample": "HGDP00918",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.7358490566037735,
+     "nondeep_edge_frac": 0.7857142857142857
+    },
+    {
+     "sample": "HGDP00984",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01090",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.7358490566037735,
+     "nondeep_edge_frac": 0.7857142857142857
+    },
+    {
+     "sample": "HGDP00456",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.7692307692307693,
+     "nondeep_edge_frac": 0.8333333333333334
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr11_60460000",
+   "n_hom": 4,
+   "min_frac_intact": 0.7083333333333334,
+   "carriers": [
+    {
+     "sample": "HGDP00475",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.7083333333333334,
+     "nondeep_edge_frac": 0.7142857142857143
+    },
+    {
+     "sample": "HGDP01202",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00917",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00906",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.9722222222222222,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr18_77966000",
+   "n_hom": 3,
+   "min_frac_intact": 0.958904109589041,
+   "carriers": [
+    {
+     "sample": "HGDP00452",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9726027397260274,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00464",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.958904109589041,
+     "nondeep_edge_frac": 0.6666666666666666
+    },
+    {
+     "sample": "HGDP00986",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9726027397260274,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr6_127044000",
+   "n_hom": 2,
+   "min_frac_intact": 0.8596491228070176,
+   "carriers": [
+    {
+     "sample": "HGDP00993",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 0.8596491228070176,
+     "nondeep_edge_frac": 0.5
+    },
+    {
+     "sample": "HGDP00474",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "20kb_afr10_ge42_chr12_29738000",
+   "n_hom": 3,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP01201",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01412",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00918",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr2_188818000",
+   "n_hom": 6,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP00944",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00908",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00929",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00941",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01286",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01414",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr8_122280000",
+   "n_hom": 4,
+   "min_frac_intact": 0.7090909090909091,
+   "carriers": [
+    {
+     "sample": "HGDP00479",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.7142857142857143,
+     "nondeep_edge_frac": 0.6875
+    },
+    {
+     "sample": "HGDP00920",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00454",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.7090909090909091,
+     "nondeep_edge_frac": 0.6875
+    },
+    {
+     "sample": "HGDP01414",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr15_54534000",
+   "n_hom": 2,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP00912",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01034",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "20kb_afr10_ge42_chr13_105866000",
+   "n_hom": 2,
+   "min_frac_intact": 0.8888888888888888,
+   "carriers": [
+    {
+     "sample": "HGDP01414",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 0.8888888888888888,
+     "nondeep_edge_frac": 0.6
+    },
+    {
+     "sample": "HGDP00987",
+     "pop": "San",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr8_144574000",
+   "n_hom": 4,
+   "min_frac_intact": 0.8666666666666667,
+   "carriers": [
+    {
+     "sample": "HGDP00984",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00906",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.8666666666666667,
+     "nondeep_edge_frac": 0.3
+    },
+    {
+     "sample": "HGDP00476",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00932",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.88,
+     "nondeep_edge_frac": 0.3333333333333333
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr6_94378000",
+   "n_hom": 2,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP01029",
+     "pop": "San",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01417",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr3_164696000",
+   "n_hom": 6,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP01411",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00933",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00906",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01030",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01199",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00928",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "20kb_afr10_ge42_chr19_12778000",
+   "n_hom": 2,
+   "min_frac_intact": 0.85,
+   "carriers": [
+    {
+     "sample": "HGDP00918",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00449",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.85,
+     "nondeep_edge_frac": 0.8333333333333334
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "20kb_afr10_ge42_chr11_134122000",
+   "n_hom": 2,
+   "min_frac_intact": 1.0,
+   "carriers": [
+    {
+     "sample": "HGDP00904",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00942",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr10_115422000",
+   "n_hom": 12,
+   "min_frac_intact": 0.851063829787234,
+   "carriers": [
+    {
+     "sample": "HGDP00479",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.8958333333333334,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00471",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.875,
+     "nondeep_edge_frac": 0.8333333333333334
+    },
+    {
+     "sample": "HGDP01094",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.875,
+     "nondeep_edge_frac": 0.8333333333333334
+    },
+    {
+     "sample": "HGDP00458",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.8723404255319149,
+     "nondeep_edge_frac": 0.8333333333333334
+    },
+    {
+     "sample": "HGDP00463",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.875,
+     "nondeep_edge_frac": 0.8333333333333334
+    },
+    {
+     "sample": "HGDP00467",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.8541666666666666,
+     "nondeep_edge_frac": 0.8571428571428571
+    },
+    {
+     "sample": "HGDP01029",
+     "pop": "San",
+     "frac_def_hom_deep": 0.851063829787234,
+     "nondeep_edge_frac": 0.5714285714285714
+    },
+    {
+     "sample": "HGDP01415",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00984",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.875,
+     "nondeep_edge_frac": 0.8333333333333334
+    },
+    {
+     "sample": "HGDP01286",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.8958333333333334,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00474",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.8541666666666666,
+     "nondeep_edge_frac": 0.8571428571428571
+    },
+    {
+     "sample": "HGDP00982",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.875,
+     "nondeep_edge_frac": 0.8333333333333334
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr08_ge65_chr8_39868000",
+   "n_hom": 3,
+   "min_frac_intact": 0.84375,
+   "carriers": [
+    {
+     "sample": "HGDP00935",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.96875,
+     "nondeep_edge_frac": 0.0
+    },
+    {
+     "sample": "HGDP00994",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 0.84375,
+     "nondeep_edge_frac": 0.6
+    },
+    {
+     "sample": "HGDP00910",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr4_58564000",
+   "n_hom": 13,
+   "min_frac_intact": 0.9596774193548387,
+   "carriers": [
+    {
+     "sample": "HGDP01408",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00459",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01031",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00941",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01283",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00905",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00939",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.9609375,
+     "nondeep_edge_frac": 0.8
+    },
+    {
+     "sample": "HGDP01419",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00926",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.9596774193548387,
+     "nondeep_edge_frac": 0.8
+    },
+    {
+     "sample": "HGDP00460",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9921875,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01090",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9921875,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00917",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00912",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.9921259842519685,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr16_12306000",
+   "n_hom": 4,
+   "min_frac_intact": 0.7424242424242424,
+   "carriers": [
+    {
+     "sample": "HGDP00471",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.7424242424242424,
+     "nondeep_edge_frac": 0.6470588235294118
+    },
+    {
+     "sample": "HGDP00463",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.9545454545454546,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00936",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.7878787878787878,
+     "nondeep_edge_frac": 0.5714285714285714
+    },
+    {
+     "sample": "HGDP00474",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.9848484848484849,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr1_249160000",
+   "n_hom": 2,
+   "min_frac_intact": 0.974025974025974,
+   "carriers": [
+    {
+     "sample": "HGDP01405",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP01286",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.974025974025974,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr8_115920000",
+   "n_hom": 12,
+   "min_frac_intact": 0.7647058823529411,
+   "carriers": [
+    {
+     "sample": "HGDP00937",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.9705882352941176,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01406",
+     "pop": "BantuKenya",
+     "frac_def_hom_deep": 0.7647058823529411,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00907",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00911",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.7647058823529411,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00910",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.7647058823529411,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP00920",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.7647058823529411,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01090",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9705882352941176,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01032",
+     "pop": "San",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00932",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.9411764705882353,
+     "nondeep_edge_frac": 0.5
+    },
+    {
+     "sample": "HGDP00991",
+     "pop": "San",
+     "frac_def_hom_deep": 0.9411764705882353,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01034",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 0.9705882352941176,
+     "nondeep_edge_frac": 1.0
+    },
+    {
+     "sample": "HGDP01035",
+     "pop": "BantuSouthAfrica",
+     "frac_def_hom_deep": 0.7647058823529411,
+     "nondeep_edge_frac": 1.0
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr11_574000",
+   "n_hom": 3,
+   "min_frac_intact": 0.8309859154929577,
+   "carriers": [
+    {
+     "sample": "HGDP00475",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9295774647887324,
+     "nondeep_edge_frac": 0.4
+    },
+    {
+     "sample": "HGDP00910",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.8309859154929577,
+     "nondeep_edge_frac": 0.08333333333333333
+    },
+    {
+     "sample": "HGDP01032",
+     "pop": "San",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "20kb_afr10_ge42_chr4_21040000",
+   "n_hom": 4,
+   "min_frac_intact": 0.7192982456140351,
+   "carriers": [
+    {
+     "sample": "HGDP00907",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00910",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 1.0,
+     "nondeep_edge_frac": NaN
+    },
+    {
+     "sample": "HGDP00905",
+     "pop": "Mandenka",
+     "frac_def_hom_deep": 0.7192982456140351,
+     "nondeep_edge_frac": 0.6875
+    },
+    {
+     "sample": "HGDP00476",
+     "pop": "Mbuti",
+     "frac_def_hom_deep": 0.7719298245614035,
+     "nondeep_edge_frac": 0.7692307692307693
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  },
+  {
+   "id": "34kb_afr10_ge50_chr7_148796000",
+   "n_hom": 3,
+   "min_frac_intact": 0.9896907216494846,
+   "carriers": [
+    {
+     "sample": "HGDP00459",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9897959183673469,
+     "nondeep_edge_frac": 0.0
+    },
+    {
+     "sample": "HGDP00454",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9897959183673469,
+     "nondeep_edge_frac": 0.0
+    },
+    {
+     "sample": "HGDP00455",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.9896907216494846,
+     "nondeep_edge_frac": 0.0
+    }
+   ],
+   "all_intact_ge90": true,
+   "all_intact_ge95": true
+  },
+  {
+   "id": "34kb_afr10_ge50_chr18_63340000",
+   "n_hom": 2,
+   "min_frac_intact": 0.7246376811594203,
+   "carriers": [
+    {
+     "sample": "HGDP00464",
+     "pop": "Biaka",
+     "frac_def_hom_deep": 0.7246376811594203,
+     "nondeep_edge_frac": 0.7894736842105263
+    },
+    {
+     "sample": "HGDP00938",
+     "pop": "Yoruba",
+     "frac_def_hom_deep": 0.7536231884057971,
+     "nondeep_edge_frac": 0.8235294117647058
+    }
+   ],
+   "all_intact_ge90": false,
+   "all_intact_ge95": false
+  }
+ ],
+ "curves_intact_only": {
+  "intact_90": {
+   "n_stretches": 14,
+   "full": {
+    "median_pi_within_bp": 0.0003138679509010593,
+    "mean_pi_within_bp": 0.0003924188197953551,
+    "median_dxy_bp": 0.0032971638338392117,
+    "n": 14
+   },
+   "inner60": {
+    "median_pi_within_bp": 0.0002334825891619857,
+    "mean_pi_within_bp": 0.0003272685624016976,
+    "median_dxy_bp": 0.003586866066960237,
+    "n": 14
+   },
+   "inner40": {
+    "median_pi_within_bp": 0.00021209210385975016,
+    "mean_pi_within_bp": 0.0002845245461694327,
+    "median_dxy_bp": 0.0030249048853762065,
+    "n": 14
+   },
+   "inner30": {
+    "median_pi_within_bp": 0.00020876628537366745,
+    "mean_pi_within_bp": 0.00029491424083328904,
+    "median_dxy_bp": 0.0031627974225675905,
+    "n": 14
+   },
+   "inner20": {
+    "median_pi_within_bp": 0.0002260724731881703,
+    "mean_pi_within_bp": 0.00029105045706024257,
+    "median_dxy_bp": 0.0033915579059332858,
+    "n": 14
+   },
+   "central10kb": {
+    "median_pi_within_bp": 0.00021226440256045517,
+    "mean_pi_within_bp": 0.00029460557446853397,
+    "median_dxy_bp": 0.0030641543942423397,
+    "n": 14
+   }
+  },
+  "intact_95": {
+   "n_stretches": 13,
+   "full": {
+    "median_pi_within_bp": 0.000295349538165755,
+    "mean_pi_within_bp": 0.00036536699756435236,
+    "median_dxy_bp": 0.003215347889203731,
+    "n": 13
+   },
+   "inner60": {
+    "median_pi_within_bp": 0.00022202339700172507,
+    "mean_pi_within_bp": 0.00032841807258859824,
+    "median_dxy_bp": 0.0033320039069406433,
+    "n": 13
+   },
+   "inner40": {
+    "median_pi_within_bp": 0.0001843839670014347,
+    "mean_pi_within_bp": 0.00028208203465863286,
+    "median_dxy_bp": 0.003009879218020609,
+    "n": 13
+   },
+   "inner30": {
+    "median_pi_within_bp": 0.000196078431372549,
+    "mean_pi_within_bp": 0.0002861393647907329,
+    "median_dxy_bp": 0.0031165388324449856,
+    "n": 13
+   },
+   "inner20": {
+    "median_pi_within_bp": 0.00022058823529411765,
+    "mean_pi_within_bp": 0.0002956059998995021,
+    "median_dxy_bp": 0.003354710326447393,
+    "n": 13
+   },
+   "central10kb": {
+    "median_pi_within_bp": 0.0002,
+    "mean_pi_within_bp": 0.0002851487833007964,
+    "median_dxy_bp": 0.002966080065704201,
+    "n": 13
+   }
+  },
+  "excluded_lt90": [
+   "20kb_afr10_ge42_chr13_111740000",
+   "34kb_afr10_ge50_chr11_60460000",
+   "34kb_afr10_ge50_chr6_127044000",
+   "34kb_afr10_ge50_chr8_122280000",
+   "20kb_afr10_ge42_chr13_105866000",
+   "34kb_afr10_ge50_chr8_144574000",
+   "20kb_afr10_ge42_chr19_12778000",
+   "34kb_afr10_ge50_chr10_115422000",
+   "34kb_afr08_ge65_chr8_39868000",
+   "34kb_afr10_ge50_chr16_12306000",
+   "34kb_afr10_ge50_chr8_115920000",
+   "34kb_afr10_ge50_chr11_574000",
+   "20kb_afr10_ge42_chr4_21040000",
+   "34kb_afr10_ge50_chr18_63340000"
+  ]
+ }
+}

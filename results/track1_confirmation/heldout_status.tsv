@@ -1,0 +1,21 @@
+id	derive_ok	hom_pops	min_intact	n_def	n_het_carrier	n_hom_carrier_ge70	n_non_carrier
+34kb_afr10_ge50_chr5_99490000	True	Biaka,BantuSouthAfrica,Mandenka,Mandenka,Mandenka,San,Yoruba,San,Mandenka	0.8629032258064516	127	40	9	55
+34kb_afr10_ge50_chr14_24948000	False						
+34kb_afr10_ge50_chr11_127642000	True	Mandenka,Mandenka,Mandenka,Mandenka	1.0	56	32	4	68
+34kb_afr10_ge50_chr5_20462000	True	BantuKenya,Yoruba,Biaka,San,Mbuti	0.7017543859649122	57	54	5	36
+34kb_afr10_ge50_chr5_59596000	True	Mandenka,Mandenka,San,Mandenka,BantuSouthAfrica	0.8717948717948718	78	30	5	48
+34kb_afr10_ge50_chr12_132832000	True	Biaka,Biaka,Yoruba,Biaka,Yoruba,BantuKenya,BantuKenya,Biaka,San,Biaka	0.7631578947368421	38	47	10	42
+34kb_afr10_ge50_chr5_65330000	True	Yoruba,Biaka	0.9253731343283582	67	19	2	75
+34kb_afr10_ge50_chr5_98322000	False						
+34kb_afr10_ge50_chr19_50490000	True	Mandenka,Mandenka,Mbuti	0.9948186528497409	193	31	3	70
+34kb_afr10_ge50_chr13_94162000	True	Mandenka,Mandenka,Yoruba,Yoruba,Mandenka,BantuKenya	0.8888888888888888	37	23	6	75
+20kb_afr10_ge42_chr9_2716000	True	Biaka,BantuKenya,Biaka,San,Mbuti,San,San,San	0.723404255319149	47	38	8	55
+34kb_afr10_ge50_chr1_19066000	True	BantuSouthAfrica	1.0	81	24	1	71
+34kb_afr10_ge50_chr2_129332000	True	BantuKenya,Mbuti,Yoruba,Mandenka,Biaka,Yoruba,BantuSouthAfrica,Mbuti,Mbuti,Biaka,Mbuti,Biaka,Mbuti,Mbuti,BantuKenya,Mbuti	1.0	134	35	16	33
+20kb_afr10_ge42_chr12_78990000	True	BantuKenya,Mbuti,Mandenka	1.0	46	43	3	58
+20kb_afr10_ge42_chr1_101030000	True		nan	33	23	0	74
+20kb_afr10_ge42_chr16_77200000	True		nan	24	16	0	66
+34kb_afr10_ge50_chr1_64742000	False						
+34kb_afr10_ge50_chr2_41620000	False						
+34kb_afr08_ge65_chr16_83872000	True		nan	46	5	0	53
+20kb_afr10_ge42_chr5_57512000	True	Biaka,Yoruba,Biaka,Mbuti,Mbuti,Mbuti,Mandenka,BantuSouthAfrica,Mbuti	0.9607843137254902	51	39	9	43

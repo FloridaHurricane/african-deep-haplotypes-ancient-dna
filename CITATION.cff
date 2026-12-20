@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. All demographic interpretations are untested hypotheses."
+title: "Intra-Haplotype Diversity, Sub-Structure, and Ancient Sub-Saharan African Persistence of Deeply Diverged Pan-African Haplotypes"
+type: software
+authors:
+  - family-names: Taylor
+    given-names: Ryan
+    affiliation: Independent Researcher
+version: "1.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/FloridaHurricane/african-deep-haplotypes-ancient-dna"
+url: "https://github.com/FloridaHurricane/african-deep-haplotypes-ancient-dna"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - population genetics
+  - human evolution
+  - African ancestry
+  - ghost population
+  - haplotype diversity
+  - ancient DNA
+  - HGDP
+  - AADR
+references:
+  - type: article
+    title: "Deeply Diverged African Haplotypes Challenge Models of Ancestral Structure and Ghost Admixture"
+    authors:
+      - family-names: Taylor
+        given-names: Ryan
+    year: 2026
+    doi: 10.5281/zenodo.25414502
+  - type: article
+    title: "Archaic Demography and Pan-African Structure Shape Deeply Diverged African Haplotypes"
+    authors:
+      - family-names: Taylor
+        given-names: Ryan
+    year: 2026
+    doi: 10.5281/zenodo.25437678
+  - type: article
+    title: "Testing African Ghost-Population Introgression Against Weakly Structured Stems and Deep Mergers"
+    authors:
+      - family-names: Taylor
+        given-names: Ryan
+    year: 2026
+    doi: 10.5281/zenodo.25440377

@@ -1,0 +1,9552 @@
+{
+ "34kb_afr08_ge65_chr7_88156000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 120,
+  "s38": 88526685,
+  "e38": 88560685,
+  "ch": "7",
+  "carriers": {
+   "HGDP01094": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01032": {
+    "intact": 0.9915254237288136,
+    "het": 0.00847457627118644,
+    "pop": "San"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    6,
+    84
+   ],
+   "full_pi_within_bp": 0.0007476780185758514,
+   "full_dxy_bp": 0.005493875532772024,
+   "inner60_pi_within_bp": 0.0006862745098039216,
+   "inner60_dxy_bp": 0.005344954562408994,
+   "inner40_pi_within_bp": 0.0003780195463765443,
+   "inner40_dxy_bp": 0.004968267144596307,
+   "inner30_pi_within_bp": 0.0003026604832804491,
+   "inner30_dxy_bp": 0.004957197147800185,
+   "inner20_pi_within_bp": 0.00045446491849751943,
+   "inner20_dxy_bp": 0.005185647245156649,
+   "central10kb_pi_within_bp": 0.0003088607594936709,
+   "central10kb_dxy_bp": 0.00483510727210974
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    6,
+    84
+   ],
+   "full_pi_within_bp": 0.0007476780185758514,
+   "full_dxy_bp": 0.005493875532772024,
+   "inner60_pi_within_bp": 0.0006862745098039216,
+   "inner60_dxy_bp": 0.005344954562408994,
+   "inner40_pi_within_bp": 0.0003780195463765443,
+   "inner40_dxy_bp": 0.004968267144596307,
+   "inner30_pi_within_bp": 0.0003026604832804491,
+   "inner30_dxy_bp": 0.004957197147800185,
+   "inner20_pi_within_bp": 0.00045446491849751943,
+   "inner20_dxy_bp": 0.005185647245156649,
+   "central10kb_pi_within_bp": 0.0003088607594936709,
+   "central10kb_dxy_bp": 0.00483510727210974
+  }
+ },
+ "34kb_afr10_ge50_chr10_66426000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 86,
+  "s38": 64666243,
+  "e38": 64700243,
+  "ch": "10",
+  "carriers": {
+   "HGDP00462": {
+    "intact": 0.9069767441860465,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01415": {
+    "intact": 0.9882352941176471,
+    "het": 0.011764705882352941,
+    "pop": "BantuKenya"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    32,
+    61
+   ],
+   "full_pi_within_bp": 0.0007440925087983912,
+   "full_dxy_bp": 0.003378979778474693,
+   "inner60_pi_within_bp": 0.0003123249299719888,
+   "inner60_dxy_bp": 0.0039984527941904265,
+   "inner40_pi_within_bp": 0.00031627719580983076,
+   "inner40_dxy_bp": 0.004508729853343551,
+   "inner30_pi_within_bp": 0.0004089876293865185,
+   "inner30_dxy_bp": 0.004827921007055074,
+   "inner20_pi_within_bp": 0.00023182840014986886,
+   "inner20_dxy_bp": 0.005645139569673578,
+   "central10kb_pi_within_bp": 0.00041754385964912276,
+   "central10kb_dxy_bp": 0.004908762168696725
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    32,
+    61
+   ],
+   "full_pi_within_bp": 0.0007440925087983912,
+   "full_dxy_bp": 0.003378979778474693,
+   "inner60_pi_within_bp": 0.0003123249299719888,
+   "inner60_dxy_bp": 0.0039984527941904265,
+   "inner40_pi_within_bp": 0.00031627719580983076,
+   "inner40_dxy_bp": 0.004508729853343551,
+   "inner30_pi_within_bp": 0.0004089876293865185,
+   "inner30_dxy_bp": 0.004827921007055074,
+   "inner20_pi_within_bp": 0.00023182840014986886,
+   "inner20_dxy_bp": 0.005645139569673578,
+   "central10kb_pi_within_bp": 0.00041754385964912276,
+   "central10kb_dxy_bp": 0.004908762168696725
+  }
+ },
+ "34kb_afr10_ge50_chr14_41646000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 68,
+  "s38": 41176797,
+  "e38": 41210797,
+  "ch": "14",
+  "carriers": {
+   "HGDP01094": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00462": {
+    "intact": 0.9852941176470589,
+    "het": 0.014705882352941176,
+    "pop": "Mbuti"
+   },
+   "HGDP00920": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00478": {
+    "intact": 0.9852941176470589,
+    "het": 0.014705882352941176,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    6,
+    32,
+    54,
+    57
+   ],
+   "full_pi_within_bp": 0.0007666383056590667,
+   "full_dxy_bp": 0.0038159392174355903,
+   "inner60_pi_within_bp": 0.0007508160560513618,
+   "inner60_dxy_bp": 0.003927921511983846,
+   "inner40_pi_within_bp": 0.000807624648273269,
+   "inner40_dxy_bp": 0.004264174864866848,
+   "inner30_pi_within_bp": 0.0008951340854123742,
+   "inner30_dxy_bp": 0.004407214166154653,
+   "inner20_pi_within_bp": 0.0010048938152861675,
+   "inner20_dxy_bp": 0.004710518113178281,
+   "central10kb_pi_within_bp": 0.0008241615093272304,
+   "central10kb_dxy_bp": 0.004304544391438592,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Mbuti",
+     "Yoruba",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP01094",
+     "HGDP00462",
+     "HGDP00920",
+     "HGDP00478"
+    ],
+    "mean_pair_bp": 0.0008951340854123743,
+    "min_pair_bp": 0.0007701101642070256,
+    "max_pair_bp": 0.0010477941176470589,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0007867912507963475
+     ],
+     [
+      0,
+      2,
+      0.0008071895424836601
+     ],
+     [
+      0,
+      3,
+      0.0009111253196930946
+     ],
+     [
+      1,
+      2,
+      0.0010477941176470589
+     ],
+     [
+      1,
+      3,
+      0.0007701101642070256
+     ],
+     [
+      2,
+      3,
+      0.0010477941176470589
+     ]
+    ],
+    "silhouette_k2": 0.16325565642798812,
+    "between_over_within": 1.2025313862964788,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.0009675925925925927,
+    "hg_vs_yor_over_within_groups": 1.1761532956549512
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    6,
+    32,
+    54,
+    57
+   ],
+   "full_pi_within_bp": 0.0007666383056590667,
+   "full_dxy_bp": 0.0038159392174355903,
+   "inner60_pi_within_bp": 0.0007508160560513618,
+   "inner60_dxy_bp": 0.003927921511983846,
+   "inner40_pi_within_bp": 0.000807624648273269,
+   "inner40_dxy_bp": 0.004264174864866848,
+   "inner30_pi_within_bp": 0.0008951340854123742,
+   "inner30_dxy_bp": 0.004407214166154653,
+   "inner20_pi_within_bp": 0.0010048938152861675,
+   "inner20_dxy_bp": 0.004710518113178281,
+   "central10kb_pi_within_bp": 0.0008241615093272304,
+   "central10kb_dxy_bp": 0.004304544391438592,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Mbuti",
+     "Yoruba",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP01094",
+     "HGDP00462",
+     "HGDP00920",
+     "HGDP00478"
+    ],
+    "mean_pair_bp": 0.0008951340854123743,
+    "min_pair_bp": 0.0007701101642070256,
+    "max_pair_bp": 0.0010477941176470589,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0007867912507963475
+     ],
+     [
+      0,
+      2,
+      0.0008071895424836601
+     ],
+     [
+      0,
+      3,
+      0.0009111253196930946
+     ],
+     [
+      1,
+      2,
+      0.0010477941176470589
+     ],
+     [
+      1,
+      3,
+      0.0007701101642070256
+     ],
+     [
+      2,
+      3,
+      0.0010477941176470589
+     ]
+    ],
+    "silhouette_k2": 0.16325565642798812,
+    "between_over_within": 1.2025313862964788,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.0009675925925925927,
+    "hg_vs_yor_over_within_groups": 1.1761532956549512
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr8_101694000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 102,
+  "s38": 100681772,
+  "e38": 100715772,
+  "ch": "8",
+  "carriers": {
+   "HGDP00459": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00905": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01415": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00461": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00928": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 5,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    16,
+    45,
+    61,
+    100,
+    102
+   ],
+   "full_pi_within_bp": 0.0005382489821572437,
+   "full_dxy_bp": 0.004526009864033278,
+   "inner60_pi_within_bp": 0.0006366589269073163,
+   "inner60_dxy_bp": 0.0046739391437076875,
+   "inner40_pi_within_bp": 0.0005858134623608569,
+   "inner40_dxy_bp": 0.004348154523054408,
+   "inner30_pi_within_bp": 0.0006899483713595396,
+   "inner30_dxy_bp": 0.004521847922557842,
+   "inner20_pi_within_bp": 0.00019292774038080153,
+   "inner20_dxy_bp": 0.003846837799028963,
+   "central10kb_pi_within_bp": 0.0007046994782345268,
+   "central10kb_dxy_bp": 0.004509387339379125,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "Biaka",
+     "Mandenka",
+     "BantuKenya",
+     "Biaka",
+     "Yoruba"
+    ],
+    "samples": [
+     "HGDP00459",
+     "HGDP00905",
+     "HGDP01415",
+     "HGDP00461",
+     "HGDP00928"
+    ],
+    "mean_pair_bp": 0.0006899483713595396,
+    "min_pair_bp": 0.000429653933286462,
+    "max_pair_bp": 0.0008558979147214441,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0008558979147214441
+     ],
+     [
+      0,
+      2,
+      0.000826384193524153
+     ],
+     [
+      0,
+      3,
+      0.000649657453342783
+     ],
+     [
+      0,
+      4,
+      0.000792964244521338
+     ],
+     [
+      1,
+      2,
+      0.0005884298163709928
+     ],
+     [
+      1,
+      3,
+      0.0005547486484305656
+     ],
+     [
+      1,
+      4,
+      0.000662970106075217
+     ],
+     [
+      2,
+      3,
+      0.000429653933286462
+     ],
+     [
+      2,
+      4,
+      0.0007898667279411765
+     ],
+     [
+      3,
+      4,
+      0.0007489106753812636
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.2418218249582424,
+    "cluster_sizes": [
+     1,
+     4
+    ],
+    "labels": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0007709374599513008,
+    "hg_vs_yor_over_within_groups": 1.1866830065359477
+   }
+  },
+  "ge90": {
+   "n_hom_old": 5,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    16,
+    45,
+    61,
+    100,
+    102
+   ],
+   "full_pi_within_bp": 0.0005382489821572437,
+   "full_dxy_bp": 0.004526009864033278,
+   "inner60_pi_within_bp": 0.0006366589269073163,
+   "inner60_dxy_bp": 0.0046739391437076875,
+   "inner40_pi_within_bp": 0.0005858134623608569,
+   "inner40_dxy_bp": 0.004348154523054408,
+   "inner30_pi_within_bp": 0.0006899483713595396,
+   "inner30_dxy_bp": 0.004521847922557842,
+   "inner20_pi_within_bp": 0.00019292774038080153,
+   "inner20_dxy_bp": 0.003846837799028963,
+   "central10kb_pi_within_bp": 0.0007046994782345268,
+   "central10kb_dxy_bp": 0.004509387339379125,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "Biaka",
+     "Mandenka",
+     "BantuKenya",
+     "Biaka",
+     "Yoruba"
+    ],
+    "samples": [
+     "HGDP00459",
+     "HGDP00905",
+     "HGDP01415",
+     "HGDP00461",
+     "HGDP00928"
+    ],
+    "mean_pair_bp": 0.0006899483713595396,
+    "min_pair_bp": 0.000429653933286462,
+    "max_pair_bp": 0.0008558979147214441,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0008558979147214441
+     ],
+     [
+      0,
+      2,
+      0.000826384193524153
+     ],
+     [
+      0,
+      3,
+      0.000649657453342783
+     ],
+     [
+      0,
+      4,
+      0.000792964244521338
+     ],
+     [
+      1,
+      2,
+      0.0005884298163709928
+     ],
+     [
+      1,
+      3,
+      0.0005547486484305656
+     ],
+     [
+      1,
+      4,
+      0.000662970106075217
+     ],
+     [
+      2,
+      3,
+      0.000429653933286462
+     ],
+     [
+      2,
+      4,
+      0.0007898667279411765
+     ],
+     [
+      3,
+      4,
+      0.0007489106753812636
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.2418218249582424,
+    "cluster_sizes": [
+     1,
+     4
+    ],
+    "labels": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0007709374599513008,
+    "hg_vs_yor_over_within_groups": 1.1866830065359477
+   }
+  }
+ },
+ "20kb_afr10_ge42_chr13_111740000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 53,
+  "s38": 111087653,
+  "e38": 111107653,
+  "ch": "13",
+  "carriers": {
+   "HGDP00918": {
+    "intact": 0.7358490566037735,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00984": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01090": {
+    "intact": 0.7358490566037735,
+    "het": 0.018867924528301886,
+    "pop": "Biaka"
+   },
+   "HGDP00456": {
+    "intact": 0.7692307692307693,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    40,
+    68,
+    71,
+    80
+   ],
+   "full_pi_within_bp": 0.0012161446054378634,
+   "full_dxy_bp": 0.0035592576612607663,
+   "inner60_pi_within_bp": 0.0010930072468174096,
+   "inner60_dxy_bp": 0.0037505379146665577,
+   "inner40_pi_within_bp": 0.0010448847681365043,
+   "inner40_dxy_bp": 0.0034202994628872874,
+   "inner30_pi_within_bp": 0.000935139614442695,
+   "inner30_dxy_bp": 0.003990777898059753,
+   "inner20_pi_within_bp": 0.0008124067671820481,
+   "inner20_dxy_bp": 0.003860348241334406,
+   "central10kb_pi_within_bp": 0.0010269567191984383,
+   "central10kb_dxy_bp": 0.0034734932716227575,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mandenka",
+     "Mbuti",
+     "Biaka",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00918",
+     "HGDP00984",
+     "HGDP01090",
+     "HGDP00456"
+    ],
+    "mean_pair_bp": 0.000935139614442695,
+    "min_pair_bp": 0.0006813725490196078,
+    "max_pair_bp": 0.0012682481751824818,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0012682481751824818
+     ],
+     [
+      0,
+      2,
+      0.0008517156862745097
+     ],
+     [
+      0,
+      3,
+      0.0009300486618004865
+     ],
+     [
+      1,
+      2,
+      0.0011072303921568626
+     ],
+     [
+      1,
+      3,
+      0.0006813725490196078
+     ],
+     [
+      2,
+      3,
+      0.0007722222222222222
+     ]
+    ],
+    "silhouette_k2": 0.23613787847951673,
+    "between_over_within": 1.329913490132468,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    68
+   ]
+  }
+ },
+ "34kb_afr10_ge50_chr11_60460000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 72,
+  "s38": 60692527,
+  "e38": 60726527,
+  "ch": "11",
+  "carriers": {
+   "HGDP00475": {
+    "intact": 0.7083333333333334,
+    "het": 0.2916666666666667,
+    "pop": "Biaka"
+   },
+   "HGDP01202": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00917": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00906": {
+    "intact": 0.9722222222222222,
+    "het": 0.027777777777777776,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    8,
+    23,
+    72,
+    75
+   ],
+   "full_pi_within_bp": 0.0005597164796145235,
+   "full_dxy_bp": 0.002981617929891999,
+   "inner60_pi_within_bp": 0.0003641965366818186,
+   "inner60_dxy_bp": 0.0031998610987935897,
+   "inner40_pi_within_bp": 0.00045978243814258026,
+   "inner40_dxy_bp": 0.003907557219674534,
+   "inner30_pi_within_bp": 0.0005264647271606389,
+   "inner30_dxy_bp": 0.0043382374707740135,
+   "inner20_pi_within_bp": 0.00040292968482431927,
+   "inner20_dxy_bp": 0.003983006277705378,
+   "central10kb_pi_within_bp": 0.0005369940217038517,
+   "central10kb_dxy_bp": 0.004425002220189493,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Mandenka",
+     "Mandenka",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP00475",
+     "HGDP01202",
+     "HGDP00917",
+     "HGDP00906"
+    ],
+    "mean_pair_bp": 0.000526464727160639,
+    "min_pair_bp": 0.00010605203619909504,
+    "max_pair_bp": 0.0009328358208955225,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0009328358208955225
+     ],
+     [
+      0,
+      2,
+      0.000877963125548727
+     ],
+     [
+      0,
+      3,
+      0.0008650519031141869
+     ],
+     [
+      1,
+      2,
+      0.00021626297577854672
+     ],
+     [
+      1,
+      3,
+      0.0001606225014277556
+     ],
+     [
+      2,
+      3,
+      0.00010605203619909504
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 5.540780691667286,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    23,
+    72,
+    75
+   ],
+   "full_pi_within_bp": 0.00027687331015052155,
+   "full_dxy_bp": 0.0031081037224136424,
+   "inner60_pi_within_bp": 0.00012056123033980069,
+   "inner60_dxy_bp": 0.003289483610416031,
+   "inner40_pi_within_bp": 0.00018486551498583123,
+   "inner40_dxy_bp": 0.004017123729004725,
+   "inner30_pi_within_bp": 0.00016097917113513244,
+   "inner30_dxy_bp": 0.004454381323571117,
+   "inner20_pi_within_bp": 0.00012516394744179474,
+   "inner20_dxy_bp": 0.004090858201719186,
+   "central10kb_pi_within_bp": 0.00016419875455783508,
+   "central10kb_dxy_bp": 0.00454346895004254
+  }
+ },
+ "34kb_afr10_ge50_chr18_77966000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 73,
+  "s38": 80208117,
+  "e38": 80242117,
+  "ch": "18",
+  "carriers": {
+   "HGDP00452": {
+    "intact": 0.9726027397260274,
+    "het": 0.0273972602739726,
+    "pop": "Biaka"
+   },
+   "HGDP00464": {
+    "intact": 0.958904109589041,
+    "het": 0.0410958904109589,
+    "pop": "Biaka"
+   },
+   "HGDP00986": {
+    "intact": 0.9726027397260274,
+    "het": 0.0273972602739726,
+    "pop": "Biaka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    15,
+    27,
+    29
+   ],
+   "full_pi_within_bp": 0.00020954346650941077,
+   "full_dxy_bp": 0.0028544863028938166,
+   "inner60_pi_within_bp": 0.00022202339700172507,
+   "inner60_dxy_bp": 0.00245452747110462,
+   "inner40_pi_within_bp": 0.0001296209848006202,
+   "inner40_dxy_bp": 0.0026312894016237644,
+   "inner30_pi_within_bp": 0.00012108230724666063,
+   "inner30_dxy_bp": 0.0026276323383635928,
+   "inner20_pi_within_bp": 0.00018379645348462958,
+   "inner20_dxy_bp": 0.0030160843730299056,
+   "central10kb_pi_within_bp": 0.00012360749783203257,
+   "central10kb_dxy_bp": 0.0025762042976793446
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    15,
+    27,
+    29
+   ],
+   "full_pi_within_bp": 0.00020954346650941077,
+   "full_dxy_bp": 0.0028544863028938166,
+   "inner60_pi_within_bp": 0.00022202339700172507,
+   "inner60_dxy_bp": 0.00245452747110462,
+   "inner40_pi_within_bp": 0.0001296209848006202,
+   "inner40_dxy_bp": 0.0026312894016237644,
+   "inner30_pi_within_bp": 0.00012108230724666063,
+   "inner30_dxy_bp": 0.0026276323383635928,
+   "inner20_pi_within_bp": 0.00018379645348462958,
+   "inner20_dxy_bp": 0.0030160843730299056,
+   "central10kb_pi_within_bp": 0.00012360749783203257,
+   "central10kb_dxy_bp": 0.0025762042976793446
+  }
+ },
+ "34kb_afr10_ge50_chr6_127044000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 57,
+  "s38": 126722855,
+  "e38": 126756855,
+  "ch": "6",
+  "carriers": {
+   "HGDP00993": {
+    "intact": 0.8596491228070176,
+    "het": 0.07017543859649122,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP00474": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    39,
+    93
+   ],
+   "full_pi_within_bp": 0.000616120218579235,
+   "full_dxy_bp": 0.0024156388570228454,
+   "inner60_pi_within_bp": 0.0007033537396859196,
+   "inner60_dxy_bp": 0.0023705954348481576,
+   "inner40_pi_within_bp": 0.0006770361990950227,
+   "inner40_dxy_bp": 0.00248871369229039,
+   "inner30_pi_within_bp": 0.0005587054098747933,
+   "inner30_dxy_bp": 0.00246975739810642,
+   "inner20_pi_within_bp": 0.0006144957983193276,
+   "inner20_dxy_bp": 0.0025039089203491285,
+   "central10kb_pi_within_bp": 0.0005669753086419753,
+   "central10kb_dxy_bp": 0.0025106374270718944
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    93
+   ]
+  }
+ },
+ "20kb_afr10_ge42_chr12_29738000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 39,
+  "s38": 29585067,
+  "e38": 29605067,
+  "ch": "12",
+  "carriers": {
+   "HGDP01201": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01412": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00918": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    0,
+    36,
+    40
+   ],
+   "full_pi_within_bp": 0.0001411490933410185,
+   "full_dxy_bp": 0.003042759506028351,
+   "inner60_pi_within_bp": 9.126684355968152e-05,
+   "inner60_dxy_bp": 0.0030829583717260594,
+   "inner40_pi_within_bp": 4.3228024715965724e-05,
+   "inner40_dxy_bp": 0.0029463953294134758,
+   "inner30_pi_within_bp": 0.0,
+   "inner30_dxy_bp": 0.0032090560126901953,
+   "inner20_pi_within_bp": 0.0,
+   "inner20_dxy_bp": 0.0034284054854191786,
+   "central10kb_pi_within_bp": 3.707246060341377e-05,
+   "central10kb_dxy_bp": 0.002966080065704201
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    0,
+    36,
+    40
+   ],
+   "full_pi_within_bp": 0.0001411490933410185,
+   "full_dxy_bp": 0.003042759506028351,
+   "inner60_pi_within_bp": 9.126684355968152e-05,
+   "inner60_dxy_bp": 0.0030829583717260594,
+   "inner40_pi_within_bp": 4.3228024715965724e-05,
+   "inner40_dxy_bp": 0.0029463953294134758,
+   "inner30_pi_within_bp": 0.0,
+   "inner30_dxy_bp": 0.0032090560126901953,
+   "inner20_pi_within_bp": 0.0,
+   "inner20_dxy_bp": 0.0034284054854191786,
+   "central10kb_pi_within_bp": 3.707246060341377e-05,
+   "central10kb_dxy_bp": 0.002966080065704201
+  }
+ },
+ "34kb_afr10_ge50_chr2_188818000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 58,
+  "s38": 187953273,
+  "e38": 187987273,
+  "ch": "2",
+  "carriers": {
+   "HGDP00944": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00908": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00929": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00941": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP01286": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01414": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 6,
+   "n_kept": 6,
+   "kept": true,
+   "kept_idx": [
+    20,
+    24,
+    28,
+    30,
+    89,
+    92
+   ],
+   "full_pi_within_bp": 9.505961986400209e-05,
+   "full_dxy_bp": 0.002284325885554921,
+   "inner60_pi_within_bp": 9.167305905678006e-05,
+   "inner60_dxy_bp": 0.00224806286169029,
+   "inner40_pi_within_bp": 6.226418455799795e-05,
+   "inner40_dxy_bp": 0.0023902598025451905,
+   "inner30_pi_within_bp": 3.319002507586043e-05,
+   "inner30_dxy_bp": 0.002659473818139091,
+   "inner20_pi_within_bp": 4.909502262443441e-05,
+   "inner20_dxy_bp": 0.0019524611570487344,
+   "central10kb_pi_within_bp": 3.386418719411075e-05,
+   "central10kb_dxy_bp": 0.0026112919579373843,
+   "gene": {
+    "n": 6,
+    "pops": [
+     "Yoruba",
+     "Mandenka",
+     "Yoruba",
+     "Yoruba",
+     "Mandenka",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00944",
+     "HGDP00908",
+     "HGDP00929",
+     "HGDP00941",
+     "HGDP01286",
+     "HGDP01414"
+    ],
+    "mean_pair_bp": 3.319002507586043e-05,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.00010043041606886657,
+    "pair_bp": [
+     [
+      0,
+      1,
+      5.046136101499423e-05
+     ],
+     [
+      0,
+      2,
+      0.0
+     ],
+     [
+      0,
+      3,
+      0.0
+     ],
+     [
+      0,
+      4,
+      4.925415142133408e-05
+     ],
+     [
+      0,
+      5,
+      0.0
+     ],
+     [
+      1,
+      2,
+      5.021520803443329e-05
+     ],
+     [
+      1,
+      3,
+      5.021520803443329e-05
+     ],
+     [
+      1,
+      4,
+      0.00010043041606886657
+     ],
+     [
+      1,
+      5,
+      5.021520803443329e-05
+     ],
+     [
+      2,
+      3,
+      0.0
+     ],
+     [
+      2,
+      4,
+      4.901960784313726e-05
+     ],
+     [
+      2,
+      5,
+      0.0
+     ],
+     [
+      3,
+      4,
+      4.901960784313726e-05
+     ],
+     [
+      3,
+      5,
+      0.0
+     ],
+     [
+      4,
+      5,
+      4.901960784313726e-05
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.0720068427755747,
+    "cluster_sizes": [
+     1,
+     5
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 6,
+   "n_kept": 6,
+   "kept": true,
+   "kept_idx": [
+    20,
+    24,
+    28,
+    30,
+    89,
+    92
+   ],
+   "full_pi_within_bp": 9.505961986400209e-05,
+   "full_dxy_bp": 0.002284325885554921,
+   "inner60_pi_within_bp": 9.167305905678006e-05,
+   "inner60_dxy_bp": 0.00224806286169029,
+   "inner40_pi_within_bp": 6.226418455799795e-05,
+   "inner40_dxy_bp": 0.0023902598025451905,
+   "inner30_pi_within_bp": 3.319002507586043e-05,
+   "inner30_dxy_bp": 0.002659473818139091,
+   "inner20_pi_within_bp": 4.909502262443441e-05,
+   "inner20_dxy_bp": 0.0019524611570487344,
+   "central10kb_pi_within_bp": 3.386418719411075e-05,
+   "central10kb_dxy_bp": 0.0026112919579373843,
+   "gene": {
+    "n": 6,
+    "pops": [
+     "Yoruba",
+     "Mandenka",
+     "Yoruba",
+     "Yoruba",
+     "Mandenka",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00944",
+     "HGDP00908",
+     "HGDP00929",
+     "HGDP00941",
+     "HGDP01286",
+     "HGDP01414"
+    ],
+    "mean_pair_bp": 3.319002507586043e-05,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.00010043041606886657,
+    "pair_bp": [
+     [
+      0,
+      1,
+      5.046136101499423e-05
+     ],
+     [
+      0,
+      2,
+      0.0
+     ],
+     [
+      0,
+      3,
+      0.0
+     ],
+     [
+      0,
+      4,
+      4.925415142133408e-05
+     ],
+     [
+      0,
+      5,
+      0.0
+     ],
+     [
+      1,
+      2,
+      5.021520803443329e-05
+     ],
+     [
+      1,
+      3,
+      5.021520803443329e-05
+     ],
+     [
+      1,
+      4,
+      0.00010043041606886657
+     ],
+     [
+      1,
+      5,
+      5.021520803443329e-05
+     ],
+     [
+      2,
+      3,
+      0.0
+     ],
+     [
+      2,
+      4,
+      4.901960784313726e-05
+     ],
+     [
+      2,
+      5,
+      0.0
+     ],
+     [
+      3,
+      4,
+      4.901960784313726e-05
+     ],
+     [
+      3,
+      5,
+      0.0
+     ],
+     [
+      4,
+      5,
+      4.901960784313726e-05
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.0720068427755747,
+    "cluster_sizes": [
+     1,
+     5
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr8_122280000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 57,
+  "s38": 121267760,
+  "e38": 121301760,
+  "ch": "8",
+  "carriers": {
+   "HGDP00479": {
+    "intact": 0.7142857142857143,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00920": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00454": {
+    "intact": 0.7090909090909091,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01414": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    1,
+    54,
+    76,
+    92
+   ],
+   "full_pi_within_bp": 0.0012543265883855096,
+   "full_dxy_bp": 0.0024718402417594665,
+   "inner60_pi_within_bp": 0.0012802920721834195,
+   "inner60_dxy_bp": 0.002362567341636878,
+   "inner40_pi_within_bp": 0.0015181252062513825,
+   "inner40_dxy_bp": 0.002529215943192459,
+   "inner30_pi_within_bp": 0.0018113559941702962,
+   "inner30_dxy_bp": 0.0025934302275844277,
+   "inner20_pi_within_bp": 0.001746858267861414,
+   "inner20_dxy_bp": 0.002042058262587757,
+   "central10kb_pi_within_bp": 0.0018471760457530336,
+   "central10kb_dxy_bp": 0.002630587813588701,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Yoruba",
+     "Biaka",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00479",
+     "HGDP00920",
+     "HGDP00454",
+     "HGDP01414"
+    ],
+    "mean_pair_bp": 0.0018113559941702964,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.002690631808278867,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0026737967914438505
+     ],
+     [
+      0,
+      2,
+      0.0
+     ],
+     [
+      0,
+      3,
+      0.002690631808278867
+     ],
+     [
+      1,
+      2,
+      0.002661064425770308
+     ],
+     [
+      1,
+      3,
+      0.00021288515406162468
+     ],
+     [
+      2,
+      3,
+      0.0026297577854671283
+     ]
+    ],
+    "silhouette_k2": 0.9600411946125561,
+    "between_over_within": 25.025819338899833,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.002667430608607079,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    54,
+    92
+   ],
+   "full_pi_within_bp": 0.0005289473684210526,
+   "full_dxy_bp": 0.002645741628609783,
+   "inner60_pi_within_bp": 0.00041628959276018097,
+   "inner60_dxy_bp": 0.00287249874438588,
+   "inner40_pi_within_bp": 0.00031392354921766687,
+   "inner40_dxy_bp": 0.00324324148030206,
+   "inner30_pi_within_bp": 0.00021288515406162468,
+   "inner30_dxy_bp": 0.003488957261323273,
+   "inner20_pi_within_bp": 0.0003005115089514067,
+   "inner20_dxy_bp": 0.0032106051344449114,
+   "central10kb_pi_within_bp": 0.00021773399014778327,
+   "central10kb_dxy_bp": 0.0035426938176507257
+  }
+ },
+ "34kb_afr10_ge50_chr15_54534000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 66,
+  "s38": 54241802,
+  "e38": 54275802,
+  "ch": "15",
+  "carriers": {
+   "HGDP00912": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01034": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    73,
+    91
+   ],
+   "full_pi_within_bp": 0.0001832093219149235,
+   "full_dxy_bp": 0.003215347889203731,
+   "inner60_pi_within_bp": 0.00017625432525951557,
+   "inner60_dxy_bp": 0.0026676326519953926,
+   "inner40_pi_within_bp": 0.0001843839670014347,
+   "inner40_dxy_bp": 0.002020091610745778,
+   "inner30_pi_within_bp": 0.000196078431372549,
+   "inner30_dxy_bp": 0.001910442135981787,
+   "inner20_pi_within_bp": 0.00022058823529411765,
+   "inner20_dxy_bp": 0.0019164211871195564,
+   "central10kb_pi_within_bp": 0.0002,
+   "central10kb_dxy_bp": 0.0018926815061170374
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    73,
+    91
+   ],
+   "full_pi_within_bp": 0.0001832093219149235,
+   "full_dxy_bp": 0.003215347889203731,
+   "inner60_pi_within_bp": 0.00017625432525951557,
+   "inner60_dxy_bp": 0.0026676326519953926,
+   "inner40_pi_within_bp": 0.0001843839670014347,
+   "inner40_dxy_bp": 0.002020091610745778,
+   "inner30_pi_within_bp": 0.000196078431372549,
+   "inner30_dxy_bp": 0.001910442135981787,
+   "inner20_pi_within_bp": 0.00022058823529411765,
+   "inner20_dxy_bp": 0.0019164211871195564,
+   "central10kb_pi_within_bp": 0.0002,
+   "central10kb_dxy_bp": 0.0018926815061170374
+  }
+ },
+ "20kb_afr10_ge42_chr13_105866000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 45,
+  "s38": 105213649,
+  "e38": 105233649,
+  "ch": "13",
+  "carriers": {
+   "HGDP01414": {
+    "intact": 0.8888888888888888,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00987": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    92,
+    97
+   ],
+   "full_pi_within_bp": 0.0007588235294117647,
+   "full_dxy_bp": 0.003155608861596006,
+   "inner60_pi_within_bp": 0.0006732673267326733,
+   "inner60_dxy_bp": 0.003311710106774967,
+   "inner40_pi_within_bp": 0.000693836405529954,
+   "inner40_dxy_bp": 0.003915934328611414,
+   "inner30_pi_within_bp": 0.0005904907975460124,
+   "inner30_dxy_bp": 0.004270071790018709,
+   "inner20_pi_within_bp": 0.0002549019607843137,
+   "inner20_dxy_bp": 0.003082405870440915,
+   "central10kb_pi_within_bp": 0.0005565217391304347,
+   "central10kb_dxy_bp": 0.0034857425164792817
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    97
+   ]
+  }
+ },
+ "34kb_afr10_ge50_chr8_144574000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 75,
+  "s38": 143491830,
+  "e38": 143525830,
+  "ch": "8",
+  "carriers": {
+   "HGDP00984": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00906": {
+    "intact": 0.8666666666666667,
+    "het": 0.13333333333333333,
+    "pop": "Mandenka"
+   },
+   "HGDP00476": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00932": {
+    "intact": 0.88,
+    "het": 0.12,
+    "pop": "Yoruba"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    68,
+    75,
+    83,
+    85
+   ],
+   "full_pi_within_bp": 0.0007948246635256024,
+   "full_dxy_bp": 0.003687950724495644,
+   "inner60_pi_within_bp": 0.0006487837079455143,
+   "inner60_dxy_bp": 0.0031606325359353577,
+   "inner40_pi_within_bp": 0.0004924675406761038,
+   "inner40_dxy_bp": 0.003262023320189879,
+   "inner30_pi_within_bp": 0.00046101933312355176,
+   "inner30_dxy_bp": 0.00302026283961033,
+   "inner20_pi_within_bp": 0.00046955624355005164,
+   "inner20_dxy_bp": 0.00325759756170656,
+   "central10kb_pi_within_bp": 0.0004275303643724695,
+   "central10kb_dxy_bp": 0.0029664888260773517,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mbuti",
+     "Mandenka",
+     "Mbuti",
+     "Yoruba"
+    ],
+    "samples": [
+     "HGDP00984",
+     "HGDP00906",
+     "HGDP00476",
+     "HGDP00932"
+    ],
+    "mean_pair_bp": 0.00046101933312355176,
+    "min_pair_bp": 0.00014763779527559055,
+    "max_pair_bp": 0.0006862745098039216,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0005456349206349206
+     ],
+     [
+      0,
+      2,
+      0.00014763779527559055
+     ],
+     [
+      0,
+      3,
+      0.0006862745098039216
+     ],
+     [
+      1,
+      2,
+      0.00049800796812749
+     ],
+     [
+      1,
+      3,
+      0.00034722222222222224
+     ],
+     [
+      2,
+      3,
+      0.0005413385826771653
+     ]
+    ],
+    "silhouette_k2": 0.5612805693336235,
+    "between_over_within": 2.2948469273470216,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.0006138065462405435,
+    "hg_vs_yor_over_within_groups": 4.157516339869281
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    68,
+    83
+   ],
+   "full_pi_within_bp": 4.605428895326867e-05,
+   "full_dxy_bp": 0.0036964470748107516,
+   "inner60_pi_within_bp": 7.730348776678813e-05,
+   "inner60_dxy_bp": 0.003099026674076168,
+   "inner40_pi_within_bp": 0.00011184319233311301,
+   "inner40_dxy_bp": 0.0032530406758234033,
+   "inner30_pi_within_bp": 0.00014763779527559055,
+   "inner30_dxy_bp": 0.003036795463312237,
+   "inner20_pi_within_bp": 0.00022058823529411765,
+   "inner20_dxy_bp": 0.0033136730150207312,
+   "central10kb_pi_within_bp": 0.00015,
+   "central10kb_dxy_bp": 0.0030295633480362555
+  }
+ },
+ "34kb_afr10_ge50_chr6_94378000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 59,
+  "s38": 93668282,
+  "e38": 93702282,
+  "ch": "6",
+  "carriers": {
+   "HGDP01029": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP01417": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    59,
+    90
+   ],
+   "full_pi_within_bp": 0.00041342693992490613,
+   "full_dxy_bp": 0.0022268599402604254,
+   "inner60_pi_within_bp": 0.0003626166623854782,
+   "inner60_dxy_bp": 0.0019614576392694,
+   "inner40_pi_within_bp": 0.0003967676179382644,
+   "inner40_dxy_bp": 0.001969183147574278,
+   "inner30_pi_within_bp": 0.00042610983787454376,
+   "inner30_dxy_bp": 0.001919659824705166,
+   "inner20_pi_within_bp": 0.00044796380090497744,
+   "inner20_dxy_bp": 0.0019430653659958726,
+   "central10kb_pi_within_bp": 0.00043539823008849555,
+   "central10kb_dxy_bp": 0.0018499998244474905
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    59,
+    90
+   ],
+   "full_pi_within_bp": 0.00041342693992490613,
+   "full_dxy_bp": 0.0022268599402604254,
+   "inner60_pi_within_bp": 0.0003626166623854782,
+   "inner60_dxy_bp": 0.0019614576392694,
+   "inner40_pi_within_bp": 0.0003967676179382644,
+   "inner40_dxy_bp": 0.001969183147574278,
+   "inner30_pi_within_bp": 0.00042610983787454376,
+   "inner30_dxy_bp": 0.001919659824705166,
+   "inner20_pi_within_bp": 0.00044796380090497744,
+   "inner20_dxy_bp": 0.0019430653659958726,
+   "central10kb_pi_within_bp": 0.00043539823008849555,
+   "central10kb_dxy_bp": 0.0018499998244474905
+  }
+ },
+ "34kb_afr10_ge50_chr3_164696000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 64,
+  "s38": 164978212,
+  "e38": 165012212,
+  "ch": "3",
+  "carriers": {
+   "HGDP01411": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00933": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00906": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01030": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP01199": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00928": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 6,
+   "n_kept": 6,
+   "kept": true,
+   "kept_idx": [
+    4,
+    51,
+    75,
+    88,
+    94,
+    102
+   ],
+   "full_pi_within_bp": 4.482723150790596e-05,
+   "full_dxy_bp": 0.002605053346861473,
+   "inner60_pi_within_bp": 5.826639933153002e-05,
+   "inner60_dxy_bp": 0.0026722650852432123,
+   "inner40_pi_within_bp": 7.554273574430527e-05,
+   "inner40_dxy_bp": 0.0024844105919545625,
+   "inner30_pi_within_bp": 0.00010009005894445061,
+   "inner30_dxy_bp": 0.002614474230717025,
+   "inner20_pi_within_bp": 4.98715643327948e-05,
+   "inner20_dxy_bp": 0.003101553722505414,
+   "central10kb_pi_within_bp": 0.00010209186012333961,
+   "central10kb_dxy_bp": 0.0026667637153313653,
+   "gene": {
+    "n": 6,
+    "pops": [
+     "BantuKenya",
+     "Yoruba",
+     "Mandenka",
+     "BantuSouthAfrica",
+     "Mandenka",
+     "Yoruba"
+    ],
+    "samples": [
+     "HGDP01411",
+     "HGDP00933",
+     "HGDP00906",
+     "HGDP01030",
+     "HGDP01199",
+     "HGDP00928"
+    ],
+    "mean_pair_bp": 0.00010009005894445057,
+    "min_pair_bp": 4.961740793878527e-05,
+    "max_pair_bp": 0.00015068990559186635,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.00010045993706124425
+     ],
+     [
+      0,
+      2,
+      5.002410800385728e-05
+     ],
+     [
+      0,
+      3,
+      0.00015007232401157184
+     ],
+     [
+      0,
+      4,
+      0.00010004821600771457
+     ],
+     [
+      0,
+      5,
+      0.00015068990559186635
+     ],
+     [
+      1,
+      2,
+      0.00010004821600771457
+     ],
+     [
+      1,
+      3,
+      0.00015007232401157184
+     ],
+     [
+      1,
+      4,
+      0.00010004821600771457
+     ],
+     [
+      1,
+      5,
+      0.00015068990559186635
+     ],
+     [
+      2,
+      3,
+      9.963985594237695e-05
+     ],
+     [
+      2,
+      4,
+      4.9819927971188476e-05
+     ],
+     [
+      2,
+      5,
+      0.00010004821600771457
+     ],
+     [
+      3,
+      4,
+      4.961740793878527e-05
+     ],
+     [
+      3,
+      5,
+      0.00010004821600771457
+     ],
+     [
+      4,
+      5,
+      5.002410800385728e-05
+     ]
+    ],
+    "silhouette_k2": 0.3439773594983513,
+    "between_over_within": 1.556460157333219,
+    "cluster_sizes": [
+     3,
+     3
+    ],
+    "labels": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 3,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 6,
+   "n_kept": 6,
+   "kept": true,
+   "kept_idx": [
+    4,
+    51,
+    75,
+    88,
+    94,
+    102
+   ],
+   "full_pi_within_bp": 4.482723150790596e-05,
+   "full_dxy_bp": 0.002605053346861473,
+   "inner60_pi_within_bp": 5.826639933153002e-05,
+   "inner60_dxy_bp": 0.0026722650852432123,
+   "inner40_pi_within_bp": 7.554273574430527e-05,
+   "inner40_dxy_bp": 0.0024844105919545625,
+   "inner30_pi_within_bp": 0.00010009005894445061,
+   "inner30_dxy_bp": 0.002614474230717025,
+   "inner20_pi_within_bp": 4.98715643327948e-05,
+   "inner20_dxy_bp": 0.003101553722505414,
+   "central10kb_pi_within_bp": 0.00010209186012333961,
+   "central10kb_dxy_bp": 0.0026667637153313653,
+   "gene": {
+    "n": 6,
+    "pops": [
+     "BantuKenya",
+     "Yoruba",
+     "Mandenka",
+     "BantuSouthAfrica",
+     "Mandenka",
+     "Yoruba"
+    ],
+    "samples": [
+     "HGDP01411",
+     "HGDP00933",
+     "HGDP00906",
+     "HGDP01030",
+     "HGDP01199",
+     "HGDP00928"
+    ],
+    "mean_pair_bp": 0.00010009005894445057,
+    "min_pair_bp": 4.961740793878527e-05,
+    "max_pair_bp": 0.00015068990559186635,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.00010045993706124425
+     ],
+     [
+      0,
+      2,
+      5.002410800385728e-05
+     ],
+     [
+      0,
+      3,
+      0.00015007232401157184
+     ],
+     [
+      0,
+      4,
+      0.00010004821600771457
+     ],
+     [
+      0,
+      5,
+      0.00015068990559186635
+     ],
+     [
+      1,
+      2,
+      0.00010004821600771457
+     ],
+     [
+      1,
+      3,
+      0.00015007232401157184
+     ],
+     [
+      1,
+      4,
+      0.00010004821600771457
+     ],
+     [
+      1,
+      5,
+      0.00015068990559186635
+     ],
+     [
+      2,
+      3,
+      9.963985594237695e-05
+     ],
+     [
+      2,
+      4,
+      4.9819927971188476e-05
+     ],
+     [
+      2,
+      5,
+      0.00010004821600771457
+     ],
+     [
+      3,
+      4,
+      4.961740793878527e-05
+     ],
+     [
+      3,
+      5,
+      0.00010004821600771457
+     ],
+     [
+      4,
+      5,
+      5.002410800385728e-05
+     ]
+    ],
+    "silhouette_k2": 0.3439773594983513,
+    "between_over_within": 1.556460157333219,
+    "cluster_sizes": [
+     3,
+     3
+    ],
+    "labels": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 3,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "20kb_afr10_ge42_chr19_12778000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 40,
+  "s38": 12667186,
+  "e38": 12687186,
+  "ch": "19",
+  "carriers": {
+   "HGDP00918": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00449": {
+    "intact": 0.85,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    40,
+    82
+   ],
+   "full_pi_within_bp": 0.00109518018018018,
+   "full_dxy_bp": 0.0029388386800641188,
+   "inner60_pi_within_bp": 0.0005950248756218905,
+   "inner60_dxy_bp": 0.0029635688928763807,
+   "inner40_pi_within_bp": 0.00033806818181818184,
+   "inner40_dxy_bp": 0.002470592730162562,
+   "inner30_pi_within_bp": 0.0003552631578947368,
+   "inner30_dxy_bp": 0.002785668404077144,
+   "inner20_pi_within_bp": 0.0005438596491228069,
+   "inner20_dxy_bp": 0.00261315531031298,
+   "central10kb_pi_within_bp": 0.0005517241379310344,
+   "central10kb_dxy_bp": 0.002700647069646363
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    40
+   ]
+  }
+ },
+ "20kb_afr10_ge42_chr11_134122000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 40,
+  "s38": 134252106,
+  "e38": 134272106,
+  "ch": "11",
+  "carriers": {
+   "HGDP00904": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00942": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    13,
+    18
+   ],
+   "full_pi_within_bp": 0.00033238636363636364,
+   "full_dxy_bp": 0.0029843040402115517,
+   "inner60_pi_within_bp": 0.00012734082397003745,
+   "inner60_dxy_bp": 0.0033320039069406433,
+   "inner40_pi_within_bp": 6.357758620689655e-05,
+   "inner40_dxy_bp": 0.0037954343687997064,
+   "inner30_pi_within_bp": 8.522727272727272e-05,
+   "inner30_dxy_bp": 0.0037741681298516967,
+   "inner20_pi_within_bp": 0.00012623762376237624,
+   "inner20_dxy_bp": 0.004699958723755219,
+   "central10kb_pi_within_bp": 5.067567567567568e-05,
+   "central10kb_dxy_bp": 0.0036284954865413196
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    13,
+    18
+   ],
+   "full_pi_within_bp": 0.00033238636363636364,
+   "full_dxy_bp": 0.0029843040402115517,
+   "inner60_pi_within_bp": 0.00012734082397003745,
+   "inner60_dxy_bp": 0.0033320039069406433,
+   "inner40_pi_within_bp": 6.357758620689655e-05,
+   "inner40_dxy_bp": 0.0037954343687997064,
+   "inner30_pi_within_bp": 8.522727272727272e-05,
+   "inner30_dxy_bp": 0.0037741681298516967,
+   "inner20_pi_within_bp": 0.00012623762376237624,
+   "inner20_dxy_bp": 0.004699958723755219,
+   "central10kb_pi_within_bp": 5.067567567567568e-05,
+   "central10kb_dxy_bp": 0.0036284954865413196
+  }
+ },
+ "34kb_afr10_ge50_chr10_115422000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 48,
+  "s38": 113662241,
+  "e38": 113696241,
+  "ch": "10",
+  "carriers": {
+   "HGDP00479": {
+    "intact": 0.8958333333333334,
+    "het": 0.10416666666666667,
+    "pop": "Biaka"
+   },
+   "HGDP00471": {
+    "intact": 0.875,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01094": {
+    "intact": 0.875,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00458": {
+    "intact": 0.8723404255319149,
+    "het": 0.1276595744680851,
+    "pop": "Biaka"
+   },
+   "HGDP00463": {
+    "intact": 0.875,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00467": {
+    "intact": 0.8541666666666666,
+    "het": 0.0625,
+    "pop": "Mbuti"
+   },
+   "HGDP01029": {
+    "intact": 0.851063829787234,
+    "het": 0.1276595744680851,
+    "pop": "San"
+   },
+   "HGDP01415": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00984": {
+    "intact": 0.875,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01286": {
+    "intact": 0.8958333333333334,
+    "het": 0.10416666666666667,
+    "pop": "Mandenka"
+   },
+   "HGDP00474": {
+    "intact": 0.8541666666666666,
+    "het": 0.0625,
+    "pop": "Mbuti"
+   },
+   "HGDP00982": {
+    "intact": 0.875,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 12,
+   "n_kept": 12,
+   "kept": true,
+   "kept_idx": [
+    1,
+    3,
+    6,
+    12,
+    47,
+    50,
+    59,
+    61,
+    68,
+    89,
+    93,
+    96
+   ],
+   "full_pi_within_bp": 0.0006858552491374978,
+   "full_dxy_bp": 0.0024481556640690324,
+   "inner60_pi_within_bp": 0.0008638539916262656,
+   "inner60_dxy_bp": 0.0025930573998531534,
+   "inner40_pi_within_bp": 0.0008689673524159644,
+   "inner40_dxy_bp": 0.0016987850292882842,
+   "inner30_pi_within_bp": 0.0009387662546562106,
+   "inner30_dxy_bp": 0.0016132009790557462,
+   "inner20_pi_within_bp": 0.0008594255120624888,
+   "inner20_dxy_bp": 0.0017548529465508693,
+   "central10kb_pi_within_bp": 0.0009335466120003893,
+   "central10kb_dxy_bp": 0.0016078171273183838,
+   "gene": {
+    "n": 12,
+    "pops": [
+     "Biaka",
+     "Mbuti",
+     "Biaka",
+     "Biaka",
+     "Mbuti",
+     "Mbuti",
+     "San",
+     "BantuKenya",
+     "Mbuti",
+     "Mandenka",
+     "Mbuti",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00479",
+     "HGDP00471",
+     "HGDP01094",
+     "HGDP00458",
+     "HGDP00463",
+     "HGDP00467",
+     "HGDP01029",
+     "HGDP01415",
+     "HGDP00984",
+     "HGDP01286",
+     "HGDP00474",
+     "HGDP00982"
+    ],
+    "mean_pair_bp": 0.0009387662546562107,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0017079020449381468,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0014246711342764953
+     ],
+     [
+      0,
+      2,
+      0.0014307078763708873
+     ],
+     [
+      0,
+      3,
+      0.0012263210368893321
+     ],
+     [
+      0,
+      4,
+      0.0012368024132730015
+     ],
+     [
+      0,
+      5,
+      0.0014246711342764953
+     ],
+     [
+      0,
+      6,
+      0.0017079020449381468
+     ],
+     [
+      0,
+      7,
+      0.001039553752535497
+     ],
+     [
+      0,
+      8,
+      0.0012883358471593765
+     ],
+     [
+      0,
+      9,
+      0.0010049019607843135
+     ],
+     [
+      0,
+      10,
+      0.0014186851211072664
+     ],
+     [
+      0,
+      11,
+      0.0013796111665004985
+     ],
+     [
+      1,
+      2,
+      0.0
+     ],
+     [
+      1,
+      3,
+      0.0006157697121401751
+     ],
+     [
+      1,
+      4,
+      5.109670987038883e-05
+     ],
+     [
+      1,
+      5,
+      0.0006105733432613551
+     ],
+     [
+      1,
+      6,
+      0.0015008836152486747
+     ],
+     [
+      1,
+      7,
+      0.0013572701807995926
+     ],
+     [
+      1,
+      8,
+      0.0
+     ],
+     [
+      1,
+      9,
+      0.00131183854294856
+     ],
+     [
+      1,
+      10,
+      0.0006080079090459713
+     ],
+     [
+      1,
+      11,
+      0.0
+     ],
+     [
+      2,
+      3,
+      0.0006131605184446661
+     ],
+     [
+      2,
+      4,
+      5.153343388637507e-05
+     ],
+     [
+      2,
+      5,
+      0.0006080079090459713
+     ],
+     [
+      2,
+      6,
+      0.0014944695827048768
+     ],
+     [
+      2,
+      7,
+      0.001351419878296146
+     ],
+     [
+      2,
+      8,
+      0.0
+     ],
+     [
+      2,
+      9,
+      0.0013173504695996045
+     ],
+     [
+      2,
+      10,
+      0.0006105733432613551
+     ],
+     [
+      2,
+      11,
+      0.0
+     ],
+     [
+      3,
+      4,
+      0.0005197768762677485
+     ],
+     [
+      3,
+      5,
+      0.0008649789029535864
+     ],
+     [
+      3,
+      6,
+      0.0012883358471593765
+     ],
+     [
+      3,
+      7,
+      0.0009396485867074102
+     ],
+     [
+      3,
+      8,
+      0.0005668677727501257
+     ],
+     [
+      3,
+      9,
+      0.001013346515076619
+     ],
+     [
+      3,
+      10,
+      0.000919740777666999
+     ],
+     [
+      3,
+      11,
+      0.0006184012066365007
+     ],
+     [
+      4,
+      5,
+      0.0005668677727501257
+     ],
+     [
+      4,
+      6,
+      0.0014094728800611153
+     ],
+     [
+      4,
+      7,
+      0.001211148214744413
+     ],
+     [
+      4,
+      8,
+      5.153343388637507e-05
+     ],
+     [
+      4,
+      9,
+      0.0011241276171485542
+     ],
+     [
+      4,
+      10,
+      0.0005620638085742771
+     ],
+     [
+      4,
+      11,
+      5.153343388637507e-05
+     ],
+     [
+      5,
+      6,
+      0.0012828535669586983
+     ],
+     [
+      5,
+      7,
+      0.0013973744004039384
+     ],
+     [
+      5,
+      8,
+      0.0005620638085742771
+     ],
+     [
+      5,
+      9,
+      0.0013622938715235047
+     ],
+     [
+      5,
+      10,
+      0.0006105733432613551
+     ],
+     [
+      5,
+      11,
+      0.0006157697121401751
+     ],
+     [
+      6,
+      7,
+      0.001513878278584161
+     ],
+     [
+      6,
+      8,
+      0.0014491290078263064
+     ],
+     [
+      6,
+      9,
+      0.0016861914257228312
+     ],
+     [
+      6,
+      10,
+      0.0012883358471593765
+     ],
+     [
+      6,
+      11,
+      0.0015526382226710425
+     ],
+     [
+      7,
+      8,
+      0.001252864782276547
+     ],
+     [
+      7,
+      9,
+      0.0010822021116138763
+     ],
+     [
+      7,
+      10,
+      0.0014033975659229207
+     ],
+     [
+      7,
+      11,
+      0.0014094728800611153
+     ],
+     [
+      8,
+      9,
+      0.001175224327018943
+     ],
+     [
+      8,
+      10,
+      0.0005620638085742771
+     ],
+     [
+      8,
+      11,
+      0.0
+     ],
+     [
+      9,
+      10,
+      0.001395235780262518
+     ],
+     [
+      9,
+      11,
+      0.0013063725490196079
+     ],
+     [
+      10,
+      11,
+      0.0006586752347998023
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.7663288345758354,
+    "cluster_sizes": [
+     1,
+     11
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 12,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    61
+   ]
+  }
+ },
+ "34kb_afr08_ge65_chr8_39868000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 32,
+  "s38": 40010481,
+  "e38": 40044481,
+  "ch": "8",
+  "carriers": {
+   "HGDP00935": {
+    "intact": 0.96875,
+    "het": 0.03125,
+    "pop": "Yoruba"
+   },
+   "HGDP00994": {
+    "intact": 0.84375,
+    "het": 0.125,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP00910": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    34,
+    37,
+    42
+   ],
+   "full_pi_within_bp": 0.00025554731681962973,
+   "full_dxy_bp": 0.003255848819491596,
+   "inner60_pi_within_bp": 0.00014689635701493458,
+   "inner60_dxy_bp": 0.003788404863396185,
+   "inner40_pi_within_bp": 7.935457461423322e-05,
+   "inner40_dxy_bp": 0.003609324062352255,
+   "inner30_pi_within_bp": 7.019167949123974e-05,
+   "inner30_dxy_bp": 0.0029478289394087387,
+   "inner20_pi_within_bp": 5.3791896152822414e-05,
+   "inner20_dxy_bp": 0.002491547416639244,
+   "central10kb_pi_within_bp": 7.150548572330644e-05,
+   "central10kb_dxy_bp": 0.002859152161927471
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    34,
+    42
+   ],
+   "full_pi_within_bp": 0.00012259588347767405,
+   "full_dxy_bp": 0.003295837828960063,
+   "inner60_pi_within_bp": 0.00012926403438087562,
+   "inner60_dxy_bp": 0.00381998692441561,
+   "inner40_pi_within_bp": 7.879448075526506e-05,
+   "inner40_dxy_bp": 0.003610013351841202,
+   "inner30_pi_within_bp": 5.198520689414555e-05,
+   "inner30_dxy_bp": 0.0029373158740206465,
+   "inner20_pi_within_bp": 0.0,
+   "inner20_dxy_bp": 0.0024752947343064055,
+   "central10kb_pi_within_bp": 5.3090909090909087e-05,
+   "central10kb_dxy_bp": 0.002851908174279664
+  }
+ },
+ "34kb_afr10_ge50_chr4_58564000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 128,
+  "s38": 57697834,
+  "e38": 57731834,
+  "ch": "4",
+  "carriers": {
+   "HGDP01408": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00459": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01031": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP00941": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP01283": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00905": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00939": {
+    "intact": 0.9609375,
+    "het": 0.0390625,
+    "pop": "Yoruba"
+   },
+   "HGDP01419": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00926": {
+    "intact": 0.9596774193548387,
+    "het": 0.04032258064516129,
+    "pop": "Yoruba"
+   },
+   "HGDP00460": {
+    "intact": 0.9921875,
+    "het": 0.0078125,
+    "pop": "Biaka"
+   },
+   "HGDP01090": {
+    "intact": 0.9921875,
+    "het": 0.0078125,
+    "pop": "Biaka"
+   },
+   "HGDP00917": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00912": {
+    "intact": 0.9921259842519685,
+    "het": 0.007874015748031496,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 13,
+   "n_kept": 13,
+   "kept": true,
+   "kept_idx": [
+    2,
+    16,
+    19,
+    30,
+    38,
+    45,
+    58,
+    63,
+    65,
+    66,
+    71,
+    72,
+    73
+   ],
+   "full_pi_within_bp": 0.0008547435445885305,
+   "full_dxy_bp": 0.005888535856877486,
+   "inner60_pi_within_bp": 0.000665239734032195,
+   "inner60_dxy_bp": 0.0046134413081763415,
+   "inner40_pi_within_bp": 0.0005864528636327128,
+   "inner40_dxy_bp": 0.003009879218020609,
+   "inner30_pi_within_bp": 0.000496286082796299,
+   "inner30_dxy_bp": 0.0031165388324449856,
+   "inner20_pi_within_bp": 0.0005969644401046749,
+   "inner20_dxy_bp": 0.003354710326447393,
+   "central10kb_pi_within_bp": 0.0005062775166853018,
+   "central10kb_dxy_bp": 0.0031622287227804783,
+   "gene": {
+    "n": 13,
+    "pops": [
+     "BantuKenya",
+     "Biaka",
+     "BantuSouthAfrica",
+     "Yoruba",
+     "Mandenka",
+     "Mandenka",
+     "Yoruba",
+     "BantuKenya",
+     "Yoruba",
+     "Biaka",
+     "Biaka",
+     "Mandenka",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP01408",
+     "HGDP00459",
+     "HGDP01031",
+     "HGDP00941",
+     "HGDP01283",
+     "HGDP00905",
+     "HGDP00939",
+     "HGDP01419",
+     "HGDP00926",
+     "HGDP00460",
+     "HGDP01090",
+     "HGDP00917",
+     "HGDP00912"
+    ],
+    "mean_pair_bp": 0.0004962860827962991,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0009037990196078432,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002510552832244009
+     ],
+     [
+      0,
+      2,
+      0.00020154403224704516
+     ],
+     [
+      0,
+      3,
+      0.00019945909398242056
+     ],
+     [
+      0,
+      4,
+      0.00030126633986928106
+     ],
+     [
+      0,
+      5,
+      0.0002493238674780257
+     ],
+     [
+      0,
+      6,
+      0.0006067461949814892
+     ],
+     [
+      0,
+      7,
+      0.00020014926385779228
+     ],
+     [
+      0,
+      8,
+      0.0006025326797385621
+     ],
+     [
+      0,
+      9,
+      0.0005485125084516566
+     ],
+     [
+      0,
+      10,
+      0.0005485125084516566
+     ],
+     [
+      0,
+      11,
+      0.0003002238957866884
+     ],
+     [
+      0,
+      12,
+      0.0005983772819472616
+     ],
+     [
+      1,
+      2,
+      0.00025193004030880646
+     ],
+     [
+      1,
+      3,
+      0.00024846708442827307
+     ],
+     [
+      1,
+      4,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      5,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      6,
+      0.0006527437363834423
+     ],
+     [
+      1,
+      7,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      8,
+      0.0006504851075378249
+     ],
+     [
+      1,
+      9,
+      0.0005983772819472616
+     ],
+     [
+      1,
+      10,
+      0.0005485125084516566
+     ],
+     [
+      1,
+      11,
+      0.00024846708442827307
+     ],
+     [
+      1,
+      12,
+      0.0005466275857422007
+     ],
+     [
+      2,
+      3,
+      0.00020154403224704516
+     ],
+     [
+      2,
+      4,
+      0.00030231604837056776
+     ],
+     [
+      2,
+      5,
+      0.00025193004030880646
+     ],
+     [
+      2,
+      6,
+      0.0005581355349157207
+     ],
+     [
+      2,
+      7,
+      0.00020154403224704516
+     ],
+     [
+      2,
+      8,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      9,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      10,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      11,
+      0.00030231604837056776
+     ],
+     [
+      2,
+      12,
+      0.0005038600806176129
+     ],
+     [
+      3,
+      4,
+      0.00029816050131392766
+     ],
+     [
+      3,
+      5,
+      0.00024677106337415517
+     ],
+     [
+      3,
+      6,
+      0.0006025326797385621
+     ],
+     [
+      3,
+      7,
+      0.00019809293580445877
+     ],
+     [
+      3,
+      8,
+      0.0006004477915733768
+     ],
+     [
+      3,
+      9,
+      0.0005410497532346272
+     ],
+     [
+      3,
+      10,
+      0.0005428963394231414
+     ],
+     [
+      3,
+      11,
+      0.0002951180472188875
+     ],
+     [
+      3,
+      12,
+      0.000590236094437775
+     ],
+     [
+      4,
+      5,
+      4.986477349560514e-05
+     ],
+     [
+      4,
+      6,
+      0.0006046320967411355
+     ],
+     [
+      4,
+      7,
+      0.0005003731596444807
+     ],
+     [
+      4,
+      8,
+      0.0008033769063180828
+     ],
+     [
+      4,
+      9,
+      0.0005983772819472616
+     ],
+     [
+      4,
+      10,
+      0.0004986477349560514
+     ],
+     [
+      4,
+      11,
+      0.0
+     ],
+     [
+      4,
+      12,
+      0.0004969341688565461
+     ],
+     [
+      5,
+      6,
+      0.0006046320967411355
+     ],
+     [
+      5,
+      7,
+      0.0004457091055600322
+     ],
+     [
+      5,
+      8,
+      0.0008005970554311691
+     ],
+     [
+      5,
+      9,
+      0.0005447555734622616
+     ],
+     [
+      5,
+      10,
+      0.0004935421267483103
+     ],
+     [
+      5,
+      11,
+      4.952323395111469e-05
+     ],
+     [
+      5,
+      12,
+      0.0005447555734622616
+     ],
+     [
+      6,
+      7,
+      0.0006550181048028969
+     ],
+     [
+      6,
+      8,
+      0.0006067461949814892
+     ],
+     [
+      6,
+      9,
+      0.000853587962962963
+     ],
+     [
+      6,
+      10,
+      0.000856562137049942
+     ],
+     [
+      6,
+      11,
+      0.0006527437363834423
+     ],
+     [
+      6,
+      12,
+      0.000853587962962963
+     ],
+     [
+      7,
+      8,
+      0.0004503358436800326
+     ],
+     [
+      7,
+      9,
+      0.0005963210026278553
+     ],
+     [
+      7,
+      10,
+      0.0005942788074133763
+     ],
+     [
+      7,
+      11,
+      0.0004969341688565461
+     ],
+     [
+      7,
+      12,
+      0.0005963210026278553
+     ],
+     [
+      8,
+      9,
+      0.0009037990196078432
+     ],
+     [
+      8,
+      10,
+      0.0009006716873600652
+     ],
+     [
+      8,
+      11,
+      0.0008506343713956171
+     ],
+     [
+      8,
+      12,
+      0.0009006716873600652
+     ],
+     [
+      9,
+      10,
+      0.0005447555734622616
+     ],
+     [
+      9,
+      11,
+      0.0005922505520979723
+     ],
+     [
+      9,
+      12,
+      0.0008883758281469584
+     ],
+     [
+      10,
+      11,
+      0.0004952323395111469
+     ],
+     [
+      10,
+      12,
+      0.0008418949771689497
+     ],
+     [
+      11,
+      12,
+      0.0005428963394231414
+     ]
+    ],
+    "silhouette_k2": 0.3775737342103525,
+    "between_over_within": 1.7032980843276146,
+    "cluster_sizes": [
+     2,
+     11
+    ],
+    "labels": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.0006833625364431248,
+    "hg_vs_yor_over_within_groups": 1.1710195841364794
+   }
+  },
+  "ge90": {
+   "n_hom_old": 13,
+   "n_kept": 13,
+   "kept": true,
+   "kept_idx": [
+    2,
+    16,
+    19,
+    30,
+    38,
+    45,
+    58,
+    63,
+    65,
+    66,
+    71,
+    72,
+    73
+   ],
+   "full_pi_within_bp": 0.0008547435445885305,
+   "full_dxy_bp": 0.005888535856877486,
+   "inner60_pi_within_bp": 0.000665239734032195,
+   "inner60_dxy_bp": 0.0046134413081763415,
+   "inner40_pi_within_bp": 0.0005864528636327128,
+   "inner40_dxy_bp": 0.003009879218020609,
+   "inner30_pi_within_bp": 0.000496286082796299,
+   "inner30_dxy_bp": 0.0031165388324449856,
+   "inner20_pi_within_bp": 0.0005969644401046749,
+   "inner20_dxy_bp": 0.003354710326447393,
+   "central10kb_pi_within_bp": 0.0005062775166853018,
+   "central10kb_dxy_bp": 0.0031622287227804783,
+   "gene": {
+    "n": 13,
+    "pops": [
+     "BantuKenya",
+     "Biaka",
+     "BantuSouthAfrica",
+     "Yoruba",
+     "Mandenka",
+     "Mandenka",
+     "Yoruba",
+     "BantuKenya",
+     "Yoruba",
+     "Biaka",
+     "Biaka",
+     "Mandenka",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP01408",
+     "HGDP00459",
+     "HGDP01031",
+     "HGDP00941",
+     "HGDP01283",
+     "HGDP00905",
+     "HGDP00939",
+     "HGDP01419",
+     "HGDP00926",
+     "HGDP00460",
+     "HGDP01090",
+     "HGDP00917",
+     "HGDP00912"
+    ],
+    "mean_pair_bp": 0.0004962860827962991,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0009037990196078432,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002510552832244009
+     ],
+     [
+      0,
+      2,
+      0.00020154403224704516
+     ],
+     [
+      0,
+      3,
+      0.00019945909398242056
+     ],
+     [
+      0,
+      4,
+      0.00030126633986928106
+     ],
+     [
+      0,
+      5,
+      0.0002493238674780257
+     ],
+     [
+      0,
+      6,
+      0.0006067461949814892
+     ],
+     [
+      0,
+      7,
+      0.00020014926385779228
+     ],
+     [
+      0,
+      8,
+      0.0006025326797385621
+     ],
+     [
+      0,
+      9,
+      0.0005485125084516566
+     ],
+     [
+      0,
+      10,
+      0.0005485125084516566
+     ],
+     [
+      0,
+      11,
+      0.0003002238957866884
+     ],
+     [
+      0,
+      12,
+      0.0005983772819472616
+     ],
+     [
+      1,
+      2,
+      0.00025193004030880646
+     ],
+     [
+      1,
+      3,
+      0.00024846708442827307
+     ],
+     [
+      1,
+      4,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      5,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      6,
+      0.0006527437363834423
+     ],
+     [
+      1,
+      7,
+      0.0002493238674780257
+     ],
+     [
+      1,
+      8,
+      0.0006504851075378249
+     ],
+     [
+      1,
+      9,
+      0.0005983772819472616
+     ],
+     [
+      1,
+      10,
+      0.0005485125084516566
+     ],
+     [
+      1,
+      11,
+      0.00024846708442827307
+     ],
+     [
+      1,
+      12,
+      0.0005466275857422007
+     ],
+     [
+      2,
+      3,
+      0.00020154403224704516
+     ],
+     [
+      2,
+      4,
+      0.00030231604837056776
+     ],
+     [
+      2,
+      5,
+      0.00025193004030880646
+     ],
+     [
+      2,
+      6,
+      0.0005581355349157207
+     ],
+     [
+      2,
+      7,
+      0.00020154403224704516
+     ],
+     [
+      2,
+      8,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      9,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      10,
+      0.0005542460886793742
+     ],
+     [
+      2,
+      11,
+      0.00030231604837056776
+     ],
+     [
+      2,
+      12,
+      0.0005038600806176129
+     ],
+     [
+      3,
+      4,
+      0.00029816050131392766
+     ],
+     [
+      3,
+      5,
+      0.00024677106337415517
+     ],
+     [
+      3,
+      6,
+      0.0006025326797385621
+     ],
+     [
+      3,
+      7,
+      0.00019809293580445877
+     ],
+     [
+      3,
+      8,
+      0.0006004477915733768
+     ],
+     [
+      3,
+      9,
+      0.0005410497532346272
+     ],
+     [
+      3,
+      10,
+      0.0005428963394231414
+     ],
+     [
+      3,
+      11,
+      0.0002951180472188875
+     ],
+     [
+      3,
+      12,
+      0.000590236094437775
+     ],
+     [
+      4,
+      5,
+      4.986477349560514e-05
+     ],
+     [
+      4,
+      6,
+      0.0006046320967411355
+     ],
+     [
+      4,
+      7,
+      0.0005003731596444807
+     ],
+     [
+      4,
+      8,
+      0.0008033769063180828
+     ],
+     [
+      4,
+      9,
+      0.0005983772819472616
+     ],
+     [
+      4,
+      10,
+      0.0004986477349560514
+     ],
+     [
+      4,
+      11,
+      0.0
+     ],
+     [
+      4,
+      12,
+      0.0004969341688565461
+     ],
+     [
+      5,
+      6,
+      0.0006046320967411355
+     ],
+     [
+      5,
+      7,
+      0.0004457091055600322
+     ],
+     [
+      5,
+      8,
+      0.0008005970554311691
+     ],
+     [
+      5,
+      9,
+      0.0005447555734622616
+     ],
+     [
+      5,
+      10,
+      0.0004935421267483103
+     ],
+     [
+      5,
+      11,
+      4.952323395111469e-05
+     ],
+     [
+      5,
+      12,
+      0.0005447555734622616
+     ],
+     [
+      6,
+      7,
+      0.0006550181048028969
+     ],
+     [
+      6,
+      8,
+      0.0006067461949814892
+     ],
+     [
+      6,
+      9,
+      0.000853587962962963
+     ],
+     [
+      6,
+      10,
+      0.000856562137049942
+     ],
+     [
+      6,
+      11,
+      0.0006527437363834423
+     ],
+     [
+      6,
+      12,
+      0.000853587962962963
+     ],
+     [
+      7,
+      8,
+      0.0004503358436800326
+     ],
+     [
+      7,
+      9,
+      0.0005963210026278553
+     ],
+     [
+      7,
+      10,
+      0.0005942788074133763
+     ],
+     [
+      7,
+      11,
+      0.0004969341688565461
+     ],
+     [
+      7,
+      12,
+      0.0005963210026278553
+     ],
+     [
+      8,
+      9,
+      0.0009037990196078432
+     ],
+     [
+      8,
+      10,
+      0.0009006716873600652
+     ],
+     [
+      8,
+      11,
+      0.0008506343713956171
+     ],
+     [
+      8,
+      12,
+      0.0009006716873600652
+     ],
+     [
+      9,
+      10,
+      0.0005447555734622616
+     ],
+     [
+      9,
+      11,
+      0.0005922505520979723
+     ],
+     [
+      9,
+      12,
+      0.0008883758281469584
+     ],
+     [
+      10,
+      11,
+      0.0004952323395111469
+     ],
+     [
+      10,
+      12,
+      0.0008418949771689497
+     ],
+     [
+      11,
+      12,
+      0.0005428963394231414
+     ]
+    ],
+    "silhouette_k2": 0.3775737342103525,
+    "between_over_within": 1.7032980843276146,
+    "cluster_sizes": [
+     2,
+     11
+    ],
+    "labels": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.0006833625364431248,
+    "hg_vs_yor_over_within_groups": 1.1710195841364794
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr16_12306000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 66,
+  "s38": 12212143,
+  "e38": 12246143,
+  "ch": "16",
+  "carriers": {
+   "HGDP00471": {
+    "intact": 0.7424242424242424,
+    "het": 0.25757575757575757,
+    "pop": "Mbuti"
+   },
+   "HGDP00463": {
+    "intact": 0.9545454545454546,
+    "het": 0.045454545454545456,
+    "pop": "Mbuti"
+   },
+   "HGDP00936": {
+    "intact": 0.7878787878787878,
+    "het": 0.21212121212121213,
+    "pop": "Yoruba"
+   },
+   "HGDP00474": {
+    "intact": 0.9848484848484849,
+    "het": 0.015151515151515152,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    3,
+    47,
+    87,
+    93
+   ],
+   "full_pi_within_bp": 0.0008423494037871785,
+   "full_dxy_bp": 0.0028855842129121264,
+   "inner60_pi_within_bp": 0.0006646654761916023,
+   "inner60_dxy_bp": 0.002795974991052551,
+   "inner40_pi_within_bp": 0.0005461873572609404,
+   "inner40_dxy_bp": 0.003177045235018568,
+   "inner30_pi_within_bp": 0.000492438419702211,
+   "inner30_dxy_bp": 0.002765660224988234,
+   "inner20_pi_within_bp": 0.0005060352691372209,
+   "inner20_dxy_bp": 0.0027222460264982196,
+   "central10kb_pi_within_bp": 0.0005030797923199871,
+   "central10kb_dxy_bp": 0.0028151830325140992,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mbuti",
+     "Mbuti",
+     "Yoruba",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00471",
+     "HGDP00463",
+     "HGDP00936",
+     "HGDP00474"
+    ],
+    "mean_pair_bp": 0.000492438419702211,
+    "min_pair_bp": 0.00015194449872972445,
+    "max_pair_bp": 0.0006562459420854435,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.00046042242400315837
+     ],
+     [
+      0,
+      2,
+      0.0005646332607116921
+     ],
+     [
+      0,
+      3,
+      0.0006098039215686275
+     ],
+     [
+      1,
+      2,
+      0.0005115804711146204
+     ],
+     [
+      1,
+      3,
+      0.00015194449872972445
+     ],
+     [
+      2,
+      3,
+      0.0006562459420854435
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.417526593756934,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0005774865579705853,
+    "hg_vs_yor_over_within_groups": 1.417526593756934
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    47,
+    93
+   ],
+   "full_pi_within_bp": 0.00039916769767180295,
+   "full_dxy_bp": 0.0028723349796533062,
+   "inner60_pi_within_bp": 0.00020151616927358218,
+   "inner60_dxy_bp": 0.0028110087075092524,
+   "inner40_pi_within_bp": 0.00015151515151515154,
+   "inner40_dxy_bp": 0.003197145015083629,
+   "inner30_pi_within_bp": 0.00015194449872972445,
+   "inner30_dxy_bp": 0.0027568043665286766,
+   "inner20_pi_within_bp": 7.731958762886599e-05,
+   "inner20_dxy_bp": 0.0026142718179855925,
+   "central10kb_pi_within_bp": 0.00015519031141868512,
+   "central10kb_dxy_bp": 0.0028057359240457576
+  }
+ },
+ "34kb_afr10_ge50_chr1_249160000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 77,
+  "s38": 248865801,
+  "e38": 248899801,
+  "ch": "1",
+  "carriers": {
+   "HGDP01405": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP01286": {
+    "intact": 0.974025974025974,
+    "het": 0.025974025974025976,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    10,
+    89
+   ],
+   "full_pi_within_bp": 0.00012751054249160175,
+   "full_dxy_bp": 0.003451335718657755,
+   "inner60_pi_within_bp": 0.000156062424969988,
+   "inner60_dxy_bp": 0.0038417282269798307,
+   "inner40_pi_within_bp": 0.0001139705882352941,
+   "inner40_dxy_bp": 0.003039930552731804,
+   "inner30_pi_within_bp": 0.00015255064681474247,
+   "inner30_dxy_bp": 0.0014923218541069425,
+   "inner20_pi_within_bp": 0.00023155671108222292,
+   "inner20_dxy_bp": 0.0016464150065698996,
+   "central10kb_pi_within_bp": 0.00015569620253164557,
+   "central10kb_dxy_bp": 0.001474702226388977
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    10,
+    89
+   ],
+   "full_pi_within_bp": 0.00012751054249160175,
+   "full_dxy_bp": 0.003451335718657755,
+   "inner60_pi_within_bp": 0.000156062424969988,
+   "inner60_dxy_bp": 0.0038417282269798307,
+   "inner40_pi_within_bp": 0.0001139705882352941,
+   "inner40_dxy_bp": 0.003039930552731804,
+   "inner30_pi_within_bp": 0.00015255064681474247,
+   "inner30_dxy_bp": 0.0014923218541069425,
+   "inner20_pi_within_bp": 0.00023155671108222292,
+   "inner20_dxy_bp": 0.0016464150065698996,
+   "central10kb_pi_within_bp": 0.00015569620253164557,
+   "central10kb_dxy_bp": 0.001474702226388977
+  }
+ },
+ "34kb_afr10_ge50_chr8_115920000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 34,
+  "s38": 114907771,
+  "e38": 114941771,
+  "ch": "8",
+  "carriers": {
+   "HGDP00937": {
+    "intact": 0.9705882352941176,
+    "het": 0.029411764705882353,
+    "pop": "Yoruba"
+   },
+   "HGDP01406": {
+    "intact": 0.7647058823529411,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00907": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00911": {
+    "intact": 0.7647058823529411,
+    "het": 0.23529411764705882,
+    "pop": "Mandenka"
+   },
+   "HGDP00910": {
+    "intact": 0.7647058823529411,
+    "het": 0.20588235294117646,
+    "pop": "Mandenka"
+   },
+   "HGDP00920": {
+    "intact": 0.7647058823529411,
+    "het": 0.20588235294117646,
+    "pop": "Yoruba"
+   },
+   "HGDP01090": {
+    "intact": 0.9705882352941176,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01032": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00932": {
+    "intact": 0.9411764705882353,
+    "het": 0.058823529411764705,
+    "pop": "Yoruba"
+   },
+   "HGDP00991": {
+    "intact": 0.9411764705882353,
+    "het": 0.058823529411764705,
+    "pop": "San"
+   },
+   "HGDP01034": {
+    "intact": 0.9705882352941176,
+    "het": 0.029411764705882353,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP01035": {
+    "intact": 0.7647058823529411,
+    "het": 0.17647058823529413,
+    "pop": "BantuSouthAfrica"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 12,
+   "n_kept": 12,
+   "kept": true,
+   "kept_idx": [
+    5,
+    21,
+    22,
+    26,
+    42,
+    54,
+    71,
+    84,
+    85,
+    86,
+    91,
+    98
+   ],
+   "full_pi_within_bp": 0.0011178014364417903,
+   "full_dxy_bp": 0.002463504585148299,
+   "inner60_pi_within_bp": 0.0008187722178265727,
+   "inner60_dxy_bp": 0.002506424405563221,
+   "inner40_pi_within_bp": 0.0007068785368991066,
+   "inner40_dxy_bp": 0.002085516102317393,
+   "inner30_pi_within_bp": 0.0007568522820035773,
+   "inner30_dxy_bp": 0.002015280909900457,
+   "inner20_pi_within_bp": 0.0006725661801309776,
+   "inner20_dxy_bp": 0.0017459083515126053,
+   "central10kb_pi_within_bp": 0.0007724727745386414,
+   "central10kb_dxy_bp": 0.00195640315172078,
+   "gene": {
+    "n": 12,
+    "pops": [
+     "Yoruba",
+     "BantuKenya",
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "Yoruba",
+     "Biaka",
+     "San",
+     "Yoruba",
+     "San",
+     "BantuSouthAfrica",
+     "BantuSouthAfrica"
+    ],
+    "samples": [
+     "HGDP00937",
+     "HGDP01406",
+     "HGDP00907",
+     "HGDP00911",
+     "HGDP00910",
+     "HGDP00920",
+     "HGDP01090",
+     "HGDP01032",
+     "HGDP00932",
+     "HGDP00991",
+     "HGDP01034",
+     "HGDP01035"
+    ],
+    "mean_pair_bp": 0.0007568522820035771,
+    "min_pair_bp": 4.9445865302642796e-05,
+    "max_pair_bp": 0.0013467492260061918,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0007548152004164498
+     ],
+     [
+      0,
+      2,
+      0.0008592592592592592
+     ],
+     [
+      0,
+      3,
+      0.0008708708708708708
+     ],
+     [
+      0,
+      4,
+      0.0006600140056022409
+     ],
+     [
+      0,
+      5,
+      0.0006512913535458236
+     ],
+     [
+      0,
+      6,
+      0.0007481940144478843
+     ],
+     [
+      0,
+      7,
+      0.0006456032194537203
+     ],
+     [
+      0,
+      8,
+      0.0006952650055655449
+     ],
+     [
+      0,
+      9,
+      0.0006952650055655449
+     ],
+     [
+      0,
+      10,
+      0.000698314413484692
+     ],
+     [
+      0,
+      11,
+      0.0007449267916773696
+     ],
+     [
+      1,
+      2,
+      0.0009138655462184874
+     ],
+     [
+      1,
+      3,
+      0.0005145949782627983
+     ],
+     [
+      1,
+      4,
+      0.0003059878659984173
+     ],
+     [
+      1,
+      5,
+      0.00030326797385620913
+     ],
+     [
+      1,
+      6,
+      0.000808714596949891
+     ],
+     [
+      1,
+      7,
+      0.0009057782404997397
+     ],
+     [
+      1,
+      8,
+      0.0007548152004164498
+     ],
+     [
+      1,
+      9,
+      0.0009560992538608364
+     ],
+     [
+      1,
+      10,
+      0.0007581699346405228
+     ],
+     [
+      1,
+      11,
+      0.0005032101336109665
+     ],
+     [
+      2,
+      3,
+      0.0005122769828652181
+     ],
+     [
+      2,
+      4,
+      0.0010199595533280576
+     ],
+     [
+      2,
+      5,
+      0.0010154061624649859
+     ],
+     [
+      2,
+      6,
+      0.0013200280112044818
+     ],
+     [
+      2,
+      7,
+      0.0006065359477124183
+     ],
+     [
+      2,
+      8,
+      0.0005559912854030501
+     ],
+     [
+      2,
+      9,
+      0.0006570806100217864
+     ],
+     [
+      2,
+      10,
+      0.0005559912854030501
+     ],
+     [
+      2,
+      11,
+      0.000808714596949891
+     ],
+     [
+      3,
+      4,
+      0.0007204329695679176
+     ],
+     [
+      3,
+      5,
+      0.0007171877760113053
+     ],
+     [
+      3,
+      6,
+      0.0011321089521781561
+     ],
+     [
+      3,
+      7,
+      0.0008196431725843489
+     ],
+     [
+      3,
+      8,
+      0.0007171877760113053
+     ],
+     [
+      3,
+      9,
+      0.0008708708708708708
+     ],
+     [
+      3,
+      10,
+      0.0007171877760113053
+     ],
+     [
+      3,
+      11,
+      0.0007171877760113053
+     ],
+     [
+      4,
+      5,
+      0.00030462184873949577
+     ],
+     [
+      4,
+      6,
+      0.0005099797766640288
+     ],
+     [
+      4,
+      7,
+      0.0010154061624649859
+     ],
+     [
+      4,
+      8,
+      0.0006600140056022409
+     ],
+     [
+      4,
+      9,
+      0.0010661764705882353
+     ],
+     [
+      4,
+      10,
+      0.0006629737096632374
+     ],
+     [
+      4,
+      11,
+      0.0007107843137254901
+     ],
+     [
+      5,
+      6,
+      0.0005032101336109665
+     ],
+     [
+      5,
+      7,
+      0.0010019866977628055
+     ],
+     [
+      5,
+      8,
+      0.0006512913535458236
+     ],
+     [
+      5,
+      9,
+      0.0010520860326509458
+     ],
+     [
+      5,
+      10,
+      0.0006541731736942564
+     ],
+     [
+      5,
+      11,
+      0.0007013906884339639
+     ],
+     [
+      6,
+      7,
+      0.0012968696250429995
+     ],
+     [
+      6,
+      8,
+      0.0007481940144478843
+     ],
+     [
+      6,
+      9,
+      0.0013467492260061918
+     ],
+     [
+      6,
+      10,
+      0.0007514900233221041
+     ],
+     [
+      6,
+      11,
+      0.0010973512211902303
+     ],
+     [
+      7,
+      8,
+      0.000844250363901019
+     ],
+     [
+      7,
+      9,
+      4.9445865302642796e-05
+     ],
+     [
+      7,
+      10,
+      0.000844250363901019
+     ],
+     [
+      7,
+      11,
+      0.0005959414333418957
+     ],
+     [
+      8,
+      9,
+      0.0008939121500128436
+     ],
+     [
+      8,
+      10,
+      0.0005486756105951151
+     ],
+     [
+      8,
+      11,
+      0.000844250363901019
+     ],
+     [
+      9,
+      10,
+      0.0008939121500128436
+     ],
+     [
+      9,
+      11,
+      0.0006427962489343563
+     ],
+     [
+      10,
+      11,
+      0.0008479532163742689
+     ]
+    ],
+    "silhouette_k2": 0.24943860733783377,
+    "between_over_within": 1.2974741086718804,
+    "cluster_sizes": [
+     4,
+     8
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "minor_cluster_size": 4,
+    "hg_vs_yor_bp": 0.0007925224035392906,
+    "hg_vs_yor_over_within_groups": 1.0136907250345504
+   }
+  },
+  "ge90": {
+   "n_hom_old": 12,
+   "n_kept": 7,
+   "kept": true,
+   "kept_idx": [
+    5,
+    22,
+    71,
+    84,
+    85,
+    86,
+    91
+   ],
+   "full_pi_within_bp": 0.000857868616817624,
+   "full_dxy_bp": 0.0026258210663775367,
+   "inner60_pi_within_bp": 0.0007424477736884162,
+   "inner60_dxy_bp": 0.002563151444097268,
+   "inner40_pi_within_bp": 0.0006718135082293483,
+   "inner40_dxy_bp": 0.002148797159751801,
+   "inner30_pi_within_bp": 0.0007740608309555284,
+   "inner30_dxy_bp": 0.0021261506884128205,
+   "inner20_pi_within_bp": 0.000642444849400714,
+   "inner20_dxy_bp": 0.0018100713436202092,
+   "central10kb_pi_within_bp": 0.0007898968783961593,
+   "central10kb_dxy_bp": 0.00206981274640747,
+   "gene": {
+    "n": 7,
+    "pops": [
+     "Yoruba",
+     "Mandenka",
+     "Biaka",
+     "San",
+     "Yoruba",
+     "San",
+     "BantuSouthAfrica"
+    ],
+    "samples": [
+     "HGDP00937",
+     "HGDP00907",
+     "HGDP01090",
+     "HGDP01032",
+     "HGDP00932",
+     "HGDP00991",
+     "HGDP01034"
+    ],
+    "mean_pair_bp": 0.0007740608309555284,
+    "min_pair_bp": 4.9445865302642796e-05,
+    "max_pair_bp": 0.0013467492260061918,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0008592592592592592
+     ],
+     [
+      0,
+      2,
+      0.0007481940144478843
+     ],
+     [
+      0,
+      3,
+      0.0006456032194537203
+     ],
+     [
+      0,
+      4,
+      0.0006952650055655449
+     ],
+     [
+      0,
+      5,
+      0.0006952650055655449
+     ],
+     [
+      0,
+      6,
+      0.000698314413484692
+     ],
+     [
+      1,
+      2,
+      0.0013200280112044818
+     ],
+     [
+      1,
+      3,
+      0.0006065359477124183
+     ],
+     [
+      1,
+      4,
+      0.0005559912854030501
+     ],
+     [
+      1,
+      5,
+      0.0006570806100217864
+     ],
+     [
+      1,
+      6,
+      0.0005559912854030501
+     ],
+     [
+      2,
+      3,
+      0.0012968696250429995
+     ],
+     [
+      2,
+      4,
+      0.0007481940144478843
+     ],
+     [
+      2,
+      5,
+      0.0013467492260061918
+     ],
+     [
+      2,
+      6,
+      0.0007514900233221041
+     ],
+     [
+      3,
+      4,
+      0.000844250363901019
+     ],
+     [
+      3,
+      5,
+      4.9445865302642796e-05
+     ],
+     [
+      3,
+      6,
+      0.000844250363901019
+     ],
+     [
+      4,
+      5,
+      0.0008939121500128436
+     ],
+     [
+      4,
+      6,
+      0.0005486756105951151
+     ],
+     [
+      5,
+      6,
+      0.0008939121500128436
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.5461165765629474,
+    "cluster_sizes": [
+     1,
+     6
+    ],
+    "labels": [
+     1,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0007625697946381494,
+    "hg_vs_yor_over_within_groups": 0.9574289733149803
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr11_574000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 72,
+  "s38": 574000,
+  "e38": 608000,
+  "ch": "11",
+  "carriers": {
+   "HGDP00475": {
+    "intact": 0.9295774647887324,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00910": {
+    "intact": 0.8309859154929577,
+    "het": 0.16901408450704225,
+    "pop": "Mandenka"
+   },
+   "HGDP01032": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    8,
+    42,
+    84
+   ],
+   "full_pi_within_bp": 0.0011195883638120323,
+   "full_dxy_bp": 0.0035739262224527084,
+   "inner60_pi_within_bp": 0.0012681493004872743,
+   "inner60_dxy_bp": 0.004019832444675583,
+   "inner40_pi_within_bp": 0.0014903927892411391,
+   "inner40_dxy_bp": 0.004723728662938512,
+   "inner30_pi_within_bp": 0.0017417601270495464,
+   "inner30_dxy_bp": 0.005013786257046433,
+   "inner20_pi_within_bp": 0.0019447275609913934,
+   "inner20_dxy_bp": 0.005761623397793331,
+   "central10kb_pi_within_bp": 0.0017808170117917744,
+   "central10kb_dxy_bp": 0.005014717802004069
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    8,
+    84
+   ],
+   "full_pi_within_bp": 0.001284232868405094,
+   "full_dxy_bp": 0.003636728415716937,
+   "inner60_pi_within_bp": 0.0013382828859699219,
+   "inner60_dxy_bp": 0.004101768143913445,
+   "inner40_pi_within_bp": 0.0016625093075204767,
+   "inner40_dxy_bp": 0.0048434804731579935,
+   "inner30_pi_within_bp": 0.0019881221719457013,
+   "inner30_dxy_bp": 0.005185069869707505,
+   "inner20_pi_within_bp": 0.0020180547466511355,
+   "inner20_dxy_bp": 0.005977788734125877,
+   "central10kb_pi_within_bp": 0.0020325657894736844,
+   "central10kb_dxy_bp": 0.005189698621353503
+  }
+ },
+ "20kb_afr10_ge42_chr4_21040000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 57,
+  "s38": 21038377,
+  "e38": 21058377,
+  "ch": "4",
+  "carriers": {
+   "HGDP00907": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00910": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00905": {
+    "intact": 0.7192982456140351,
+    "het": 0.2807017543859649,
+    "pop": "Mandenka"
+   },
+   "HGDP00476": {
+    "intact": 0.7719298245614035,
+    "het": 0.21052631578947367,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    22,
+    42,
+    45,
+    83
+   ],
+   "full_pi_within_bp": 0.0005220962895615667,
+   "full_dxy_bp": 0.0035619087211222742,
+   "inner60_pi_within_bp": 0.0002764068219266071,
+   "inner60_dxy_bp": 0.0027795817050821903,
+   "inner40_pi_within_bp": 0.0001986184145515174,
+   "inner40_dxy_bp": 0.002641387786581439,
+   "inner30_pi_within_bp": 0.0002699658955777976,
+   "inner30_dxy_bp": 0.002887150065417388,
+   "inner20_pi_within_bp": 0.00013970387267681438,
+   "inner20_dxy_bp": 0.002671721301885595,
+   "central10kb_pi_within_bp": 0.0002027101905929547,
+   "central10kb_dxy_bp": 0.002537642659110061,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00907",
+     "HGDP00910",
+     "HGDP00905",
+     "HGDP00476"
+    ],
+    "mean_pair_bp": 0.0002699658955777977,
+    "min_pair_bp": 9.124087591240877e-05,
+    "max_pair_bp": 0.0003676470588235294,
+    "pair_bp": [
+     [
+      0,
+      1,
+      9.124087591240877e-05
+     ],
+     [
+      0,
+      2,
+      0.00035714285714285714
+     ],
+     [
+      0,
+      3,
+      0.00026595744680851064
+     ],
+     [
+      1,
+      2,
+      0.0003676470588235294
+     ],
+     [
+      1,
+      3,
+      0.0002737226277372263
+     ],
+     [
+      2,
+      3,
+      0.00026408450704225355
+     ]
+    ],
+    "silhouette_k2": 0.4288073705284141,
+    "between_over_within": 1.7793127808624123,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    22,
+    42
+   ],
+   "full_pi_within_bp": 2.613861386138614e-05,
+   "full_dxy_bp": 0.003687822431538772,
+   "inner60_pi_within_bp": 4.3898809523809523e-05,
+   "inner60_dxy_bp": 0.0027755509567415045,
+   "inner40_pi_within_bp": 6.68918918918919e-05,
+   "inner40_dxy_bp": 0.002703743481000497,
+   "inner30_pi_within_bp": 9.124087591240875e-05,
+   "inner30_dxy_bp": 0.002973998959323874,
+   "inner20_pi_within_bp": 0.0,
+   "inner20_dxy_bp": 0.0026284175936671737,
+   "central10kb_pi_within_bp": 5.323275862068966e-05,
+   "central10kb_dxy_bp": 0.002557731590274644
+  }
+ },
+ "34kb_afr10_ge50_chr7_148796000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 98,
+  "s38": 149098908,
+  "e38": 149132908,
+  "ch": "7",
+  "carriers": {
+   "HGDP00459": {
+    "intact": 0.9897959183673469,
+    "het": 0.01020408163265306,
+    "pop": "Biaka"
+   },
+   "HGDP00454": {
+    "intact": 0.9897959183673469,
+    "het": 0.01020408163265306,
+    "pop": "Biaka"
+   },
+   "HGDP00455": {
+    "intact": 0.9896907216494846,
+    "het": 0.010309278350515464,
+    "pop": "Biaka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    16,
+    76,
+    77
+   ],
+   "full_pi_within_bp": 0.000295349538165755,
+   "full_dxy_bp": 0.0046922310766531125,
+   "inner60_pi_within_bp": 0.0002449417813222463,
+   "inner60_dxy_bp": 0.006066463373501619,
+   "inner40_pi_within_bp": 0.0002398002407180656,
+   "inner40_dxy_bp": 0.006300973135273279,
+   "inner30_pi_within_bp": 0.00022145413937478588,
+   "inner30_dxy_bp": 0.005920148958223829,
+   "inner20_pi_within_bp": 0.00028451767293881077,
+   "inner20_dxy_bp": 0.007110018987361726,
+   "central10kb_pi_within_bp": 0.00022452880512091036,
+   "central10kb_dxy_bp": 0.0060073393926079995
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    16,
+    76,
+    77
+   ],
+   "full_pi_within_bp": 0.000295349538165755,
+   "full_dxy_bp": 0.0046922310766531125,
+   "inner60_pi_within_bp": 0.0002449417813222463,
+   "inner60_dxy_bp": 0.006066463373501619,
+   "inner40_pi_within_bp": 0.0002398002407180656,
+   "inner40_dxy_bp": 0.006300973135273279,
+   "inner30_pi_within_bp": 0.00022145413937478588,
+   "inner30_dxy_bp": 0.005920148958223829,
+   "inner20_pi_within_bp": 0.00028451767293881077,
+   "inner20_dxy_bp": 0.007110018987361726,
+   "central10kb_pi_within_bp": 0.00022452880512091036,
+   "central10kb_dxy_bp": 0.0060073393926079995
+  }
+ },
+ "34kb_afr10_ge50_chr18_63340000": {
+  "source": "original28",
+  "derive_ok": true,
+  "n_def": 70,
+  "s38": 65672764,
+  "e38": 65706764,
+  "ch": "18",
+  "carriers": {
+   "HGDP00464": {
+    "intact": 0.7246376811594203,
+    "het": 0.028985507246376812,
+    "pop": "Biaka"
+   },
+   "HGDP00938": {
+    "intact": 0.7536231884057971,
+    "het": 0.0,
+    "pop": "Yoruba"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    27,
+    56
+   ],
+   "full_pi_within_bp": 0.00016879795396419436,
+   "full_dxy_bp": 0.0023429108485866585,
+   "inner60_pi_within_bp": 0.00012972865914042384,
+   "inner60_dxy_bp": 0.002492987209184901,
+   "inner40_pi_within_bp": 0.00019073852111377464,
+   "inner40_dxy_bp": 0.0014383097099386357,
+   "inner30_pi_within_bp": 0.00015215176979882863,
+   "inner30_dxy_bp": 0.0014312897437880833,
+   "inner20_pi_within_bp": 0.0002298344487495597,
+   "inner20_dxy_bp": 0.001555613378774373,
+   "central10kb_pi_within_bp": 0.00015526315789473683,
+   "central10kb_dxy_bp": 0.0014584838967746396
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  }
+ },
+ "34kb_afr10_ge50_chr5_99490000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 127,
+  "s38": 100154296,
+  "e38": 100188296,
+  "ch": "5",
+  "carriers": {
+   "HGDP00473": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00993": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP01285": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00909": {
+    "intact": 0.9919354838709677,
+    "het": 0.008064516129032258,
+    "pop": "Mandenka"
+   },
+   "HGDP01284": {
+    "intact": 0.8629032258064516,
+    "het": 0.13709677419354838,
+    "pop": "Mandenka"
+   },
+   "HGDP00991": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00936": {
+    "intact": 0.8661417322834646,
+    "het": 0.13385826771653545,
+    "pop": "Yoruba"
+   },
+   "HGDP00987": {
+    "intact": 0.873015873015873,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00915": {
+    "intact": 0.8661417322834646,
+    "het": 0.13385826771653545,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 9,
+   "n_kept": 9,
+   "kept": true,
+   "kept_idx": [
+    9,
+    39,
+    46,
+    74,
+    79,
+    86,
+    87,
+    97,
+    101
+   ],
+   "full_pi_within_bp": 0.0014647036842602703,
+   "full_dxy_bp": 0.005155973987986862,
+   "inner60_pi_within_bp": 0.0014689855409457983,
+   "inner60_dxy_bp": 0.005940341171762196,
+   "inner40_pi_within_bp": 0.0014501388575834673,
+   "inner40_dxy_bp": 0.005971852921087085,
+   "inner30_pi_within_bp": 0.0015646965903630763,
+   "inner30_dxy_bp": 0.005939708565727933,
+   "inner20_pi_within_bp": 0.0014306181915597043,
+   "inner20_dxy_bp": 0.0064246519941140705,
+   "central10kb_pi_within_bp": 0.0015859932155315912,
+   "central10kb_dxy_bp": 0.00593979495904879,
+   "gene": {
+    "n": 9,
+    "pops": [
+     "Biaka",
+     "BantuSouthAfrica",
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "San",
+     "Yoruba",
+     "San",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP00473",
+     "HGDP00993",
+     "HGDP01285",
+     "HGDP00909",
+     "HGDP01284",
+     "HGDP00991",
+     "HGDP00936",
+     "HGDP00987",
+     "HGDP00915"
+    ],
+    "mean_pair_bp": 0.0015646965903630765,
+    "min_pair_bp": 0.0008928571428571429,
+    "max_pair_bp": 0.002108010439670749,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0010760401721664275
+     ],
+     [
+      0,
+      2,
+      0.0016253869969040248
+     ],
+     [
+      0,
+      3,
+      0.0011673741661613099
+     ],
+     [
+      0,
+      4,
+      0.0017942212096106048
+     ],
+     [
+      0,
+      5,
+      0.0015756302521008404
+     ],
+     [
+      0,
+      6,
+      0.0015810078297530616
+     ],
+     [
+      0,
+      7,
+      0.0015756302521008404
+     ],
+     [
+      0,
+      8,
+      0.001639302981466559
+     ],
+     [
+      1,
+      2,
+      0.0013939950980392157
+     ],
+     [
+      1,
+      3,
+      0.0016337080907448305
+     ],
+     [
+      1,
+      4,
+      0.0015117235705471
+     ],
+     [
+      1,
+      5,
+      0.0008928571428571429
+     ],
+     [
+      1,
+      6,
+      0.0018445091347119053
+     ],
+     [
+      1,
+      7,
+      0.001897209395703674
+     ],
+     [
+      1,
+      8,
+      0.001910248635536689
+     ],
+     [
+      2,
+      3,
+      0.0014229070467777554
+     ],
+     [
+      2,
+      4,
+      0.0016979987871437235
+     ],
+     [
+      2,
+      5,
+      0.001050420168067227
+     ],
+     [
+      2,
+      6,
+      0.0015810078297530616
+     ],
+     [
+      2,
+      7,
+      0.002108010439670749
+     ],
+     [
+      2,
+      8,
+      0.0015973630831643002
+     ],
+     [
+      3,
+      4,
+      0.002023326572008114
+     ],
+     [
+      3,
+      5,
+      0.0018406700428515777
+     ],
+     [
+      3,
+      6,
+      0.0014037433155080214
+     ],
+     [
+      3,
+      7,
+      0.0019493844049247606
+     ],
+     [
+      3,
+      8,
+      0.0014557338086749851
+     ],
+     [
+      4,
+      5,
+      0.0011067054808271432
+     ],
+     [
+      4,
+      6,
+      0.0016806722689075631
+     ],
+     [
+      4,
+      7,
+      0.0012691377921031427
+     ],
+     [
+      4,
+      8,
+      0.0016979987871437235
+     ],
+     [
+      5,
+      6,
+      0.0019493844049247606
+     ],
+     [
+      5,
+      7,
+      0.0019238187078109935
+     ],
+     [
+      5,
+      8,
+      0.0019044117647058826
+     ],
+     [
+      6,
+      7,
+      0.001179890560875513
+     ],
+     [
+      6,
+      8,
+      0.0011323529411764706
+     ],
+     [
+      7,
+      8,
+      0.0012352941176470588
+     ]
+    ],
+    "silhouette_k2": 0.20241521541995047,
+    "between_over_within": 1.2508083322474148,
+    "cluster_sizes": [
+     4,
+     5
+    ],
+    "labels": [
+     2,
+     1,
+     1,
+     2,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "minor_cluster_size": 4,
+    "hg_vs_yor_bp": 0.001570094265184445,
+    "hg_vs_yor_over_within_groups": 0.9281200546395671
+   }
+  },
+  "ge90": {
+   "n_hom_old": 9,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    9,
+    39,
+    46,
+    74,
+    86
+   ],
+   "full_pi_within_bp": 0.0012031271341001722,
+   "full_dxy_bp": 0.005320076482171872,
+   "inner60_pi_within_bp": 0.0012030658128599735,
+   "inner60_dxy_bp": 0.00613946451402926,
+   "inner40_pi_within_bp": 0.0012807076418151289,
+   "inner40_dxy_bp": 0.006142434823874041,
+   "inner30_pi_within_bp": 0.001367898917667035,
+   "inner30_dxy_bp": 0.006126404405815333,
+   "inner20_pi_within_bp": 0.001217685559025333,
+   "inner20_dxy_bp": 0.006654678798188372,
+   "central10kb_pi_within_bp": 0.0013756059043543805,
+   "central10kb_dxy_bp": 0.006125634453224653,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "Biaka",
+     "BantuSouthAfrica",
+     "Mandenka",
+     "Mandenka",
+     "San"
+    ],
+    "samples": [
+     "HGDP00473",
+     "HGDP00993",
+     "HGDP01285",
+     "HGDP00909",
+     "HGDP00991"
+    ],
+    "mean_pair_bp": 0.0013678989176670352,
+    "min_pair_bp": 0.0008928571428571429,
+    "max_pair_bp": 0.0018406700428515777,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0010760401721664275
+     ],
+     [
+      0,
+      2,
+      0.0016253869969040248
+     ],
+     [
+      0,
+      3,
+      0.0011673741661613099
+     ],
+     [
+      0,
+      4,
+      0.0015756302521008404
+     ],
+     [
+      1,
+      2,
+      0.0013939950980392157
+     ],
+     [
+      1,
+      3,
+      0.0016337080907448305
+     ],
+     [
+      1,
+      4,
+      0.0008928571428571429
+     ],
+     [
+      2,
+      3,
+      0.0014229070467777554
+     ],
+     [
+      2,
+      4,
+      0.001050420168067227
+     ],
+     [
+      3,
+      4,
+      0.0018406700428515777
+     ]
+    ],
+    "silhouette_k2": 0.2502824992449615,
+    "between_over_within": 1.3577598817196277,
+    "cluster_sizes": [
+     2,
+     3
+    ],
+    "labels": [
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr14_24948000": {
+  "source": "heldout20",
+  "derive_ok": false
+ },
+ "34kb_afr10_ge50_chr11_127642000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 56,
+  "s38": 127772105,
+  "e38": 127806105,
+  "ch": "11",
+  "carriers": {
+   "HGDP01200": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00911": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00905": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00913": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    14,
+    26,
+    45,
+    78
+   ],
+   "full_pi_within_bp": 0.0009053453272225744,
+   "full_dxy_bp": 0.003672562023891533,
+   "inner60_pi_within_bp": 0.0008520884080954865,
+   "inner60_dxy_bp": 0.003640176437210393,
+   "inner40_pi_within_bp": 0.0007558934428032722,
+   "inner40_dxy_bp": 0.003965790302699481,
+   "inner30_pi_within_bp": 0.0004301471554524513,
+   "inner30_dxy_bp": 0.003641373034857428,
+   "inner20_pi_within_bp": 0.00021916345458314427,
+   "inner20_dxy_bp": 0.0032682633039267206,
+   "central10kb_pi_within_bp": 0.00043903316945280294,
+   "central10kb_dxy_bp": 0.003660134262613331,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP01200",
+     "HGDP00911",
+     "HGDP00905",
+     "HGDP00913"
+    ],
+    "mean_pair_bp": 0.0004301471554524513,
+    "min_pair_bp": 5.0397669107803756e-05,
+    "max_pair_bp": 0.000558863221401921,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0005080574740017464
+     ],
+     [
+      0,
+      2,
+      0.00045357902197023386
+     ],
+     [
+      0,
+      3,
+      5.0397669107803756e-05
+     ],
+     [
+      1,
+      2,
+      0.0005060088551549651
+     ],
+     [
+      1,
+      3,
+      0.000558863221401921
+     ],
+     [
+      2,
+      3,
+      0.0005039766910780376
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.560518153323756,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 4,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    14,
+    26,
+    45,
+    78
+   ],
+   "full_pi_within_bp": 0.0009053453272225744,
+   "full_dxy_bp": 0.003672562023891533,
+   "inner60_pi_within_bp": 0.0008520884080954865,
+   "inner60_dxy_bp": 0.003640176437210393,
+   "inner40_pi_within_bp": 0.0007558934428032722,
+   "inner40_dxy_bp": 0.003965790302699481,
+   "inner30_pi_within_bp": 0.0004301471554524513,
+   "inner30_dxy_bp": 0.003641373034857428,
+   "inner20_pi_within_bp": 0.00021916345458314427,
+   "inner20_dxy_bp": 0.0032682633039267206,
+   "central10kb_pi_within_bp": 0.00043903316945280294,
+   "central10kb_dxy_bp": 0.003660134262613331,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "Mandenka"
+    ],
+    "samples": [
+     "HGDP01200",
+     "HGDP00911",
+     "HGDP00905",
+     "HGDP00913"
+    ],
+    "mean_pair_bp": 0.0004301471554524513,
+    "min_pair_bp": 5.0397669107803756e-05,
+    "max_pair_bp": 0.000558863221401921,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0005080574740017464
+     ],
+     [
+      0,
+      2,
+      0.00045357902197023386
+     ],
+     [
+      0,
+      3,
+      5.0397669107803756e-05
+     ],
+     [
+      1,
+      2,
+      0.0005060088551549651
+     ],
+     [
+      1,
+      3,
+      0.000558863221401921
+     ],
+     [
+      2,
+      3,
+      0.0005039766910780376
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.560518153323756,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr5_20462000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 57,
+  "s38": 20461891,
+  "e38": 20495891,
+  "ch": "5",
+  "carriers": {
+   "HGDP01411": {
+    "intact": 0.7368421052631579,
+    "het": 0.2631578947368421,
+    "pop": "BantuKenya"
+   },
+   "HGDP00937": {
+    "intact": 0.7017543859649122,
+    "het": 0.2631578947368421,
+    "pop": "Yoruba"
+   },
+   "HGDP00455": {
+    "intact": 0.7017543859649122,
+    "het": 0.2631578947368421,
+    "pop": "Biaka"
+   },
+   "HGDP01032": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00982": {
+    "intact": 0.7894736842105263,
+    "het": 0.21052631578947367,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 5,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    4,
+    5,
+    77,
+    84,
+    96
+   ],
+   "full_pi_within_bp": 0.0016616292441144094,
+   "full_dxy_bp": 0.0032681982606361276,
+   "inner60_pi_within_bp": 0.0012528234716224413,
+   "inner60_dxy_bp": 0.00404637250441232,
+   "inner40_pi_within_bp": 0.0007630190022188004,
+   "inner40_dxy_bp": 0.004307793289323725,
+   "inner30_pi_within_bp": 0.0008679037318176815,
+   "inner30_dxy_bp": 0.004900217051033557,
+   "inner20_pi_within_bp": 0.0005997681404550688,
+   "inner20_dxy_bp": 0.004523170797202894,
+   "central10kb_pi_within_bp": 0.0008857692168107498,
+   "central10kb_dxy_bp": 0.0049999455417843236,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "BantuKenya",
+     "Yoruba",
+     "Biaka",
+     "San",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP01411",
+     "HGDP00937",
+     "HGDP00455",
+     "HGDP01032",
+     "HGDP00982"
+    ],
+    "mean_pair_bp": 0.0008679037318176817,
+    "min_pair_bp": 0.0002488980088159295,
+    "max_pair_bp": 0.0010660311555452222,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0009683317771553066
+     ],
+     [
+      0,
+      2,
+      0.0009607071174926665
+     ],
+     [
+      0,
+      3,
+      0.001015267767185926
+     ],
+     [
+      0,
+      4,
+      0.0010660311555452222
+     ],
+     [
+      1,
+      2,
+      0.0007078894549945963
+     ],
+     [
+      1,
+      3,
+      0.0009607071174926665
+     ],
+     [
+      1,
+      4,
+      0.0008595800524934385
+     ],
+     [
+      2,
+      3,
+      0.000995592035263718
+     ],
+     [
+      2,
+      4,
+      0.0008960328317373462
+     ],
+     [
+      3,
+      4,
+      0.0002488980088159295
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.2884758860665313,
+    "cluster_sizes": [
+     1,
+     4
+    ],
+    "labels": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0008427255416602337,
+    "hg_vs_yor_over_within_groups": 1.1811023622047245
+   }
+  },
+  "ge90": {
+   "n_hom_old": 5,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    84
+   ]
+  }
+ },
+ "34kb_afr10_ge50_chr5_59596000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 78,
+  "s38": 60300173,
+  "e38": 60334173,
+  "ch": "5",
+  "carriers": {
+   "HGDP01200": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01285": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00992": {
+    "intact": 0.8717948717948718,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00917": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01035": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 5,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    14,
+    46,
+    64,
+    72,
+    98
+   ],
+   "full_pi_within_bp": 0.00047900070325489604,
+   "full_dxy_bp": 0.0032059553912978326,
+   "inner60_pi_within_bp": 0.00046637257094009685,
+   "inner60_dxy_bp": 0.0035613462599673705,
+   "inner40_pi_within_bp": 0.0004835567449624568,
+   "inner40_dxy_bp": 0.0034796798830109667,
+   "inner30_pi_within_bp": 0.0005480412763418407,
+   "inner30_dxy_bp": 0.003604178936829435,
+   "inner20_pi_within_bp": 0.0006061366135239141,
+   "inner20_dxy_bp": 0.00412775414443393,
+   "central10kb_pi_within_bp": 0.0005590021018686775,
+   "central10kb_dxy_bp": 0.003676262515566024,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "San",
+     "Mandenka",
+     "BantuSouthAfrica"
+    ],
+    "samples": [
+     "HGDP01200",
+     "HGDP01285",
+     "HGDP00992",
+     "HGDP00917",
+     "HGDP01035"
+    ],
+    "mean_pair_bp": 0.0005480412763418408,
+    "min_pair_bp": 0.00024509803921568627,
+    "max_pair_bp": 0.0010438596491228068,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.00024594907407407405
+     ],
+     [
+      0,
+      2,
+      0.0009346064814814815
+     ],
+     [
+      0,
+      3,
+      0.00024509803921568627
+     ],
+     [
+      0,
+      4,
+      0.0002972027972027972
+     ],
+     [
+      1,
+      2,
+      0.0007897793263646922
+     ],
+     [
+      1,
+      3,
+      0.00029513888888888884
+     ],
+     [
+      1,
+      4,
+      0.0002982456140350877
+     ],
+     [
+      2,
+      3,
+      0.0009837962962962962
+     ],
+     [
+      2,
+      4,
+      0.0010438596491228068
+     ],
+     [
+      3,
+      4,
+      0.0003467365967365967
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.2562815488320873,
+    "cluster_sizes": [
+     1,
+     4
+    ],
+    "labels": [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 5,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    14,
+    46,
+    72,
+    98
+   ],
+   "full_pi_within_bp": 0.0002170851484501328,
+   "full_dxy_bp": 0.003204780977261379,
+   "inner60_pi_within_bp": 0.0002117054093277256,
+   "inner60_dxy_bp": 0.003575008187635231,
+   "inner40_pi_within_bp": 0.00024461204783244965,
+   "inner40_dxy_bp": 0.0034760309755964263,
+   "inner30_pi_within_bp": 0.00028806183502552186,
+   "inner30_dxy_bp": 0.003639066765651694,
+   "inner20_pi_within_bp": 0.00032120441634597767,
+   "inner20_dxy_bp": 0.004168387905265619,
+   "central10kb_pi_within_bp": 0.0002938230717260323,
+   "central10kb_dxy_bp": 0.0037118481009647277,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Mandenka",
+     "BantuSouthAfrica"
+    ],
+    "samples": [
+     "HGDP01200",
+     "HGDP01285",
+     "HGDP00917",
+     "HGDP01035"
+    ],
+    "mean_pair_bp": 0.0002880618350255218,
+    "min_pair_bp": 0.00024509803921568627,
+    "max_pair_bp": 0.0003467365967365967,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.00024594907407407405
+     ],
+     [
+      0,
+      2,
+      0.00024509803921568627
+     ],
+     [
+      0,
+      3,
+      0.0002972027972027972
+     ],
+     [
+      1,
+      2,
+      0.00029513888888888884
+     ],
+     [
+      1,
+      3,
+      0.0002982456140350877
+     ],
+     [
+      2,
+      3,
+      0.0003467365967365967
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.1984250614530578,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr12_132832000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 38,
+  "s38": 132260034,
+  "e38": 132289414,
+  "ch": "12",
+  "carriers": {
+   "HGDP00469": {
+    "intact": 0.9166666666666666,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00475": {
+    "intact": 0.9210526315789473,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00934": {
+    "intact": 0.9210526315789473,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00472": {
+    "intact": 0.8947368421052632,
+    "het": 0.02631578947368421,
+    "pop": "Biaka"
+   },
+   "HGDP00924": {
+    "intact": 0.8947368421052632,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP01415": {
+    "intact": 0.9166666666666666,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP01419": {
+    "intact": 0.7631578947368421,
+    "het": 0.15789473684210525,
+    "pop": "BantuKenya"
+   },
+   "HGDP00460": {
+    "intact": 0.8947368421052632,
+    "het": 0.02631578947368421,
+    "pop": "Biaka"
+   },
+   "HGDP00991": {
+    "intact": 0.7631578947368421,
+    "het": 0.15789473684210525,
+    "pop": "San"
+   },
+   "HGDP00457": {
+    "intact": 0.8947368421052632,
+    "het": 0.02631578947368421,
+    "pop": "Biaka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 10,
+   "n_kept": 10,
+   "kept": true,
+   "kept_idx": [
+    7,
+    8,
+    31,
+    43,
+    53,
+    61,
+    63,
+    66,
+    86,
+    103
+   ],
+   "full_pi_within_bp": 0.0009731742304998669,
+   "full_dxy_bp": 0.0030806819879151018,
+   "inner60_pi_within_bp": 0.0006685331037237748,
+   "inner60_dxy_bp": 0.002249760314335761,
+   "inner40_pi_within_bp": 0.00035935993944182735,
+   "inner40_dxy_bp": 0.0017546730712670558,
+   "inner30_pi_within_bp": 0.00032801892736260914,
+   "inner30_dxy_bp": 0.0017670770379445938,
+   "inner20_pi_within_bp": 0.00020907086584172056,
+   "inner20_dxy_bp": 0.001964947556808511,
+   "central10kb_pi_within_bp": 0.0003284753152189935,
+   "central10kb_dxy_bp": 0.0017272143348557624,
+   "gene": {
+    "n": 10,
+    "pops": [
+     "Biaka",
+     "Biaka",
+     "Yoruba",
+     "Biaka",
+     "Yoruba",
+     "BantuKenya",
+     "BantuKenya",
+     "Biaka",
+     "San",
+     "Biaka"
+    ],
+    "samples": [
+     "HGDP00469",
+     "HGDP00475",
+     "HGDP00934",
+     "HGDP00472",
+     "HGDP00924",
+     "HGDP01415",
+     "HGDP01419",
+     "HGDP00460",
+     "HGDP00991",
+     "HGDP00457"
+    ],
+    "mean_pair_bp": 0.0003280189273626092,
+    "min_pair_bp": 5.85359944384025e-05,
+    "max_pair_bp": 0.0005877013841615612,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002986287521146144
+     ],
+     [
+      0,
+      2,
+      0.0002379357830613608
+     ],
+     [
+      0,
+      3,
+      0.00023697636458127466
+     ],
+     [
+      0,
+      4,
+      0.00023697636458127466
+     ],
+     [
+      0,
+      5,
+      0.00025331956213860395
+     ],
+     [
+      0,
+      6,
+      0.00035546454687191196
+     ],
+     [
+      0,
+      7,
+      0.000354036978410579
+     ],
+     [
+      0,
+      8,
+      0.0005310554676158684
+     ],
+     [
+      0,
+      9,
+      0.00023602465227371932
+     ],
+     [
+      1,
+      2,
+      0.00030107652877129157
+     ],
+     [
+      1,
+      3,
+      0.0004197867029725437
+     ],
+     [
+      1,
+      4,
+      0.000359817173976466
+     ],
+     [
+      1,
+      5,
+      0.00012831907951125788
+     ],
+     [
+      1,
+      6,
+      0.000359817173976466
+     ],
+     [
+      1,
+      7,
+      0.0003583545025375373
+     ],
+     [
+      1,
+      8,
+      0.0003583545025375373
+     ],
+     [
+      1,
+      9,
+      0.0004180802529604602
+     ],
+     [
+      2,
+      3,
+      0.0001784518372960206
+     ],
+     [
+      2,
+      4,
+      0.0001784518372960206
+     ],
+     [
+      2,
+      5,
+      0.00018998967160395295
+     ],
+     [
+      2,
+      6,
+      0.0002986287521146144
+     ],
+     [
+      2,
+      7,
+      0.00035546454687191196
+     ],
+     [
+      2,
+      8,
+      0.00047395272916254933
+     ],
+     [
+      2,
+      9,
+      0.00017773227343595598
+     ],
+     [
+      3,
+      4,
+      5.900616306842983e-05
+     ],
+     [
+      3,
+      5,
+      0.00031529044214676026
+     ],
+     [
+      3,
+      6,
+      0.00035546454687191196
+     ],
+     [
+      3,
+      7,
+      0.000354036978410579
+     ],
+     [
+      3,
+      8,
+      0.0005877013841615612
+     ],
+     [
+      3,
+      9,
+      5.8770138416156115e-05
+     ],
+     [
+      4,
+      5,
+      0.00031529044214676026
+     ],
+     [
+      4,
+      6,
+      0.00035546454687191196
+     ],
+     [
+      4,
+      7,
+      0.00029503081534214916
+     ],
+     [
+      4,
+      8,
+      0.0005268239499456226
+     ],
+     [
+      4,
+      9,
+      5.85359944384025e-05
+     ],
+     [
+      5,
+      6,
+      0.00025331956213860395
+     ],
+     [
+      5,
+      7,
+      0.00031664945267325496
+     ],
+     [
+      5,
+      8,
+      0.0003719629013680767
+     ],
+     [
+      5,
+      9,
+      0.0003719629013680767
+     ],
+     [
+      6,
+      7,
+      0.00047395272916254933
+     ],
+     [
+      6,
+      8,
+      0.0005310554676158684
+     ],
+     [
+      6,
+      9,
+      0.000354036978410579
+     ],
+     [
+      7,
+      8,
+      0.0005877013841615612
+     ],
+     [
+      7,
+      9,
+      0.0003526208304969367
+     ],
+     [
+      8,
+      9,
+      0.0005694780854278693
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.7756782985922677,
+    "cluster_sizes": [
+     1,
+     9
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.0002717336799959529,
+    "hg_vs_yor_over_within_groups": 0.9706641038441145
+   }
+  },
+  "ge90": {
+   "n_hom_old": 10,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    7,
+    8,
+    31,
+    61
+   ],
+   "full_pi_within_bp": 0.0008043821362015709,
+   "full_dxy_bp": 0.003126057981812413,
+   "inner60_pi_within_bp": 0.0005621360312241503,
+   "inner60_dxy_bp": 0.0021864938668011784,
+   "inner40_pi_within_bp": 0.0003042775161888802,
+   "inner40_dxy_bp": 0.0016873555979142073,
+   "inner30_pi_within_bp": 0.00023487822953351358,
+   "inner30_dxy_bp": 0.0016861893758674449,
+   "inner20_pi_within_bp": 0.00019948818009173102,
+   "inner20_dxy_bp": 0.001970157595208105,
+   "central10kb_pi_within_bp": 0.0002706190253018172,
+   "central10kb_dxy_bp": 0.0016880767017025309,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Biaka",
+     "Yoruba",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00469",
+     "HGDP00475",
+     "HGDP00934",
+     "HGDP01415"
+    ],
+    "mean_pair_bp": 0.00023487822953351364,
+    "min_pair_bp": 0.00012831907951125788,
+    "max_pair_bp": 0.00030107652877129157,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002986287521146144
+     ],
+     [
+      0,
+      2,
+      0.0002379357830613608
+     ],
+     [
+      0,
+      3,
+      0.00025331956213860395
+     ],
+     [
+      1,
+      2,
+      0.00030107652877129157
+     ],
+     [
+      1,
+      3,
+      0.00012831907951125788
+     ],
+     [
+      2,
+      3,
+      0.00018998967160395295
+     ]
+    ],
+    "silhouette_k2": 0.29048005694324674,
+    "between_over_within": 1.4238916956654202,
+    "cluster_sizes": [
+     2,
+     2
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 2,
+    "hg_vs_yor_bp": 0.00026950615591632616,
+    "hg_vs_yor_over_within_groups": 0.902478927457357
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr5_65330000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 67,
+  "s38": 66034172,
+  "e38": 66068172,
+  "ch": "5",
+  "carriers": {
+   "HGDP00939": {
+    "intact": 0.9253731343283582,
+    "het": 0.07462686567164178,
+    "pop": "Yoruba"
+   },
+   "HGDP01090": {
+    "intact": 0.9393939393939394,
+    "het": 0.0,
+    "pop": "Biaka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    58,
+    71
+   ],
+   "full_pi_within_bp": 0.00013640096996245308,
+   "full_dxy_bp": 0.002313952393260028,
+   "inner60_pi_within_bp": 0.00017824769810600638,
+   "inner60_dxy_bp": 0.0018401767729124966,
+   "inner40_pi_within_bp": 0.00019197699240986718,
+   "inner40_dxy_bp": 0.0015937670912090688,
+   "inner30_pi_within_bp": 0.00015410355759070093,
+   "inner30_dxy_bp": 0.0009585784918085601,
+   "inner20_pi_within_bp": 0.00015837104072398192,
+   "inner20_dxy_bp": 0.0011847285335763217,
+   "central10kb_pi_within_bp": 0.00015731707317073168,
+   "central10kb_dxy_bp": 0.0008735692163759507
+  },
+  "ge90": {
+   "n_hom_old": 2,
+   "n_kept": 2,
+   "kept": true,
+   "kept_idx": [
+    58,
+    71
+   ],
+   "full_pi_within_bp": 0.00013640096996245308,
+   "full_dxy_bp": 0.002313952393260028,
+   "inner60_pi_within_bp": 0.00017824769810600638,
+   "inner60_dxy_bp": 0.0018401767729124966,
+   "inner40_pi_within_bp": 0.00019197699240986718,
+   "inner40_dxy_bp": 0.0015937670912090688,
+   "inner30_pi_within_bp": 0.00015410355759070093,
+   "inner30_dxy_bp": 0.0009585784918085601,
+   "inner20_pi_within_bp": 0.00015837104072398192,
+   "inner20_dxy_bp": 0.0011847285335763217,
+   "central10kb_pi_within_bp": 0.00015731707317073168,
+   "central10kb_dxy_bp": 0.0008735692163759507
+  }
+ },
+ "34kb_afr10_ge50_chr5_98322000": {
+  "source": "heldout20",
+  "derive_ok": false
+ },
+ "34kb_afr10_ge50_chr19_50490000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 193,
+  "s38": 49986743,
+  "e38": 50020743,
+  "ch": "19",
+  "carriers": {
+   "HGDP00918": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP01285": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00474": {
+    "intact": 0.9948186528497409,
+    "het": 0.0051813471502590676,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    40,
+    46,
+    93
+   ],
+   "full_pi_within_bp": 0.0003484578595341819,
+   "full_dxy_bp": 0.007190037386933417,
+   "inner60_pi_within_bp": 0.0003777719957046056,
+   "inner60_dxy_bp": 0.007255741779647597,
+   "inner40_pi_within_bp": 0.00033047918434217174,
+   "inner40_dxy_bp": 0.007129850580969634,
+   "inner30_pi_within_bp": 0.00037828923108692127,
+   "inner30_dxy_bp": 0.006589273612046115,
+   "inner20_pi_within_bp": 0.0005093833910952916,
+   "inner20_dxy_bp": 0.007454769685570548,
+   "central10kb_pi_within_bp": 0.00038717729655589263,
+   "central10kb_dxy_bp": 0.006742223660883461
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    40,
+    46,
+    93
+   ],
+   "full_pi_within_bp": 0.0003484578595341819,
+   "full_dxy_bp": 0.007190037386933417,
+   "inner60_pi_within_bp": 0.0003777719957046056,
+   "inner60_dxy_bp": 0.007255741779647597,
+   "inner40_pi_within_bp": 0.00033047918434217174,
+   "inner40_dxy_bp": 0.007129850580969634,
+   "inner30_pi_within_bp": 0.00037828923108692127,
+   "inner30_dxy_bp": 0.006589273612046115,
+   "inner20_pi_within_bp": 0.0005093833910952916,
+   "inner20_dxy_bp": 0.007454769685570548,
+   "central10kb_pi_within_bp": 0.00038717729655589263,
+   "central10kb_dxy_bp": 0.006742223660883461
+  }
+ },
+ "34kb_afr10_ge50_chr13_94162000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 37,
+  "s38": 93509747,
+  "e38": 93543747,
+  "ch": "13",
+  "carriers": {
+   "HGDP00918": {
+    "intact": 0.918918918918919,
+    "het": 0.08108108108108109,
+    "pop": "Mandenka"
+   },
+   "HGDP00910": {
+    "intact": 0.918918918918919,
+    "het": 0.08108108108108109,
+    "pop": "Mandenka"
+   },
+   "HGDP00938": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00939": {
+    "intact": 0.8888888888888888,
+    "het": 0.1111111111111111,
+    "pop": "Yoruba"
+   },
+   "HGDP01284": {
+    "intact": 0.9142857142857143,
+    "het": 0.08571428571428572,
+    "pop": "Mandenka"
+   },
+   "HGDP01414": {
+    "intact": 0.9459459459459459,
+    "het": 0.05405405405405406,
+    "pop": "BantuKenya"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 6,
+   "n_kept": 6,
+   "kept": true,
+   "kept_idx": [
+    40,
+    42,
+    56,
+    58,
+    79,
+    92
+   ],
+   "full_pi_within_bp": 0.00019884622635611438,
+   "full_dxy_bp": 0.0033201417659164756,
+   "inner60_pi_within_bp": 0.00012079868394042752,
+   "inner60_dxy_bp": 0.0033600915739322385,
+   "inner40_pi_within_bp": 7.780483476615989e-05,
+   "inner40_dxy_bp": 0.0033416393540082086,
+   "inner30_pi_within_bp": 0.00010378304860875257,
+   "inner30_dxy_bp": 0.0037032724360114375,
+   "inner20_pi_within_bp": 0.00012835841326804795,
+   "inner20_dxy_bp": 0.0039561413603569654,
+   "central10kb_pi_within_bp": 0.00010604292795399342,
+   "central10kb_dxy_bp": 0.0036637163082654228,
+   "gene": {
+    "n": 6,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Yoruba",
+     "Yoruba",
+     "Mandenka",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00918",
+     "HGDP00910",
+     "HGDP00938",
+     "HGDP00939",
+     "HGDP01284",
+     "HGDP01414"
+    ],
+    "mean_pair_bp": 0.00010378304860875258,
+    "min_pair_bp": 5.071830712483013e-05,
+    "max_pair_bp": 0.0002123336381184598,
+    "pair_bp": [
+     [
+      0,
+      1,
+      5.122549019607843e-05
+     ],
+     [
+      0,
+      2,
+      5.174291938997821e-05
+     ],
+     [
+      0,
+      3,
+      0.00020593161887870725
+     ],
+     [
+      0,
+      4,
+      5.280978370729735e-05
+     ],
+     [
+      0,
+      5,
+      5.071830712483013e-05
+     ],
+     [
+      1,
+      2,
+      5.174291938997821e-05
+     ],
+     [
+      1,
+      3,
+      0.00020593161887870725
+     ],
+     [
+      1,
+      4,
+      5.308340952961495e-05
+     ],
+     [
+      1,
+      5,
+      5.122549019607843e-05
+     ],
+     [
+      2,
+      3,
+      0.00020697167755991285
+     ],
+     [
+      2,
+      4,
+      5.308340952961495e-05
+     ],
+     [
+      2,
+      5,
+      5.174291938997821e-05
+     ],
+     [
+      3,
+      4,
+      0.0002123336381184598
+     ],
+     [
+      3,
+      5,
+      0.00020593161887870725
+     ],
+     [
+      4,
+      5,
+      5.227090836334533e-05
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.991567554882929,
+    "cluster_sizes": [
+     1,
+     5
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 6,
+   "n_kept": 5,
+   "kept": true,
+   "kept_idx": [
+    40,
+    42,
+    56,
+    79,
+    92
+   ],
+   "full_pi_within_bp": 0.00017022554338952785,
+   "full_dxy_bp": 0.003321927410344931,
+   "inner60_pi_within_bp": 9.087336459470743e-05,
+   "inner60_dxy_bp": 0.0033566373897226214,
+   "inner40_pi_within_bp": 3.89781058506854e-05,
+   "inner40_dxy_bp": 0.0033326421224805715,
+   "inner30_pi_within_bp": 5.1964555681679435e-05,
+   "inner30_dxy_bp": 0.0036783765498027998,
+   "inner20_pi_within_bp": 7.722116602258634e-05,
+   "inner20_dxy_bp": 0.003936019972777138,
+   "central10kb_pi_within_bp": 5.309852036097732e-05,
+   "central10kb_dxy_bp": 0.003638284812043647,
+   "gene": {
+    "n": 5,
+    "pops": [
+     "Mandenka",
+     "Mandenka",
+     "Yoruba",
+     "Mandenka",
+     "BantuKenya"
+    ],
+    "samples": [
+     "HGDP00918",
+     "HGDP00910",
+     "HGDP00938",
+     "HGDP01284",
+     "HGDP01414"
+    ],
+    "mean_pair_bp": 5.1964555681679415e-05,
+    "min_pair_bp": 5.071830712483013e-05,
+    "max_pair_bp": 5.308340952961495e-05,
+    "pair_bp": [
+     [
+      0,
+      1,
+      5.122549019607843e-05
+     ],
+     [
+      0,
+      2,
+      5.174291938997821e-05
+     ],
+     [
+      0,
+      3,
+      5.280978370729735e-05
+     ],
+     [
+      0,
+      4,
+      5.071830712483013e-05
+     ],
+     [
+      1,
+      2,
+      5.174291938997821e-05
+     ],
+     [
+      1,
+      3,
+      5.308340952961495e-05
+     ],
+     [
+      1,
+      4,
+      5.122549019607843e-05
+     ],
+     [
+      2,
+      3,
+      5.308340952961495e-05
+     ],
+     [
+      2,
+      4,
+      5.174291938997821e-05
+     ],
+     [
+      3,
+      4,
+      5.227090836334533e-05
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 1.027474950397348,
+    "cluster_sizes": [
+     1,
+     4
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "20kb_afr10_ge42_chr9_2716000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 47,
+  "s38": 2716000,
+  "e38": 2736000,
+  "ch": "9",
+  "carriers": {
+   "HGDP01094": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01405": {
+    "intact": 0.723404255319149,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00985": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP01029": {
+    "intact": 0.723404255319149,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00456": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01032": {
+    "intact": 0.723404255319149,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP00991": {
+    "intact": 0.723404255319149,
+    "het": 0.0,
+    "pop": "San"
+   },
+   "HGDP01036": {
+    "intact": 0.9361702127659575,
+    "het": 0.0,
+    "pop": "San"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 8,
+   "n_kept": 8,
+   "kept": true,
+   "kept_idx": [
+    6,
+    10,
+    41,
+    59,
+    80,
+    84,
+    86,
+    95
+   ],
+   "full_pi_within_bp": 0.0012943114416885655,
+   "full_dxy_bp": 0.0033512637515581453,
+   "inner60_pi_within_bp": 0.001445159276162939,
+   "inner60_dxy_bp": 0.004614459248985726,
+   "inner40_pi_within_bp": 0.001315825914593259,
+   "inner40_dxy_bp": 0.004740775626576256,
+   "inner30_pi_within_bp": 0.0012512792090272466,
+   "inner30_dxy_bp": 0.004912520541713442,
+   "inner20_pi_within_bp": 0.0009733342408269455,
+   "inner20_dxy_bp": 0.005279184028027824,
+   "central10kb_pi_within_bp": 0.0014638424923442625,
+   "central10kb_dxy_bp": 0.004857829492343422,
+   "gene": {
+    "n": 8,
+    "pops": [
+     "Biaka",
+     "BantuKenya",
+     "Biaka",
+     "San",
+     "Mbuti",
+     "San",
+     "San",
+     "San"
+    ],
+    "samples": [
+     "HGDP01094",
+     "HGDP01405",
+     "HGDP00985",
+     "HGDP01029",
+     "HGDP00456",
+     "HGDP01032",
+     "HGDP00991",
+     "HGDP01036"
+    ],
+    "mean_pair_bp": 0.0012512792090272466,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.002191714836223507,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0016545454545454545
+     ],
+     [
+      0,
+      2,
+      0.0
+     ],
+     [
+      0,
+      3,
+      0.0019627450980392157
+     ],
+     [
+      0,
+      4,
+      0.0
+     ],
+     [
+      0,
+      5,
+      0.0018625730994152045
+     ],
+     [
+      0,
+      6,
+      0.0017738791423001948
+     ],
+     [
+      0,
+      7,
+      0.0008921568627450981
+     ],
+     [
+      1,
+      2,
+      0.0017612903225806453
+     ],
+     [
+      1,
+      3,
+      0.00035477582846003895
+     ],
+     [
+      1,
+      4,
+      0.0018383838383838386
+     ],
+     [
+      1,
+      5,
+      0.0002676470588235294
+     ],
+     [
+      1,
+      6,
+      0.00017738791423001948
+     ],
+     [
+      1,
+      7,
+      0.0019980039920159684
+     ],
+     [
+      2,
+      3,
+      0.0020031446540880503
+     ],
+     [
+      2,
+      4,
+      0.0
+     ],
+     [
+      2,
+      5,
+      0.0019077568134171908
+     ],
+     [
+      2,
+      6,
+      0.0018958333333333334
+     ],
+     [
+      2,
+      7,
+      0.0007631027253668764
+     ],
+     [
+      3,
+      4,
+      0.002039961013645224
+     ],
+     [
+      3,
+      5,
+      0.00017234848484848486
+     ],
+     [
+      3,
+      6,
+      0.00034274952919020717
+     ],
+     [
+      3,
+      7,
+      0.002191714836223507
+     ],
+     [
+      4,
+      5,
+      0.0019399224806201552
+     ],
+     [
+      4,
+      6,
+      0.0019399224806201552
+     ],
+     [
+      4,
+      7,
+      0.000881782945736434
+     ],
+     [
+      5,
+      6,
+      0.0002541899441340782
+     ],
+     [
+      5,
+      7,
+      0.0020800000000000003
+     ],
+     [
+      6,
+      7,
+      0.0020800000000000003
+     ]
+    ],
+    "silhouette_k2": 0.8254105447550797,
+    "between_over_within": 5.649405551617485,
+    "cluster_sizes": [
+     4,
+     4
+    ],
+    "labels": [
+     2,
+     1,
+     2,
+     1,
+     2,
+     1,
+     1,
+     2
+    ],
+    "minor_cluster_size": 4,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  },
+  "ge90": {
+   "n_hom_old": 8,
+   "n_kept": 4,
+   "kept": true,
+   "kept_idx": [
+    6,
+    41,
+    80,
+    95
+   ],
+   "full_pi_within_bp": 0.0007645672061607804,
+   "full_dxy_bp": 0.0036942897689787734,
+   "inner60_pi_within_bp": 0.0007086416717368422,
+   "inner60_dxy_bp": 0.005181290208809955,
+   "inner40_pi_within_bp": 0.0003375101868119897,
+   "inner40_dxy_bp": 0.0055243155566336655,
+   "inner30_pi_within_bp": 0.0004228404223080681,
+   "inner30_dxy_bp": 0.005573353979098777,
+   "inner20_pi_within_bp": 0.00026635821997258253,
+   "inner20_dxy_bp": 0.005830329422970708,
+   "central10kb_pi_within_bp": 0.000554268437878361,
+   "central10kb_dxy_bp": 0.005487128761285348,
+   "gene": {
+    "n": 4,
+    "pops": [
+     "Biaka",
+     "Biaka",
+     "Mbuti",
+     "San"
+    ],
+    "samples": [
+     "HGDP01094",
+     "HGDP00985",
+     "HGDP00456",
+     "HGDP01036"
+    ],
+    "mean_pair_bp": 0.0004228404223080681,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0008921568627450981,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0
+     ],
+     [
+      0,
+      2,
+      0.0
+     ],
+     [
+      0,
+      3,
+      0.0008921568627450981
+     ],
+     [
+      1,
+      2,
+      0.0
+     ],
+     [
+      1,
+      3,
+      0.0007631027253668764
+     ],
+     [
+      2,
+      3,
+      0.000881782945736434
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": NaN,
+    "cluster_sizes": [
+     1,
+     3
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": NaN,
+    "hg_vs_yor_over_within_groups": NaN
+   }
+  }
+ },
+ "34kb_afr10_ge50_chr1_19066000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 81,
+  "s38": 18739506,
+  "e38": 18773506,
+  "ch": "1",
+  "carriers": {
+   "HGDP01033": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 1,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    70
+   ]
+  },
+  "ge90": {
+   "n_hom_old": 1,
+   "n_kept": 1,
+   "kept": false,
+   "kept_idx": [
+    70
+   ]
+  }
+ },
+ "34kb_afr10_ge50_chr2_129332000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 134,
+  "s38": 128574426,
+  "e38": 128608426,
+  "ch": "2",
+  "carriers": {
+   "HGDP01408": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00471": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00944": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP01202": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   },
+   "HGDP00986": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00943": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00994": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP00450": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00463": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00466": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00478": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00460": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00984": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00476": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01414": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00982": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 16,
+   "n_kept": 16,
+   "kept": true,
+   "kept_idx": [
+    2,
+    3,
+    20,
+    23,
+    29,
+    35,
+    37,
+    44,
+    47,
+    49,
+    57,
+    66,
+    68,
+    83,
+    92,
+    96
+   ],
+   "full_pi_within_bp": 0.0008828086309508472,
+   "full_dxy_bp": 0.006146700775553526,
+   "inner60_pi_within_bp": 0.0008088923192909008,
+   "inner60_dxy_bp": 0.006557511491779951,
+   "inner40_pi_within_bp": 0.000864950802355715,
+   "inner40_dxy_bp": 0.005978170882878912,
+   "inner30_pi_within_bp": 0.0009799858575457103,
+   "inner30_dxy_bp": 0.0063310746054470405,
+   "inner20_pi_within_bp": 0.0013836238477419097,
+   "inner20_dxy_bp": 0.006429376190915942,
+   "central10kb_pi_within_bp": 0.0009993197745835523,
+   "central10kb_dxy_bp": 0.006354454309604433,
+   "gene": {
+    "n": 16,
+    "pops": [
+     "BantuKenya",
+     "Mbuti",
+     "Yoruba",
+     "Mandenka",
+     "Biaka",
+     "Yoruba",
+     "BantuSouthAfrica",
+     "Mbuti",
+     "Mbuti",
+     "Biaka",
+     "Mbuti",
+     "Biaka",
+     "Mbuti",
+     "Mbuti",
+     "BantuKenya",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP01408",
+     "HGDP00471",
+     "HGDP00944",
+     "HGDP01202",
+     "HGDP00986",
+     "HGDP00943",
+     "HGDP00994",
+     "HGDP00450",
+     "HGDP00463",
+     "HGDP00466",
+     "HGDP00478",
+     "HGDP00460",
+     "HGDP00984",
+     "HGDP00476",
+     "HGDP01414",
+     "HGDP00982"
+    ],
+    "mean_pair_bp": 0.0009799858575457103,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0018779913540219236,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0010151304616334723
+     ],
+     [
+      0,
+      2,
+      0.001841736694677871
+     ],
+     [
+      0,
+      3,
+      0.001783499961249322
+     ],
+     [
+      0,
+      4,
+      0.0017325428194993411
+     ],
+     [
+      0,
+      5,
+      0.001725721784776903
+     ],
+     [
+      0,
+      6,
+      0.0017695117262591313
+     ],
+     [
+      0,
+      7,
+      5.0557477893118027e-05
+     ],
+     [
+      0,
+      8,
+      0.0009643739385517987
+     ],
+     [
+      0,
+      9,
+      0.0017977111163190373
+     ],
+     [
+      0,
+      10,
+      5.115935262994086e-05
+     ],
+     [
+      0,
+      11,
+      0.0012133794694348327
+     ],
+     [
+      0,
+      12,
+      0.0010111495578623605
+     ],
+     [
+      0,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      0,
+      14,
+      0.001718954248366013
+     ],
+     [
+      0,
+      15,
+      0.000913617415470125
+     ],
+     [
+      1,
+      2,
+      0.0011628219915417147
+     ],
+     [
+      1,
+      3,
+      0.0011122645136485967
+     ],
+     [
+      1,
+      4,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      5,
+      0.0010151304616334723
+     ],
+     [
+      1,
+      6,
+      0.0011079197303921569
+     ],
+     [
+      1,
+      7,
+      0.0010617070357554787
+     ],
+     [
+      1,
+      8,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      9,
+      0.0011166435077968194
+     ],
+     [
+      1,
+      10,
+      0.0010658869847151458
+     ],
+     [
+      1,
+      11,
+      0.0011079197303921569
+     ],
+     [
+      1,
+      12,
+      0.0010575597426470589
+     ],
+     [
+      1,
+      13,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      14,
+      0.0010032806897077896
+     ],
+     [
+      1,
+      15,
+      0.0010617070357554787
+     ],
+     [
+      2,
+      3,
+      0.0002038285669999225
+     ],
+     [
+      2,
+      4,
+      0.0002022299115724721
+     ],
+     [
+      2,
+      5,
+      0.00020463741051976345
+     ],
+     [
+      2,
+      6,
+      0.00020302609232669444
+     ],
+     [
+      2,
+      7,
+      0.0018779913540219236
+     ],
+     [
+      2,
+      8,
+      0.0011079197303921569
+     ],
+     [
+      2,
+      9,
+      0.0003057428504998837
+     ],
+     [
+      2,
+      10,
+      0.0018779913540219236
+     ],
+     [
+      2,
+      11,
+      0.0008628608923884515
+     ],
+     [
+      2,
+      12,
+      0.0011079197303921569
+     ],
+     [
+      2,
+      13,
+      0.0011582797181372549
+     ],
+     [
+      2,
+      14,
+      0.00020065613794155795
+     ],
+     [
+      2,
+      15,
+      0.0010617070357554787
+     ],
+     [
+      3,
+      4,
+      0.00015226956924502085
+     ],
+     [
+      3,
+      5,
+      0.00015287142524994185
+     ],
+     [
+      3,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      3,
+      7,
+      0.00182723483094025
+     ],
+     [
+      3,
+      8,
+      0.0010617070357554787
+     ],
+     [
+      3,
+      9,
+      0.0002557967631497043
+     ],
+     [
+      3,
+      10,
+      0.001841736694677871
+     ],
+     [
+      3,
+      11,
+      0.0008089196462898884
+     ],
+     [
+      3,
+      12,
+      0.0011122645136485967
+     ],
+     [
+      3,
+      13,
+      0.0011122645136485967
+     ],
+     [
+      3,
+      14,
+      0.0001510799632352941
+     ],
+     [
+      3,
+      15,
+      0.0010151304616334723
+     ],
+     [
+      4,
+      5,
+      0.0
+     ],
+     [
+      4,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      4,
+      7,
+      0.0017764783078585765
+     ],
+     [
+      4,
+      8,
+      0.0009605920799692425
+     ],
+     [
+      4,
+      9,
+      0.00015287142524994185
+     ],
+     [
+      4,
+      10,
+      0.001783499961249322
+     ],
+     [
+      4,
+      11,
+      0.0007078046905036524
+     ],
+     [
+      4,
+      12,
+      0.0009605920799692425
+     ],
+     [
+      4,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      4,
+      14,
+      0.0
+     ],
+     [
+      4,
+      15,
+      0.000913617415470125
+     ],
+     [
+      5,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      5,
+      7,
+      0.0017695117262591313
+     ],
+     [
+      5,
+      8,
+      0.0009605920799692425
+     ],
+     [
+      5,
+      9,
+      0.0001540895242559175
+     ],
+     [
+      5,
+      10,
+      0.001783499961249322
+     ],
+     [
+      5,
+      11,
+      0.0007078046905036524
+     ],
+     [
+      5,
+      12,
+      0.0010111495578623605
+     ],
+     [
+      5,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      5,
+      14,
+      0.0
+     ],
+     [
+      5,
+      15,
+      0.000913617415470125
+     ],
+     [
+      6,
+      7,
+      0.0018129595588235294
+     ],
+     [
+      6,
+      8,
+      0.0010575597426470589
+     ],
+     [
+      6,
+      9,
+      0.0002547857087499031
+     ],
+     [
+      6,
+      10,
+      0.00182723483094025
+     ],
+     [
+      6,
+      11,
+      0.0008057598039215686
+     ],
+     [
+      6,
+      12,
+      0.0011036087586785686
+     ],
+     [
+      6,
+      13,
+      0.0011036087586785686
+     ],
+     [
+      6,
+      14,
+      0.00015049210345616845
+     ],
+     [
+      6,
+      15,
+      0.0010071997549019607
+     ],
+     [
+      7,
+      8,
+      0.0010071997549019607
+     ],
+     [
+      7,
+      9,
+      0.0018344571029993025
+     ],
+     [
+      7,
+      10,
+      5.075652308167361e-05
+     ],
+     [
+      7,
+      11,
+      0.0012589996936274508
+     ],
+     [
+      7,
+      12,
+      0.0010534447241931791
+     ],
+     [
+      7,
+      13,
+      0.0010534447241931791
+     ],
+     [
+      7,
+      14,
+      0.0017557412069886319
+     ],
+     [
+      7,
+      15,
+      0.0009064797794117647
+     ],
+     [
+      8,
+      9,
+      0.0010658869847151458
+     ],
+     [
+      8,
+      10,
+      0.0010071997549019607
+     ],
+     [
+      8,
+      11,
+      0.0010575597426470589
+     ],
+     [
+      8,
+      12,
+      0.000999392004863961
+     ],
+     [
+      8,
+      13,
+      0.000999392004863961
+     ],
+     [
+      8,
+      14,
+      0.0009457566810507987
+     ],
+     [
+      8,
+      15,
+      0.0010032806897077896
+     ],
+     [
+      9,
+      10,
+      0.001841736694677871
+     ],
+     [
+      9,
+      11,
+      0.00081531426799969
+     ],
+     [
+      9,
+      12,
+      0.0011166435077968194
+     ],
+     [
+      9,
+      13,
+      0.0011166435077968194
+     ],
+     [
+      9,
+      14,
+      0.0001516724336793541
+     ],
+     [
+      9,
+      15,
+      0.0010191428349996124
+     ],
+     [
+      10,
+      11,
+      0.0012739285437495156
+     ],
+     [
+      10,
+      12,
+      0.0010575597426470589
+     ],
+     [
+      10,
+      13,
+      0.0010575597426470589
+     ],
+     [
+      10,
+      14,
+      0.0017625995710784314
+     ],
+     [
+      10,
+      15,
+      0.0009100346020761245
+     ],
+     [
+      11,
+      12,
+      0.0011036087586785686
+     ],
+     [
+      11,
+      13,
+      0.0011079197303921569
+     ],
+     [
+      11,
+      14,
+      0.0007022964827954529
+     ],
+     [
+      11,
+      15,
+      0.0010111495578623605
+     ],
+     [
+      12,
+      13,
+      0.0010453100158982513
+     ],
+     [
+      12,
+      14,
+      0.000995533348474525
+     ],
+     [
+      12,
+      15,
+      0.0010493616051071592
+     ],
+     [
+      13,
+      14,
+      0.000995533348474525
+     ],
+     [
+      13,
+      15,
+      0.0010493616051071592
+     ],
+     [
+      14,
+      15,
+      0.0008994528043775649
+     ]
+    ],
+    "silhouette_k2": 0.49231459262335747,
+    "between_over_within": 2.125831321742125,
+    "cluster_sizes": [
+     8,
+     8
+    ],
+    "labels": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "minor_cluster_size": 8,
+    "hg_vs_yor_bp": 0.0010026004771894503,
+    "hg_vs_yor_over_within_groups": 1.5874793751545715
+   }
+  },
+  "ge90": {
+   "n_hom_old": 16,
+   "n_kept": 16,
+   "kept": true,
+   "kept_idx": [
+    2,
+    3,
+    20,
+    23,
+    29,
+    35,
+    37,
+    44,
+    47,
+    49,
+    57,
+    66,
+    68,
+    83,
+    92,
+    96
+   ],
+   "full_pi_within_bp": 0.0008828086309508472,
+   "full_dxy_bp": 0.006146700775553526,
+   "inner60_pi_within_bp": 0.0008088923192909008,
+   "inner60_dxy_bp": 0.006557511491779951,
+   "inner40_pi_within_bp": 0.000864950802355715,
+   "inner40_dxy_bp": 0.005978170882878912,
+   "inner30_pi_within_bp": 0.0009799858575457103,
+   "inner30_dxy_bp": 0.0063310746054470405,
+   "inner20_pi_within_bp": 0.0013836238477419097,
+   "inner20_dxy_bp": 0.006429376190915942,
+   "central10kb_pi_within_bp": 0.0009993197745835523,
+   "central10kb_dxy_bp": 0.006354454309604433,
+   "gene": {
+    "n": 16,
+    "pops": [
+     "BantuKenya",
+     "Mbuti",
+     "Yoruba",
+     "Mandenka",
+     "Biaka",
+     "Yoruba",
+     "BantuSouthAfrica",
+     "Mbuti",
+     "Mbuti",
+     "Biaka",
+     "Mbuti",
+     "Biaka",
+     "Mbuti",
+     "Mbuti",
+     "BantuKenya",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP01408",
+     "HGDP00471",
+     "HGDP00944",
+     "HGDP01202",
+     "HGDP00986",
+     "HGDP00943",
+     "HGDP00994",
+     "HGDP00450",
+     "HGDP00463",
+     "HGDP00466",
+     "HGDP00478",
+     "HGDP00460",
+     "HGDP00984",
+     "HGDP00476",
+     "HGDP01414",
+     "HGDP00982"
+    ],
+    "mean_pair_bp": 0.0009799858575457103,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.0018779913540219236,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0010151304616334723
+     ],
+     [
+      0,
+      2,
+      0.001841736694677871
+     ],
+     [
+      0,
+      3,
+      0.001783499961249322
+     ],
+     [
+      0,
+      4,
+      0.0017325428194993411
+     ],
+     [
+      0,
+      5,
+      0.001725721784776903
+     ],
+     [
+      0,
+      6,
+      0.0017695117262591313
+     ],
+     [
+      0,
+      7,
+      5.0557477893118027e-05
+     ],
+     [
+      0,
+      8,
+      0.0009643739385517987
+     ],
+     [
+      0,
+      9,
+      0.0017977111163190373
+     ],
+     [
+      0,
+      10,
+      5.115935262994086e-05
+     ],
+     [
+      0,
+      11,
+      0.0012133794694348327
+     ],
+     [
+      0,
+      12,
+      0.0010111495578623605
+     ],
+     [
+      0,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      0,
+      14,
+      0.001718954248366013
+     ],
+     [
+      0,
+      15,
+      0.000913617415470125
+     ],
+     [
+      1,
+      2,
+      0.0011628219915417147
+     ],
+     [
+      1,
+      3,
+      0.0011122645136485967
+     ],
+     [
+      1,
+      4,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      5,
+      0.0010151304616334723
+     ],
+     [
+      1,
+      6,
+      0.0011079197303921569
+     ],
+     [
+      1,
+      7,
+      0.0010617070357554787
+     ],
+     [
+      1,
+      8,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      9,
+      0.0011166435077968194
+     ],
+     [
+      1,
+      10,
+      0.0010658869847151458
+     ],
+     [
+      1,
+      11,
+      0.0011079197303921569
+     ],
+     [
+      1,
+      12,
+      0.0010575597426470589
+     ],
+     [
+      1,
+      13,
+      0.0010071997549019607
+     ],
+     [
+      1,
+      14,
+      0.0010032806897077896
+     ],
+     [
+      1,
+      15,
+      0.0010617070357554787
+     ],
+     [
+      2,
+      3,
+      0.0002038285669999225
+     ],
+     [
+      2,
+      4,
+      0.0002022299115724721
+     ],
+     [
+      2,
+      5,
+      0.00020463741051976345
+     ],
+     [
+      2,
+      6,
+      0.00020302609232669444
+     ],
+     [
+      2,
+      7,
+      0.0018779913540219236
+     ],
+     [
+      2,
+      8,
+      0.0011079197303921569
+     ],
+     [
+      2,
+      9,
+      0.0003057428504998837
+     ],
+     [
+      2,
+      10,
+      0.0018779913540219236
+     ],
+     [
+      2,
+      11,
+      0.0008628608923884515
+     ],
+     [
+      2,
+      12,
+      0.0011079197303921569
+     ],
+     [
+      2,
+      13,
+      0.0011582797181372549
+     ],
+     [
+      2,
+      14,
+      0.00020065613794155795
+     ],
+     [
+      2,
+      15,
+      0.0010617070357554787
+     ],
+     [
+      3,
+      4,
+      0.00015226956924502085
+     ],
+     [
+      3,
+      5,
+      0.00015287142524994185
+     ],
+     [
+      3,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      3,
+      7,
+      0.00182723483094025
+     ],
+     [
+      3,
+      8,
+      0.0010617070357554787
+     ],
+     [
+      3,
+      9,
+      0.0002557967631497043
+     ],
+     [
+      3,
+      10,
+      0.001841736694677871
+     ],
+     [
+      3,
+      11,
+      0.0008089196462898884
+     ],
+     [
+      3,
+      12,
+      0.0011122645136485967
+     ],
+     [
+      3,
+      13,
+      0.0011122645136485967
+     ],
+     [
+      3,
+      14,
+      0.0001510799632352941
+     ],
+     [
+      3,
+      15,
+      0.0010151304616334723
+     ],
+     [
+      4,
+      5,
+      0.0
+     ],
+     [
+      4,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      4,
+      7,
+      0.0017764783078585765
+     ],
+     [
+      4,
+      8,
+      0.0009605920799692425
+     ],
+     [
+      4,
+      9,
+      0.00015287142524994185
+     ],
+     [
+      4,
+      10,
+      0.001783499961249322
+     ],
+     [
+      4,
+      11,
+      0.0007078046905036524
+     ],
+     [
+      4,
+      12,
+      0.0009605920799692425
+     ],
+     [
+      4,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      4,
+      14,
+      0.0
+     ],
+     [
+      4,
+      15,
+      0.000913617415470125
+     ],
+     [
+      5,
+      6,
+      0.0001516724336793541
+     ],
+     [
+      5,
+      7,
+      0.0017695117262591313
+     ],
+     [
+      5,
+      8,
+      0.0009605920799692425
+     ],
+     [
+      5,
+      9,
+      0.0001540895242559175
+     ],
+     [
+      5,
+      10,
+      0.001783499961249322
+     ],
+     [
+      5,
+      11,
+      0.0007078046905036524
+     ],
+     [
+      5,
+      12,
+      0.0010111495578623605
+     ],
+     [
+      5,
+      13,
+      0.0010111495578623605
+     ],
+     [
+      5,
+      14,
+      0.0
+     ],
+     [
+      5,
+      15,
+      0.000913617415470125
+     ],
+     [
+      6,
+      7,
+      0.0018129595588235294
+     ],
+     [
+      6,
+      8,
+      0.0010575597426470589
+     ],
+     [
+      6,
+      9,
+      0.0002547857087499031
+     ],
+     [
+      6,
+      10,
+      0.00182723483094025
+     ],
+     [
+      6,
+      11,
+      0.0008057598039215686
+     ],
+     [
+      6,
+      12,
+      0.0011036087586785686
+     ],
+     [
+      6,
+      13,
+      0.0011036087586785686
+     ],
+     [
+      6,
+      14,
+      0.00015049210345616845
+     ],
+     [
+      6,
+      15,
+      0.0010071997549019607
+     ],
+     [
+      7,
+      8,
+      0.0010071997549019607
+     ],
+     [
+      7,
+      9,
+      0.0018344571029993025
+     ],
+     [
+      7,
+      10,
+      5.075652308167361e-05
+     ],
+     [
+      7,
+      11,
+      0.0012589996936274508
+     ],
+     [
+      7,
+      12,
+      0.0010534447241931791
+     ],
+     [
+      7,
+      13,
+      0.0010534447241931791
+     ],
+     [
+      7,
+      14,
+      0.0017557412069886319
+     ],
+     [
+      7,
+      15,
+      0.0009064797794117647
+     ],
+     [
+      8,
+      9,
+      0.0010658869847151458
+     ],
+     [
+      8,
+      10,
+      0.0010071997549019607
+     ],
+     [
+      8,
+      11,
+      0.0010575597426470589
+     ],
+     [
+      8,
+      12,
+      0.000999392004863961
+     ],
+     [
+      8,
+      13,
+      0.000999392004863961
+     ],
+     [
+      8,
+      14,
+      0.0009457566810507987
+     ],
+     [
+      8,
+      15,
+      0.0010032806897077896
+     ],
+     [
+      9,
+      10,
+      0.001841736694677871
+     ],
+     [
+      9,
+      11,
+      0.00081531426799969
+     ],
+     [
+      9,
+      12,
+      0.0011166435077968194
+     ],
+     [
+      9,
+      13,
+      0.0011166435077968194
+     ],
+     [
+      9,
+      14,
+      0.0001516724336793541
+     ],
+     [
+      9,
+      15,
+      0.0010191428349996124
+     ],
+     [
+      10,
+      11,
+      0.0012739285437495156
+     ],
+     [
+      10,
+      12,
+      0.0010575597426470589
+     ],
+     [
+      10,
+      13,
+      0.0010575597426470589
+     ],
+     [
+      10,
+      14,
+      0.0017625995710784314
+     ],
+     [
+      10,
+      15,
+      0.0009100346020761245
+     ],
+     [
+      11,
+      12,
+      0.0011036087586785686
+     ],
+     [
+      11,
+      13,
+      0.0011079197303921569
+     ],
+     [
+      11,
+      14,
+      0.0007022964827954529
+     ],
+     [
+      11,
+      15,
+      0.0010111495578623605
+     ],
+     [
+      12,
+      13,
+      0.0010453100158982513
+     ],
+     [
+      12,
+      14,
+      0.000995533348474525
+     ],
+     [
+      12,
+      15,
+      0.0010493616051071592
+     ],
+     [
+      13,
+      14,
+      0.000995533348474525
+     ],
+     [
+      13,
+      15,
+      0.0010493616051071592
+     ],
+     [
+      14,
+      15,
+      0.0008994528043775649
+     ]
+    ],
+    "silhouette_k2": 0.49231459262335747,
+    "between_over_within": 2.125831321742125,
+    "cluster_sizes": [
+     8,
+     8
+    ],
+    "labels": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ],
+    "minor_cluster_size": 8,
+    "hg_vs_yor_bp": 0.0010026004771894503,
+    "hg_vs_yor_over_within_groups": 1.5874793751545715
+   }
+  }
+ },
+ "20kb_afr10_ge42_chr12_78990000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 46,
+  "s38": 78596220,
+  "e38": 78616220,
+  "ch": "12",
+  "carriers": {
+   "HGDP01411": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuKenya"
+   },
+   "HGDP00984": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00913": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mandenka"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    4,
+    68,
+    78
+   ],
+   "full_pi_within_bp": 0.0001373839487773914,
+   "full_dxy_bp": 0.004292785802089126,
+   "inner60_pi_within_bp": 2.9013961605584644e-05,
+   "inner60_dxy_bp": 0.0056716539348804895,
+   "inner40_pi_within_bp": 4.4063231447060446e-05,
+   "inner40_dxy_bp": 0.005548700972224921,
+   "inner30_pi_within_bp": 5.717367853290183e-05,
+   "inner30_dxy_bp": 0.005316212489706471,
+   "inner20_pi_within_bp": 8.709273182957394e-05,
+   "inner20_dxy_bp": 0.004782610794023467,
+   "central10kb_pi_within_bp": 3.500986193293886e-05,
+   "central10kb_dxy_bp": 0.005851297394779106
+  },
+  "ge90": {
+   "n_hom_old": 3,
+   "n_kept": 3,
+   "kept": true,
+   "kept_idx": [
+    4,
+    68,
+    78
+   ],
+   "full_pi_within_bp": 0.0001373839487773914,
+   "full_dxy_bp": 0.004292785802089126,
+   "inner60_pi_within_bp": 2.9013961605584644e-05,
+   "inner60_dxy_bp": 0.0056716539348804895,
+   "inner40_pi_within_bp": 4.4063231447060446e-05,
+   "inner40_dxy_bp": 0.005548700972224921,
+   "inner30_pi_within_bp": 5.717367853290183e-05,
+   "inner30_dxy_bp": 0.005316212489706471,
+   "inner20_pi_within_bp": 8.709273182957394e-05,
+   "inner20_dxy_bp": 0.004782610794023467,
+   "central10kb_pi_within_bp": 3.500986193293886e-05,
+   "central10kb_dxy_bp": 0.005851297394779106
+  }
+ },
+ "20kb_afr10_ge42_chr1_101030000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 33,
+  "s38": 100564444,
+  "e38": 100584444,
+  "ch": "1",
+  "carriers": {},
+  "ge70": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  },
+  "ge90": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  }
+ },
+ "20kb_afr10_ge42_chr16_77200000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 24,
+  "s38": 77166103,
+  "e38": 77186103,
+  "ch": "16",
+  "carriers": {},
+  "ge70": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  },
+  "ge90": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  }
+ },
+ "34kb_afr10_ge50_chr1_64742000": {
+  "source": "heldout20",
+  "derive_ok": false
+ },
+ "34kb_afr10_ge50_chr2_41620000": {
+  "source": "heldout20",
+  "derive_ok": false
+ },
+ "34kb_afr08_ge65_chr16_83872000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 46,
+  "s38": 83838395,
+  "e38": 83872395,
+  "ch": "16",
+  "carriers": {},
+  "ge70": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  },
+  "ge90": {
+   "n_hom_old": 0,
+   "n_kept": 0,
+   "kept": false,
+   "kept_idx": []
+  }
+ },
+ "20kb_afr10_ge42_chr5_57512000": {
+  "source": "heldout20",
+  "derive_ok": true,
+  "n_def": 51,
+  "s38": 58216173,
+  "e38": 58236173,
+  "ch": "5",
+  "carriers": {
+   "HGDP00458": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00940": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Yoruba"
+   },
+   "HGDP00986": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Biaka"
+   },
+   "HGDP00478": {
+    "intact": 0.9803921568627451,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP01081": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00984": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   },
+   "HGDP00909": {
+    "intact": 0.9607843137254902,
+    "het": 0.0392156862745098,
+    "pop": "Mandenka"
+   },
+   "HGDP01030": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "BantuSouthAfrica"
+   },
+   "HGDP00474": {
+    "intact": 1.0,
+    "het": 0.0,
+    "pop": "Mbuti"
+   }
+  },
+  "ge70": {
+   "n_hom_old": 9,
+   "n_kept": 9,
+   "kept": true,
+   "kept_idx": [
+    12,
+    25,
+    29,
+    57,
+    60,
+    68,
+    74,
+    88,
+    93
+   ],
+   "full_pi_within_bp": 0.0004419558067988045,
+   "full_dxy_bp": 0.0042280150667903665,
+   "inner60_pi_within_bp": 0.000158226071837937,
+   "inner60_dxy_bp": 0.0034779319777148584,
+   "inner40_pi_within_bp": 0.00020333566520330028,
+   "inner40_dxy_bp": 0.003217145850550439,
+   "inner30_pi_within_bp": 0.00015066418059050745,
+   "inner30_dxy_bp": 0.0028832738723123317,
+   "inner20_pi_within_bp": 8.674056434209569e-05,
+   "inner20_dxy_bp": 0.0021248535846007124,
+   "central10kb_pi_within_bp": 0.00018399255081200124,
+   "central10kb_dxy_bp": 0.0033914489661034004,
+   "gene": {
+    "n": 9,
+    "pops": [
+     "Biaka",
+     "Yoruba",
+     "Biaka",
+     "Mbuti",
+     "Mbuti",
+     "Mbuti",
+     "Mandenka",
+     "BantuSouthAfrica",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00458",
+     "HGDP00940",
+     "HGDP00986",
+     "HGDP00478",
+     "HGDP01081",
+     "HGDP00984",
+     "HGDP00909",
+     "HGDP01030",
+     "HGDP00474"
+    ],
+    "mean_pair_bp": 0.00015066418059050748,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.00043611111111111113,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002599337748344371
+     ],
+     [
+      0,
+      2,
+      8.840090090090091e-05
+     ],
+     [
+      0,
+      3,
+      8.664459161147904e-05
+     ],
+     [
+      0,
+      4,
+      8.722222222222223e-05
+     ],
+     [
+      0,
+      5,
+      8.840090090090091e-05
+     ],
+     [
+      0,
+      6,
+      0.00026166666666666667
+     ],
+     [
+      0,
+      7,
+      0.00033763440860215055
+     ],
+     [
+      0,
+      8,
+      8.78076062639821e-05
+     ],
+     [
+      1,
+      2,
+      0.00017680180180180182
+     ],
+     [
+      1,
+      3,
+      0.00017328918322295807
+     ],
+     [
+      1,
+      4,
+      0.00017444444444444446
+     ],
+     [
+      1,
+      5,
+      0.00017680180180180182
+     ],
+     [
+      1,
+      6,
+      0.0001756152125279642
+     ],
+     [
+      1,
+      7,
+      0.0004332229580573952
+     ],
+     [
+      1,
+      8,
+      0.0001756152125279642
+     ],
+     [
+      2,
+      3,
+      0.0
+     ],
+     [
+      2,
+      4,
+      0.0
+     ],
+     [
+      2,
+      5,
+      0.0
+     ],
+     [
+      2,
+      6,
+      0.00017922374429223744
+     ],
+     [
+      2,
+      7,
+      0.00026520270270270275
+     ],
+     [
+      2,
+      8,
+      0.0
+     ],
+     [
+      3,
+      4,
+      0.0
+     ],
+     [
+      3,
+      5,
+      0.0
+     ],
+     [
+      3,
+      6,
+      0.0001756152125279642
+     ],
+     [
+      3,
+      7,
+      0.0002599337748344371
+     ],
+     [
+      3,
+      8,
+      0.0
+     ],
+     [
+      4,
+      5,
+      0.0
+     ],
+     [
+      4,
+      6,
+      0.00017680180180180182
+     ],
+     [
+      4,
+      7,
+      0.00026166666666666667
+     ],
+     [
+      4,
+      8,
+      0.0
+     ],
+     [
+      5,
+      6,
+      0.00017922374429223744
+     ],
+     [
+      5,
+      7,
+      0.00026520270270270275
+     ],
+     [
+      5,
+      8,
+      0.0
+     ],
+     [
+      6,
+      7,
+      0.00043611111111111113
+     ],
+     [
+      6,
+      8,
+      0.0001780045351473923
+     ],
+     [
+      7,
+      8,
+      0.0002634228187919463
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.0426845971402985,
+    "cluster_sizes": [
+     1,
+     8
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.00018948103643890126,
+    "hg_vs_yor_over_within_groups": 6.4820289097342645
+   }
+  },
+  "ge90": {
+   "n_hom_old": 9,
+   "n_kept": 9,
+   "kept": true,
+   "kept_idx": [
+    12,
+    25,
+    29,
+    57,
+    60,
+    68,
+    74,
+    88,
+    93
+   ],
+   "full_pi_within_bp": 0.0004419558067988045,
+   "full_dxy_bp": 0.0042280150667903665,
+   "inner60_pi_within_bp": 0.000158226071837937,
+   "inner60_dxy_bp": 0.0034779319777148584,
+   "inner40_pi_within_bp": 0.00020333566520330028,
+   "inner40_dxy_bp": 0.003217145850550439,
+   "inner30_pi_within_bp": 0.00015066418059050745,
+   "inner30_dxy_bp": 0.0028832738723123317,
+   "inner20_pi_within_bp": 8.674056434209569e-05,
+   "inner20_dxy_bp": 0.0021248535846007124,
+   "central10kb_pi_within_bp": 0.00018399255081200124,
+   "central10kb_dxy_bp": 0.0033914489661034004,
+   "gene": {
+    "n": 9,
+    "pops": [
+     "Biaka",
+     "Yoruba",
+     "Biaka",
+     "Mbuti",
+     "Mbuti",
+     "Mbuti",
+     "Mandenka",
+     "BantuSouthAfrica",
+     "Mbuti"
+    ],
+    "samples": [
+     "HGDP00458",
+     "HGDP00940",
+     "HGDP00986",
+     "HGDP00478",
+     "HGDP01081",
+     "HGDP00984",
+     "HGDP00909",
+     "HGDP01030",
+     "HGDP00474"
+    ],
+    "mean_pair_bp": 0.00015066418059050748,
+    "min_pair_bp": 0.0,
+    "max_pair_bp": 0.00043611111111111113,
+    "pair_bp": [
+     [
+      0,
+      1,
+      0.0002599337748344371
+     ],
+     [
+      0,
+      2,
+      8.840090090090091e-05
+     ],
+     [
+      0,
+      3,
+      8.664459161147904e-05
+     ],
+     [
+      0,
+      4,
+      8.722222222222223e-05
+     ],
+     [
+      0,
+      5,
+      8.840090090090091e-05
+     ],
+     [
+      0,
+      6,
+      0.00026166666666666667
+     ],
+     [
+      0,
+      7,
+      0.00033763440860215055
+     ],
+     [
+      0,
+      8,
+      8.78076062639821e-05
+     ],
+     [
+      1,
+      2,
+      0.00017680180180180182
+     ],
+     [
+      1,
+      3,
+      0.00017328918322295807
+     ],
+     [
+      1,
+      4,
+      0.00017444444444444446
+     ],
+     [
+      1,
+      5,
+      0.00017680180180180182
+     ],
+     [
+      1,
+      6,
+      0.0001756152125279642
+     ],
+     [
+      1,
+      7,
+      0.0004332229580573952
+     ],
+     [
+      1,
+      8,
+      0.0001756152125279642
+     ],
+     [
+      2,
+      3,
+      0.0
+     ],
+     [
+      2,
+      4,
+      0.0
+     ],
+     [
+      2,
+      5,
+      0.0
+     ],
+     [
+      2,
+      6,
+      0.00017922374429223744
+     ],
+     [
+      2,
+      7,
+      0.00026520270270270275
+     ],
+     [
+      2,
+      8,
+      0.0
+     ],
+     [
+      3,
+      4,
+      0.0
+     ],
+     [
+      3,
+      5,
+      0.0
+     ],
+     [
+      3,
+      6,
+      0.0001756152125279642
+     ],
+     [
+      3,
+      7,
+      0.0002599337748344371
+     ],
+     [
+      3,
+      8,
+      0.0
+     ],
+     [
+      4,
+      5,
+      0.0
+     ],
+     [
+      4,
+      6,
+      0.00017680180180180182
+     ],
+     [
+      4,
+      7,
+      0.00026166666666666667
+     ],
+     [
+      4,
+      8,
+      0.0
+     ],
+     [
+      5,
+      6,
+      0.00017922374429223744
+     ],
+     [
+      5,
+      7,
+      0.00026520270270270275
+     ],
+     [
+      5,
+      8,
+      0.0
+     ],
+     [
+      6,
+      7,
+      0.00043611111111111113
+     ],
+     [
+      6,
+      8,
+      0.0001780045351473923
+     ],
+     [
+      7,
+      8,
+      0.0002634228187919463
+     ]
+    ],
+    "silhouette_k2": NaN,
+    "between_over_within": 3.0426845971402985,
+    "cluster_sizes": [
+     1,
+     8
+    ],
+    "labels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "minor_cluster_size": 1,
+    "hg_vs_yor_bp": 0.00018948103643890126,
+    "hg_vs_yor_over_within_groups": 6.4820289097342645
+   }
+  }
+ }
+}
