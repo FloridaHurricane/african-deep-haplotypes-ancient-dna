@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443955.svg)](https://doi.org/10.5281/zenodo.25443955)
+
 # Intra-Haplotype Diversity, Sub-Structure, and Ancient Sub-Saharan African Persistence of Deeply Diverged Pan-African Haplotypes
 
 **Author:** Ryan Taylor (Independent Researcher)  
