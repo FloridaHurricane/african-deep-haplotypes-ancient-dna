@@ -1,0 +1,7 @@
+/home/box/ghostdna/venv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/box/ghostdna/venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[M1_widePulse] blocks=1340 modeH=338 t=26s
+[M2_GC] blocks=991 modeH=188 t=67s
+elapsed 66.7

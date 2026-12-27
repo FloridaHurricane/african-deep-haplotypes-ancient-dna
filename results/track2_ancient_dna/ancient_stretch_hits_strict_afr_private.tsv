@@ -1,0 +1,296 @@
+genetic_id	country	locality	date_bp	coverage	assessment	stretch_id	in_34_den	in_33_track1	n_called_all	deep_frac_all	n_called_tv	deep_frac_tv	hit_all	hom_all	hit_tv	hom_tv
+mota.DG	Ethiopia	Mota Cave (Gamo Highlands)	4470	27.1505138	Pass	34kb_afr10_ge50_chr5_99490000	False	True	15	0.4667	4	0.5	True	False	True	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr08_ge65_chr7_50494000	True	False	9	0.5	5	0.5	True	False	True	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr10_57462000	True	False	8	0.5	1	0.5	True	False	False	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr11_574000	False	True	5	0.4	1	0.5	True	False	False	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr11_60460000	True	True	8	0.4375	1	0.5	True	False	False	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr15_60426000	True	False	8	0.5	0		True	False	False	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr17_14566000	True	False	3	0.5	0		True	False	False	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr2_129332000	False	True	8	0.5	2	0.5	True	False	True	False
+I10871.DG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7913	19.709484	Pass	34kb_afr10_ge50_chr7_148796000	False	True	7	0.5	3	0.5	True	False	True	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	0.4	0		True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	20kb_afr10_ge42_chr9_2716000	False	True	7	0.4286	2	0.0	True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr08_ge65_chr1_197776000	True	False	4	0.75	0		True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr08_ge65_chr3_66890000	True	False	4	0.5	0		True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr08_ge65_chr7_50494000	True	False	9	0.7778	5	0.8	True	False	True	True
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr12_132832000	False	True	5	0.4	1	0.0	True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr13_94162000	False	True	12	1.0	3	1.0	True	True	True	True
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr18_77966000	True	True	3	0.6667	1	1.0	True	False	False	False
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr19_50490000	False	True	11	0.6364	2	1.0	True	False	True	True
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr5_59596000	False	True	9	0.7778	4	1.0	True	False	True	True
+ela001.SG	South Africa	Eland Cave (uKhahlamba-Drakensberg Mountains, KwaZulu-Natal Province)	491	11.7283857	Pass	34kb_afr10_ge50_chr8_101694000	True	True	9	0.5556	3	0.3333	True	False	False	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	20kb_afr10_ge42_chr11_134122000	False	True	8	0.875	2	1.0	True	True	True	True
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	20kb_afr10_ge42_chr5_57512000	False	True	5	1.0	0		True	True	False	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	20kb_afr10_ge42_chr9_2716000	False	True	7	0.7143	2	0.5	True	False	True	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr10_66426000	True	True	4	0.75	0		True	False	False	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr11_574000	False	True	6	0.6667	2	0.5	True	False	True	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr15_60426000	True	False	8	0.5	0		True	False	False	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr19_50490000	False	True	11	0.6364	2	1.0	True	False	True	True
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_59596000	False	True	9	0.5556	4	0.5	True	False	True	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	0.5333	4	0.75	True	False	True	False
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr7_148796000	False	True	7	1.0	3	1.0	True	True	True	True
+flo011.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	5540	21.1102	PROVISIONAL_PASS	34kb_afr10_ge50_chr8_122192000	True	False	10	0.8	3	1.0	True	True	True	True
+new001.SG	South Africa	Newcastle (KwaZulu-Natal Province, Oliviershoek)	435	12.4443418	Pass	20kb_afr10_ge42_chr11_134122000	False	True	8	0.375	2	0.5	False	False	True	False
+new001.SG	South Africa	Newcastle (KwaZulu-Natal Province, Oliviershoek)	435	12.4443418	Pass	34kb_afr08_ge65_chr3_66890000	True	False	4	0.5	0		True	False	False	False
+new001.SG	South Africa	Newcastle (KwaZulu-Natal Province, Oliviershoek)	435	12.4443418	Pass	34kb_afr08_ge65_chr7_50494000	True	False	9	0.6667	5	0.4	True	False	True	False
+new001.SG	South Africa	Newcastle (KwaZulu-Natal Province, Oliviershoek)	435	12.4443418	Pass	34kb_afr10_ge50_chr10_57462000	True	False	8	0.625	1	0.0	True	False	False	False
+new001.SG	South Africa	Newcastle (KwaZulu-Natal Province, Oliviershoek)	435	12.4443418	Pass	34kb_afr10_ge50_chr17_14566000	True	False	3	0.6667	0		True	False	False	False
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	20kb_afr10_ge42_chr5_57512000	False	True	5	1.0	0		True	True	False	False
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	34kb_afr10_ge50_chr12_132832000	False	True	5	0.4	1	1.0	True	False	False	False
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	34kb_afr10_ge50_chr19_50490000	False	True	11	0.6364	2	0.0	True	False	False	False
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	34kb_afr10_ge50_chr2_129332000	False	True	8	0.5	2	0.5	True	False	True	False
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_59596000	False	True	9	0.6667	4	1.0	True	False	True	True
+flo003.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	3812	11.1664	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	0.9333	4	1.0	True	True	True	True
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	20kb_afr10_ge42_chr5_57512000	False	True	5	0.6	0		True	False	False	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	20kb_afr10_ge42_chr9_2716000	False	True	7	0.7143	2	0.5	True	False	True	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr10_57462000	True	False	8	0.5	1	0.0	True	False	False	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr11_574000	False	True	5	1.0	1	1.0	True	True	False	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr12_132832000	False	True	5	0.6	1	1.0	True	False	False	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_59596000	False	True	9	0.6667	4	0.75	True	False	True	False
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	0.9333	4	1.0	True	True	True	True
+flo001.SG	South Africa	Matjes River (Western Cape Province, Garden Route District, Bitou Municipality)	7768	11.0342	PROVISIONAL_PASS	34kb_afr10_ge50_chr8_122192000	True	False	10	0.4	3	0.3333	True	False	False	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	20kb_afr10_ge42_chr11_134122000	False	True	8	0.5	2	1.0	True	False	True	True
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	20kb_afr10_ge42_chr9_2716000	False	True	7	0.5714	2	0.5	True	False	True	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr10_57462000	True	False	8	0.75	1	1.0	True	False	False	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr11_60460000	True	True	8	0.5	1	0.0	True	False	False	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr13_94162000	False	True	12	0.5	3	0.6667	True	False	True	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr17_14566000	True	False	3	1.0	0		True	True	False	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	0.4667	4	0.5	True	False	True	False
+flo018.SG	South Africa	Cape St Francis (Eastern Cape, Sarah Baartman, Kouga)	2205	8.692	PROVISIONAL_PASS	34kb_afr10_ge50_chr7_148796000	False	True	7	1.0	3	1.0	True	True	True	True
+flo014.SG	South Africa	Gr. Brak Riv. Cave (Western Cape, Garden Route, Mossel Bay, Great Brak River)	2333	7.7047	PROVISIONAL_PASS	20kb_afr10_ge42_chr5_57512000	False	True	5	0.6	0		True	False	False	False
+flo014.SG	South Africa	Gr. Brak Riv. Cave (Western Cape, Garden Route, Mossel Bay, Great Brak River)	2333	7.7047	PROVISIONAL_PASS	20kb_afr10_ge42_chr9_2716000	False	True	7	0.5714	2	0.0	True	False	False	False
+flo014.SG	South Africa	Gr. Brak Riv. Cave (Western Cape, Garden Route, Mossel Bay, Great Brak River)	2333	7.7047	PROVISIONAL_PASS	34kb_afr10_ge50_chr11_452000	True	False	3	1.0	0		True	True	False	False
+flo014.SG	South Africa	Gr. Brak Riv. Cave (Western Cape, Garden Route, Mossel Bay, Great Brak River)	2333	7.7047	PROVISIONAL_PASS	34kb_afr10_ge50_chr12_132832000	False	True	5	0.4	1	0.0	True	False	False	False
+flo014.SG	South Africa	Gr. Brak Riv. Cave (Western Cape, Garden Route, Mossel Bay, Great Brak River)	2333	7.7047	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	1.0	4	1.0	True	True	True	True
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	20kb_afr10_ge42_chr11_134122000	False	True	8	0.375	2	0.5	False	False	True	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	0.8	0		True	True	False	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	20kb_afr10_ge42_chr9_2716000	False	True	7	0.4286	2	0.5	True	False	True	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	34kb_afr10_ge50_chr13_94162000	False	True	12	0.5	3	0.6667	True	False	True	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	34kb_afr10_ge50_chr15_60426000	True	False	8	0.625	0		True	False	False	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	34kb_afr10_ge50_chr17_14566000	True	False	3	0.6667	0		True	False	False	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	34kb_afr10_ge50_chr19_50490000	False	True	11	0.5455	2	0.5	True	False	True	False
+mfo001.SG	South Africa	Mfongosi (KwaZulu-Natal Province, Tugela River valley)	390	7.18375094	Pass	34kb_afr10_ge50_chr5_99490000	False	True	15	0.6667	4	0.75	True	False	True	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	20kb_afr10_ge42_chr11_134122000	False	True	8	0.25	2	0.5	False	False	True	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	20kb_afr10_ge42_chr5_57512000	False	True	5	0.4	0		True	False	False	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	20kb_afr10_ge42_chr9_2716000	False	True	7	0.7143	2	1.0	True	False	True	True
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	34kb_afr10_ge50_chr11_574000	False	True	6	0.6667	2	0.5	True	False	True	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	34kb_afr10_ge50_chr12_132832000	False	True	5	1.0	1	1.0	True	True	False	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	34kb_afr10_ge50_chr13_94162000	False	True	12	0.4167	3	0.3333	True	False	False	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	34kb_afr10_ge50_chr5_99490000	False	True	15	0.4	4	0.75	True	False	True	False
+flo023.SG	South Africa	Springbokvlakte (Free State, Xhariep, Kopanong)	1445	6.4638	PROVISIONAL_PASS	34kb_afr10_ge50_chr8_122192000	True	False	10	0.6	3	0.3333	True	False	False	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	20kb_afr10_ge42_chr9_2716000	False	True	7	0.8571	2	0.5	True	True	True	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr12_132832000	False	True	5	1.0	1	1.0	True	True	False	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr15_60426000	True	False	8	1.0	0		True	True	False	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr19_50490000	False	True	11	0.5455	2	0.5	True	False	True	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr2_129332000	False	True	8	0.5	2	0.0	True	False	False	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr5_99490000	False	True	14	0.9286	4	1.0	True	True	True	True
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr7_148796000	False	True	6	0.6667	3	0.6667	True	False	True	False
+I10873.SG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3097	4.4325	Pass	34kb_afr10_ge50_chr8_40946000	True	False	6	0.5	2	0.5	True	False	True	False
+UCT473.SG	South Africa	Kasteelberg (Western Cape, West Coast, West Coast Peninsula)	1183	0.94111967	Pass	20kb_afr10_ge42_chr5_57512000	False	True	3	0.6667	0		True	False	False	False
+UCT473.SG	South Africa	Kasteelberg (Western Cape, West Coast, West Coast Peninsula)	1183	0.94111967	Pass	20kb_afr10_ge42_chr9_2716000	False	True	3	0.6667	2	0.5	True	False	True	False
+UCT473.SG	South Africa	Kasteelberg (Western Cape, West Coast, West Coast Peninsula)	1183	0.94111967	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	0.75	1	1.0	True	False	False	False
+UCT473.SG	South Africa	Kasteelberg (Western Cape, West Coast, West Coast Peninsula)	1183	0.94111967	Pass	34kb_afr10_ge50_chr5_99490000	False	True	7	0.4286	2	0.5	True	False	True	False
+UCT473.SG	South Africa	Kasteelberg (Western Cape, West Coast, West Coast Peninsula)	1183	0.94111967	Pass	34kb_afr10_ge50_chr8_122280000	True	True	4	0.5	0		True	False	False	False
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	20kb_afr10_ge42_chr9_2716000	False	True	6	1.0	2	1.0	True	True	True	True
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	34kb_afr08_ge65_chr1_197776000	True	False	4	0.75	0		True	False	False	False
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	34kb_afr08_ge65_chr3_66890000	True	False	4	0.5	0		True	False	False	False
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	34kb_afr10_ge50_chr10_57462000	True	False	8	0.5	1	0.0	True	False	False	False
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	34kb_afr10_ge50_chr2_129332000	False	True	8	0.375	2	0.5	False	False	True	False
+I10874.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	3135	29.8830693	Pass	34kb_afr10_ge50_chr2_157684000	True	False	5	0.4	1	0.0	True	False	False	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	20kb_afr10_ge42_chr9_2716000	False	True	6	0.5	2	1.0	True	False	True	True
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr08_ge65_chr7_88156000	True	True	5	0.6	1	0.0	True	False	False	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr10_ge50_chr10_66426000	True	True	3	1.0	0		True	True	False	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr10_ge50_chr11_574000	False	True	6	0.1667	2	0.5	False	False	True	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.6667	0		True	False	False	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr10_ge50_chr19_50490000	False	True	11	0.5455	2	0.5	True	False	True	False
+I4426.AG	Malawi	Fingira Rockshelter (Rumphi District, Nyika National Park)	2408	8.73709043	Pass	34kb_afr10_ge50_chr5_99490000	False	True	13	1.0	4	1.0	True	True	True	True
+I21475.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	424	5.15152537	Pass	20kb_afr10_ge42_chr11_134122000	False	True	8	0.5	2	0.5	True	False	True	False
+I21475.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	424	5.15152537	Pass	20kb_afr10_ge42_chr5_57512000	False	True	4	0.75	0		True	False	False	False
+I21475.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	424	5.15152537	Pass	34kb_afr10_ge50_chr13_94162000	False	True	10	0.8	3	1.0	True	True	True	True
+I21475.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	424	5.15152537	Pass	34kb_afr10_ge50_chr19_50490000	False	True	11	0.5455	2	0.5	True	False	True	False
+I21475.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	424	5.15152537	Pass	34kb_afr10_ge50_chr8_122280000	True	True	3	0.6667	1	1.0	True	False	False	False
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	20kb_afr10_ge42_chr11_134122000	False	True	7	0.4286	2	1.0	True	False	True	True
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	0.6	0		True	False	False	False
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	20kb_afr10_ge42_chr9_2716000	False	True	4	0.25	2	0.5	False	False	True	False
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.6667	0		True	False	False	False
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	34kb_afr10_ge50_chr5_59596000	False	True	9	0.5556	4	0.5	True	False	True	False
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	34kb_afr10_ge50_chr5_99490000	False	True	13	0.9231	3	1.0	True	True	True	True
+OAK007.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	1379	..	Pass	34kb_afr10_ge50_chr7_148796000	False	True	6	0.3333	2	0.5	False	False	True	False
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	20kb_afr10_ge42_chr11_134122000	False	True	7	0.7143	2	0.0	True	False	False	False
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	20kb_afr10_ge42_chr9_2716000	False	True	6	1.0	2	1.0	True	True	True	True
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	34kb_afr10_ge50_chr10_66426000	True	True	4	0.75	0		True	False	False	False
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	34kb_afr10_ge50_chr19_50490000	False	True	9	0.3333	2	0.5	False	False	True	False
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	34kb_afr10_ge50_chr5_59596000	False	True	8	0.625	3	1.0	True	False	True	True
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	34kb_afr10_ge50_chr8_101694000	True	True	6	0.6667	2	1.0	True	False	True	True
+I8821.AG	Tanzania	Kisese II Rockshelter (Kondoa District)	7070	3.57290949	Pass	34kb_afr10_ge50_chr8_122192000	True	False	9	0.5556	3	0.6667	True	False	True	False
+I19414.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	295	3.22578845	Pass	34kb_afr08_ge65_chr7_50494000	True	False	8	0.375	5	0.4	False	False	True	False
+I19414.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	295	3.22578845	Pass	34kb_afr10_ge50_chr17_14566000	True	False	3	0.6667	0		True	False	False	False
+I19414.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	295	3.22578845	Pass	34kb_afr10_ge50_chr19_50490000	False	True	10	0.4	1	1.0	True	False	False	False
+I12379.AG	Kenya	Emurula Ole Polos Cairns (Narok County)	268	3.67836741	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	0.4	0		True	False	False	False
+I12379.AG	Kenya	Emurula Ole Polos Cairns (Narok County)	268	3.67836741	Pass	20kb_afr10_ge42_chr9_2716000	False	True	5	0.6	2	0.5	True	False	True	False
+I12379.AG	Kenya	Emurula Ole Polos Cairns (Narok County)	268	3.67836741	Pass	34kb_afr10_ge50_chr13_94162000	False	True	7	0.4286	3	0.3333	True	False	False	False
+I12379.AG	Kenya	Emurula Ole Polos Cairns (Narok County)	268	3.67836741	Pass	34kb_afr10_ge50_chr15_60426000	True	False	5	1.0	0		True	True	False	False
+I12379.AG	Kenya	Emurula Ole Polos Cairns (Narok County)	268	3.67836741	Pass	34kb_afr10_ge50_chr8_101694000	True	True	6	0.5	2	0.5	True	False	True	False
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr08_ge65_chr7_88156000	True	True	3	0.6667	1	1.0	True	False	False	False
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.5	0		True	False	False	False
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr10_ge50_chr2_129332000	False	True	6	0.6667	2	1.0	True	False	True	True
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr10_ge50_chr5_59596000	False	True	5	0.6	1	1.0	True	False	False	False
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr10_ge50_chr5_99490000	False	True	11	0.7273	3	1.0	True	False	True	True
+XAR001.AG	Botswana	Xaro (Okavango River Panhandle, 40km northwest of Nqoma)	1100	3.66353044	Pass	34kb_afr10_ge50_chr8_101694000	True	True	6	1.0	2	1.0	True	True	True	True
+I8805.AG	Kenya	Egerton Cave (Nakuru County)	1776	4.1366067	Pass	20kb_afr10_ge42_chr5_57512000	False	True	4	0.75	0		True	False	False	False
+I8805.AG	Kenya	Egerton Cave (Nakuru County)	1776	4.1366067	Pass	34kb_afr10_ge50_chr13_94162000	False	True	8	0.875	2	0.5	True	True	True	False
+I8816.AG	Tanzania	Kilwa (Kilwa District)	500	4.35014457	Pass	34kb_afr10_ge50_chr11_574000	False	True	3	0.6667	1	1.0	True	False	False	False
+I8816.AG	Tanzania	Kilwa (Kilwa District)	500	4.35014457	Pass	34kb_afr10_ge50_chr2_129332000	False	True	6	0.3333	2	0.5	False	False	True	False
+I8816.AG	Tanzania	Kilwa (Kilwa District)	500	4.35014457	Pass	34kb_afr10_ge50_chr5_59596000	False	True	4	0.5	2	1.0	True	False	True	True
+I8816.AG	Tanzania	Kilwa (Kilwa District)	500	4.35014457	Pass	34kb_afr10_ge50_chr5_99490000	False	True	8	0.375	2	0.5	False	False	True	False
+I8874.AG	Kenya	Cole's Burial (Nakuru County)	3241	4.26491019	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	1.0	1	1.0	True	True	False	False
+I8874.AG	Kenya	Cole's Burial (Nakuru County)	3241	4.26491019	Pass	34kb_afr10_ge50_chr2_129332000	False	True	6	0.5	2	0.5	True	False	True	False
+I8809.AG	Kenya	Kisima Farm A5 (Laikipia County, Porcupine Cave)	2967	3.83145105	Pass	34kb_afr10_ge50_chr11_452000	True	False	3	0.6667	0		True	False	False	False
+MOL001.AG	Kenya	Molo Cave (southern Kenya, Central Rift Valley, Mau Escarpment, GoJi3)	1364	2.65181434	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	1.0	0		True	True	False	False
+MOL001.AG	Kenya	Molo Cave (southern Kenya, Central Rift Valley, Mau Escarpment, GoJi3)	1364	2.65181434	Pass	34kb_afr08_ge65_chr3_22870000	True	False	3	0.6667	2	0.5	True	False	True	False
+MOL001.AG	Kenya	Molo Cave (southern Kenya, Central Rift Valley, Mau Escarpment, GoJi3)	1364	2.65181434	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	0.75	1	0.0	True	False	False	False
+MOL001.AG	Kenya	Molo Cave (southern Kenya, Central Rift Valley, Mau Escarpment, GoJi3)	1364	2.65181434	Pass	34kb_afr10_ge50_chr2_129332000	False	True	7	0.2857	2	0.5	False	False	True	False
+I8802.AG	Kenya	Deloraine Farm (Nakuru County)	1011	2.92273163	Pass	34kb_afr10_ge50_chr18_77966000	True	True	3	0.6667	1	1.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	20kb_afr10_ge42_chr11_134122000	False	True	6	0.5	2	0.5	True	False	True	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr08_ge65_chr3_22870000	True	False	3	0.3333	2	0.5	False	False	True	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr11_574000	False	True	5	0.4	2	0.5	True	False	True	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr11_60460000	True	True	7	0.5714	1	0.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr12_132832000	False	True	5	0.4	1	0.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr19_50490000	False	True	10	0.4	1	1.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr5_59596000	False	True	3	0.6667	2	0.5	True	False	True	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr7_148796000	False	True	5	0.4	2	0.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr8_122192000	True	False	5	0.4	1	0.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr8_122280000	True	True	5	0.6	1	0.0	True	False	False	False
+I14001.AG	Tanzania	Lindi	336	5.01595288	Pass	34kb_afr10_ge50_chr8_40946000	True	False	4	0.75	2	0.5	True	False	True	False
+I8814.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2392	2.79409441	Pass	34kb_afr10_ge50_chr11_60460000	True	True	3	0.6667	1	1.0	True	False	False	False
+I8814.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2392	2.79409441	Pass	34kb_afr10_ge50_chr2_188818000	True	True	4	0.75	0		True	False	False	False
+I8814.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2392	2.79409441	Pass	34kb_afr10_ge50_chr8_101694000	True	True	5	0.4	2	0.5	True	False	True	False
+I3726.AG	Tanzania	Luxmanda (Manyara Region, Babati District, UVS40)	3023	2.44520827	Pass	20kb_afr10_ge42_chr11_134122000	False	True	6	0.6667	2	0.5	True	False	True	False
+I3726.AG	Tanzania	Luxmanda (Manyara Region, Babati District, UVS40)	3023	2.44520827	Pass	34kb_afr08_ge65_chr3_66890000	True	False	3	1.0	0		True	True	False	False
+I3726.AG	Tanzania	Luxmanda (Manyara Region, Babati District, UVS40)	3023	2.44520827	Pass	34kb_afr10_ge50_chr8_40946000	True	False	3	0.3333	2	0.5	False	False	True	False
+I8918.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2229	2.7222074	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.5	0		True	False	False	False
+I8918.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2229	2.7222074	Pass	34kb_afr10_ge50_chr2_129332000	False	True	6	0.3333	2	0.5	False	False	True	False
+OAK013.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5752	..	Pass	20kb_afr10_ge42_chr9_2716000	False	True	5	0.8	2	1.0	True	True	True	True
+OAK013.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5752	..	Pass	34kb_afr10_ge50_chr19_50490000	False	True	6	0.8333	1	0.0	True	True	False	False
+OAK013.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5752	..	Pass	34kb_afr10_ge50_chr7_148796000	False	True	6	0.6667	3	0.6667	True	False	True	False
+I8922.AG	Kenya	Rigo Cave (Nakuru County)	2387	3.06959611	Pass	34kb_afr10_ge50_chr5_99490000	False	True	5	0.4	1	0.0	True	False	False	False
+I13762.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2064	2.01708094	Pass	34kb_afr10_ge50_chr2_129332000	False	True	6	0.1667	2	0.5	False	False	True	False
+I13762.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2064	2.01708094	Pass	34kb_afr10_ge50_chr8_122192000	True	False	7	0.5714	2	1.0	True	False	True	True
+I8919.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2233	2.04578934	Pass	34kb_afr10_ge50_chr5_99490000	False	True	6	0.5	1	1.0	True	False	False	False
+I13980.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2587	2.97098656	Pass	34kb_afr10_ge50_chr13_94162000	False	True	4	0.25	2	0.5	False	False	True	False
+I13980.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2587	2.97098656	Pass	34kb_afr10_ge50_chr2_129332000	False	True	7	0.2857	2	0.5	False	False	True	False
+I13980.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2587	2.97098656	Pass	34kb_afr10_ge50_chr8_122280000	True	True	4	1.0	0		True	True	False	False
+I23561.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	508	2.71326889	Pass	20kb_afr10_ge42_chr9_2716000	False	True	3	0.6667	2	1.0	True	False	True	True
+I23561.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	508	2.71326889	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.6667	0		True	False	False	False
+I23561.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	508	2.71326889	Pass	34kb_afr10_ge50_chr5_59596000	False	True	5	0.2	2	0.5	False	False	True	False
+I19401.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	498	2.45192106	Pass	20kb_afr10_ge42_chr9_2716000	False	True	4	0.75	2	0.5	True	False	True	False
+I19401.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	498	2.45192106	Pass	34kb_afr10_ge50_chr11_452000	True	False	3	0.6667	0		True	False	False	False
+I19401.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	498	2.45192106	Pass	34kb_afr10_ge50_chr11_574000	False	True	3	1.0	1	1.0	True	True	False	False
+I19401.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	498	2.45192106	Pass	34kb_afr10_ge50_chr5_99490000	False	True	10	0.4	2	0.5	True	False	True	False
+I19401.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	498	2.45192106	Pass	34kb_afr10_ge50_chr7_148796000	False	True	4	0.25	2	0.5	False	False	True	False
+I13979.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2409	2.80872281	Pass	34kb_afr08_ge65_chr7_50494000	True	False	9	0.4444	5	0.6	True	False	True	False
+I0589.AG	Tanzania	Kuumbi Cave (Kusini District, Zanzibar)	1331	2.14185509	Pass	34kb_afr10_ge50_chr10_57462000	True	False	3	0.6667	1	1.0	True	False	False	False
+I0589.AG	Tanzania	Kuumbi Cave (Kusini District, Zanzibar)	1331	2.14185509	Pass	34kb_afr10_ge50_chr2_129332000	False	True	3	1.0	1	1.0	True	True	False	False
+I0589.AG	Tanzania	Kuumbi Cave (Kusini District, Zanzibar)	1331	2.14185509	Pass	34kb_afr10_ge50_chr8_101694000	True	True	6	0.3333	2	1.0	False	False	True	True
+I8920.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2236	1.86940039	Pass	34kb_afr08_ge65_chr9_130888000	True	False	4	0.5	0		True	False	False	False
+I8920.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2236	1.86940039	Pass	34kb_afr10_ge50_chr12_132832000	False	True	5	0.4	1	0.0	True	False	False	False
+I8920.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2236	1.86940039	Pass	34kb_afr10_ge50_chr2_188818000	True	True	3	0.6667	0		True	False	False	False
+I8920.AG	Kenya	Naivasha Burial Ground (Nakuru County)	2236	1.86940039	Pass	34kb_afr10_ge50_chr7_148796000	False	True	5	0.6	2	0.5	True	False	True	False
+I19413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	440	1.6596778	Pass	34kb_afr10_ge50_chr11_60460000	True	True	4	0.75	1	1.0	True	False	False	False
+I19413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	440	1.6596778	Pass	34kb_afr10_ge50_chr13_94162000	False	True	8	0.375	3	0.6667	False	False	True	False
+I19413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	440	1.6596778	Pass	34kb_afr10_ge50_chr8_122192000	True	False	7	0.5714	1	1.0	True	False	False	False
+I23558.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	550	3.43918379	Pass	20kb_afr10_ge42_chr9_2716000	False	True	4	0.5	1	1.0	True	False	False	False
+I23558.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	550	3.43918379	Pass	34kb_afr08_ge65_chr7_50494000	True	False	8	0.625	4	0.75	True	False	True	False
+I6326.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1230	1.67477897	Pass	20kb_afr10_ge42_chr5_57512000	False	True	5	0.8	0		True	True	False	False
+I6326.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1230	1.67477897	Pass	34kb_afr10_ge50_chr2_129332000	False	True	5	0.4	1	1.0	True	False	False	False
+KPL002.AG	Kenya	Kakapel (western Kenya, Busia County, North Teso, Chelelemuk Hills south of Mount Elgon)	213	1.27564597	Pass	34kb_afr10_ge50_chr19_50490000	False	True	8	0.625	0		True	False	False	False
+KPL002.AG	Kenya	Kakapel (western Kenya, Busia County, North Teso, Chelelemuk Hills south of Mount Elgon)	213	1.27564597	Pass	34kb_afr10_ge50_chr8_122192000	True	False	7	0.4286	1	1.0	True	False	False	False
+KPL002.AG	Kenya	Kakapel (western Kenya, Busia County, North Teso, Chelelemuk Hills south of Mount Elgon)	213	1.27564597	Pass	34kb_afr10_ge50_chr8_122280000	True	True	3	0.6667	0		True	False	False	False
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr08_ge65_chr3_66890000	True	False	4	0.5	0		True	False	False	False
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr10_ge50_chr11_60460000	True	True	4	0.5	0		True	False	False	False
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr10_ge50_chr5_59596000	False	True	3	1.0	2	1.0	True	True	True	True
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr10_ge50_chr5_99490000	False	True	6	0.5	2	1.0	True	False	True	True
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr10_ge50_chr8_101694000	True	True	5	0.6	2	0.0	True	False	False	False
+I2298.AG	Tanzania	Makangale Cave (Zanzibar, Pemba Island)	590	2.02486792	Pass	34kb_afr10_ge50_chr8_122192000	True	False	4	0.5	0		True	False	False	False
+I8808.AG	Kenya	Jawuoyo Rockshelter (Kisumu County)	1786	1.54256026	Pass	34kb_afr10_ge50_chr15_60426000	True	False	4	0.5	0		True	False	False	False
+I8808.AG	Kenya	Jawuoyo Rockshelter (Kisumu County)	1786	1.54256026	Pass	34kb_afr10_ge50_chr5_99490000	False	True	7	0.4286	1	0.0	True	False	False	False
+I17413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	358	1.92556136	Pass	34kb_afr10_ge50_chr13_94162000	False	True	5	0.4	1	0.0	True	False	False	False
+I17413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	358	1.92556136	Pass	34kb_afr10_ge50_chr15_60426000	True	False	4	1.0	0		True	True	False	False
+I17413.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	358	1.92556136	Pass	34kb_afr10_ge50_chr8_40946000	True	False	4	0.5	1	1.0	True	False	False	False
+I12381.AG	Kenya	Laikipia District Burial Site (Laikipia County)	604	1.00628955	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.8333	0		True	True	False	False
+I17409.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	679	1.80547765	Pass	34kb_afr10_ge50_chr11_574000	False	True	4	0.5	1	1.0	True	False	False	False
+I17409.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	679	1.80547765	Pass	34kb_afr10_ge50_chr12_132832000	False	True	3	1.0	1	1.0	True	True	False	False
+I7944.AG	Tanzania	Songo Mnara (Kilwa District, Songo Mnara Island)	314	1.12265011	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	0.75	1	0.0	True	False	False	False
+I7944.AG	Tanzania	Songo Mnara (Kilwa District, Songo Mnara Island)	314	1.12265011	Pass	34kb_afr10_ge50_chr13_94162000	False	True	7	0.4286	3	0.3333	True	False	False	False
+I13872.AG	Kenya	Makwasinyi (Taita-Taveta)	150	0.95089077	Pass	34kb_afr08_ge65_chr7_50494000	True	False	4	0.5	2	0.0	True	False	False	False
+I13872.AG	Kenya	Makwasinyi (Taita-Taveta)	150	0.95089077	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	0.75	1	0.0	True	False	False	False
+I13872.AG	Kenya	Makwasinyi (Taita-Taveta)	150	0.95089077	Pass	34kb_afr10_ge50_chr15_54534000	True	True	3	1.0	1	1.0	True	True	False	False
+I13872.AG	Kenya	Makwasinyi (Taita-Taveta)	150	0.95089077	Pass	34kb_afr10_ge50_chr8_122280000	True	True	3	0.6667	1	1.0	True	False	False	False
+I6332.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1112	0.99560418	Pass	34kb_afr10_ge50_chr13_94162000	False	True	3	1.0	1	1.0	True	True	False	False
+I6336.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1049	0.99920914	Pass	34kb_afr10_ge50_chr15_60426000	True	False	3	0.6667	0		True	False	False	False
+I17402.AG	Kenya	Makwasinyi (Taita-Taveta)	150	1.69765409	Pass	34kb_afr10_ge50_chr11_60460000	True	True	4	0.75	1	1.0	True	False	False	False
+I17402.AG	Kenya	Makwasinyi (Taita-Taveta)	150	1.69765409	Pass	34kb_afr10_ge50_chr12_132832000	False	True	3	0.6667	1	0.0	True	False	False	False
+I17402.AG	Kenya	Makwasinyi (Taita-Taveta)	150	1.69765409	Pass	34kb_afr10_ge50_chr15_54534000	True	True	3	0.6667	2	1.0	True	False	True	True
+I17402.AG	Kenya	Makwasinyi (Taita-Taveta)	150	1.69765409	Pass	34kb_afr10_ge50_chr2_129332000	False	True	4	0.5	1	1.0	True	False	False	False
+I17402.AG	Kenya	Makwasinyi (Taita-Taveta)	150	1.69765409	Pass	34kb_afr10_ge50_chr8_101694000	True	True	6	0.5	2	1.0	True	False	True	True
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	20kb_afr10_ge42_chr11_134122000	False	True	6	0.5	2	0.5	True	False	True	False
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	20kb_afr10_ge42_chr9_2716000	False	True	3	1.0	2	1.0	True	True	True	True
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	34kb_afr10_ge50_chr13_94162000	False	True	4	0.75	2	1.0	True	False	True	True
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	34kb_afr10_ge50_chr15_60426000	True	False	3	0.6667	0		True	False	False	False
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	34kb_afr10_ge50_chr5_99490000	False	True	5	1.0	3	1.0	True	True	True	True
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	34kb_afr10_ge50_chr7_148796000	False	True	4	0.5	1	1.0	True	False	False	False
+OAK012.AG	South Africa	Oakhurst Rockshelter (Western Cape, Garden Route District Municipality, George Local Municipality)	5681	..	Pass	34kb_afr10_ge50_chr8_101694000	True	True	5	0.4	2	0.5	True	False	True	False
+I12533.AG	Kenya	Prette John's Gully (Nakuru County)	3954	0.91765011	Pass	34kb_afr10_ge50_chr2_129332000	False	True	7	0.1429	2	0.5	False	False	True	False
+I6255.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1138	0.94198963	Pass	34kb_afr08_ge65_chr7_50494000	True	False	4	0.5	2	0.5	True	False	True	False
+I18519.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1100	1.35291868	Pass	34kb_afr08_ge65_chr3_22870000	True	False	3	0.6667	1	0.0	True	False	False	False
+I6337.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1238	0.90278967	Pass	20kb_afr10_ge42_chr5_57512000	False	True	3	0.6667	0		True	False	False	False
+I10719.AG	Kenya	Njoro River Cave II (Nakuru County)	1969	1.24241921	Pass	34kb_afr10_ge50_chr2_129332000	False	True	5	0.2	2	0.5	False	False	True	False
+I6338.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1239	0.88038907	Pass	20kb_afr10_ge42_chr5_57512000	False	True	4	0.75	0		True	False	False	False
+I6338.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1239	0.88038907	Pass	34kb_afr10_ge50_chr2_129332000	False	True	3	1.0	1	1.0	True	True	False	False
+I6338.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1239	0.88038907	Pass	34kb_afr10_ge50_chr8_40946000	True	False	3	0.6667	1	1.0	True	False	False	False
+I13875.AG	Kenya	Makwasinyi (Taita-Taveta)	204	0.79422043	Pass	34kb_afr10_ge50_chr15_60426000	True	False	5	0.6	0		True	False	False	False
+I13875.AG	Kenya	Makwasinyi (Taita-Taveta)	204	0.79422043	Pass	34kb_afr10_ge50_chr2_129332000	False	True	4	0.5	1	1.0	True	False	False	False
+I13875.AG	Kenya	Makwasinyi (Taita-Taveta)	204	0.79422043	Pass	34kb_afr10_ge50_chr8_101694000	True	True	4	0.5	2	1.0	True	False	True	True
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr08_ge65_chr7_50494000	True	False	4	0.75	3	0.6667	True	False	True	False
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr10_ge50_chr13_94162000	False	True	5	0.6	3	0.3333	True	False	False	False
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr10_ge50_chr15_60426000	True	False	5	0.6	0		True	False	False	False
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr10_ge50_chr19_50490000	False	True	5	0.4	1	0.0	True	False	False	False
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr10_ge50_chr2_129332000	False	True	5	0.4	2	0.5	True	False	True	False
+I10872.AG	Cameroon	Shum Laka (Northwest, Mezam, Santa)	7771	0.7645	Pass	34kb_afr10_ge50_chr5_99490000	False	True	7	0.8571	1	1.0	True	True	False	False
+I14781.AG	Kenya	Makwasinyi (Taita-Taveta)	105	0.77393692	Pass	20kb_afr10_ge42_chr9_2716000	False	True	3	1.0	0		True	True	False	False
+I14781.AG	Kenya	Makwasinyi (Taita-Taveta)	105	0.77393692	Pass	34kb_afr10_ge50_chr19_50490000	False	True	4	0.5	0		True	False	False	False
+I14781.AG	Kenya	Makwasinyi (Taita-Taveta)	105	0.77393692	Pass	34kb_afr10_ge50_chr5_59596000	False	True	3	1.0	1	1.0	True	True	False	False
+I14781.AG	Kenya	Makwasinyi (Taita-Taveta)	105	0.77393692	Pass	34kb_afr10_ge50_chr8_101694000	True	True	5	0.4	2	0.5	True	False	True	False
+I13611.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	500	0.78700705	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	0.5	1	1.0	True	False	False	False
+I13611.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	500	0.78700705	Pass	34kb_afr10_ge50_chr8_101694000	True	True	5	1.0	2	1.0	True	True	True	True
+KIN004.AG	Democratic Republic of the Congo	Kindoki (Kongo Central Province, 95km southwest of Kinshasa and 10km northwest of Kisantu)	207	0.96707134	Pass	34kb_afr10_ge50_chr7_148796000	False	True	3	1.0	2	1.0	True	True	True	True
+KIN004.AG	Democratic Republic of the Congo	Kindoki (Kongo Central Province, 95km southwest of Kinshasa and 10km northwest of Kisantu)	207	0.96707134	Pass	34kb_afr10_ge50_chr8_101694000	True	True	4	0.25	2	0.5	False	False	True	False
+I19415.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	525	0.75435997	Pass	34kb_afr10_ge50_chr15_54534000	True	True	3	0.6667	2	1.0	True	False	True	True
+I19415.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	525	0.75435997	Pass	34kb_afr10_ge50_chr19_50490000	False	True	7	0.5714	1	0.0	True	False	False	False
+I19415.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	525	0.75435997	Pass	34kb_afr10_ge50_chr7_148796000	False	True	3	0.6667	1	1.0	True	False	False	False
+I6324.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1127	0.70777368	Pass	34kb_afr10_ge50_chr15_60426000	True	False	6	0.5	0		True	False	False	False
+LUK001.AG	Kenya	Lukenya Hill (southern Kenya, Athi-Kapiti Plains, GvJm 202)	3499	0.74908029	Pass	34kb_afr10_ge50_chr7_148796000	False	True	4	0.25	2	0.5	False	False	True	False
+I19384.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	425	0.6613812	Pass	34kb_afr10_ge50_chr19_50490000	False	True	5	0.6	1	1.0	True	False	False	False
+I13978.AG	Tanzania	Gishimangeda Cave (Karatu District, Eyasi Basin)	2273	0.63351929	Pass	20kb_afr10_ge42_chr9_2716000	False	True	2	0.5	2	0.5	False	False	True	False
+I12384.AG	Kenya	Ol Kalou (Nyandarua County)	1654	0.5653841	Pass	20kb_afr10_ge42_chr9_2716000	False	True	3	1.0	2	1.0	True	True	True	True
+I6331.AG	Sudan	Kulubnarti 21-R-2 (Nubia, Batn El Hajar, R Cemetery)	1125	0.54674142	Pass	34kb_afr08_ge65_chr3_22870000	True	False	3	0.6667	1	0.0	True	False	False	False
+I6331.AG	Sudan	Kulubnarti 21-R-2 (Nubia, Batn El Hajar, R Cemetery)	1125	0.54674142	Pass	34kb_afr10_ge50_chr8_101694000	True	True	3	0.6667	1	1.0	True	False	False	False
+KIN002.AG	Democratic Republic of the Congo	Kindoki (Kongo Central Province, 95km southwest of Kinshasa and 10km northwest of Kisantu)	201	0.62835086	Pass	34kb_afr10_ge50_chr12_132832000	False	True	4	1.0	1	1.0	True	True	False	False
+KIN002.AG	Democratic Republic of the Congo	Kindoki (Kongo Central Province, 95km southwest of Kinshasa and 10km northwest of Kisantu)	201	0.62835086	Pass	34kb_afr10_ge50_chr5_99490000	False	True	3	0.6667	1	0.0	True	False	False	False
+I12398.AG	Kenya	Rigo Cave (Nakuru County)	2593	0.51364242	MERGE_PASS	34kb_afr10_ge50_chr8_122280000	True	True	3	1.0	0		True	True	False	False
+I7934.AG	Kenya	Manda (Lamu)	428	0.51161659	Pass	34kb_afr10_ge50_chr5_59596000	False	True	3	0.6667	1	1.0	True	False	False	False
+I7942.AG	Kenya	Manda (Lamu)	407	0.49450783	Pass	34kb_afr10_ge50_chr15_60426000	True	False	3	1.0	0		True	True	False	False
+I7942.AG	Kenya	Manda (Lamu)	407	0.49450783	Pass	34kb_afr10_ge50_chr5_59596000	False	True	4	0.75	2	1.0	True	False	True	True
+I7942.AG	Kenya	Manda (Lamu)	407	0.49450783	Pass	34kb_afr10_ge50_chr8_101694000	True	True	4	1.0	1	1.0	True	True	False	False
+I19381.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	210	0.46859441	Pass	34kb_afr10_ge50_chr12_132832000	False	True	3	1.0	1	1.0	True	True	False	False
+I19381.AG	Kenya	Mtwapa (Coast Provincei, Kilifi County, Mtwapa Town)	210	0.46859441	Pass	34kb_afr10_ge50_chr2_129332000	False	True	4	1.0	1	1.0	True	True	False	False
+I6334.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1102	0.42325786	Pass	34kb_afr10_ge50_chr15_60426000	True	False	4	0.75	0		True	False	False	False
+I6334.AG	Sudan	Kulubnarti 21-S-46 (Nubia, Batn El Hajar, S Cemetery)	1102	0.42325786	Pass	34kb_afr10_ge50_chr2_129332000	False	True	3	1.0	1	1.0	True	True	False	False
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	20kb_afr10_ge42_chr9_2716000	False	True	7	0.4286	2	1.0	True	False	True	True
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	34kb_afr10_ge50_chr10_66426000	True	True	4	1.0	0		True	True	False	False
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	34kb_afr10_ge50_chr12_132832000	False	True	5	0.6	1	1.0	True	False	False	False
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	34kb_afr10_ge50_chr5_59596000	False	True	9	0.5556	4	0.75	True	False	True	False
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	34kb_afr10_ge50_chr7_148796000	False	True	7	0.7143	3	1.0	True	False	True	True
+baa001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	1888	14.5169284	Questionable	34kb_afr10_ge50_chr8_122192000	True	False	10	0.6	3	0.3333	True	False	False	False
+bab001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	2037	0.3729	PROVISIONAL_CRITICAL	34kb_afr10_ge50_chr11_574000	False	True	3	1.0	1	1.0	True	True	False	False
+bab001.SG	South Africa	Ballito Bay (KwaZulu-Natal Province, iLembe District, KwaDukuza Municipality)	2037	0.3729	PROVISIONAL_CRITICAL	34kb_afr10_ge50_chr8_101694000	True	True	5	1.0	1	1.0	True	True	False	False

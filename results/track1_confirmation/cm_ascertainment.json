@@ -1,0 +1,222 @@
+{
+ "real": {
+  "median_cM": {
+   "HGDP_intact_50": 0.011130000000000001,
+   "subset28": 0.00809,
+   "HGDP50_minus_28": 0.024460000000000003,
+   "RD35": 0.02068,
+   "U54": 0.021525
+  },
+  "median_kb": {
+   "HGDP_intact_50": 34.0,
+   "subset28": 34.0,
+   "RD35": 32.88,
+   "U54": 36.065
+  },
+  "median_cM_per_Mb": {
+   "subset28": 0.2578,
+   "HGDP50_minus_28": 0.7194,
+   "RD35": 0.5062,
+   "U54": 0.5400499999999999
+  },
+  "MW_cM_28_vs_HGDP50minus28_p": 0.011693988472470992,
+  "note": "HGDP_intact_50/28 cM is measured on the fixed catalog window (34 or 20 kb); RD35/U54 cM is measured on uncensored tract spans."
+ },
+ "sim": {
+  "M1_widePulse": {
+   "n_all": 1340,
+   "median_cM_all_detected": 0.022816580500000003,
+   "n_modeH": 338,
+   "median_cM_modeH": 0.014266572,
+   "median_cM_non_modeH": 0.026467765000000004,
+   "MW_modeH_vs_non_p": 1.544238371928922e-40,
+   "median_kb_all": 47.494,
+   "median_kb_modeH": 41.3185,
+   "KS_modeH_vs_real28_p": 0.0031897511351558568,
+   "MW_modeH_vs_real28_p": 0.004215874486560095,
+   "KS_all_vs_real28_p": 1.3914694968418303e-06,
+   "modeH_cM_by_min_hom": {
+    "2": {
+     "n": 338,
+     "median_cM": 0.014266572
+    },
+    "3": {
+     "n": 209,
+     "median_cM": 0.012384566
+    },
+    "4": {
+     "n": 148,
+     "median_cM": 0.011794131
+    },
+    "5": {
+     "n": 108,
+     "median_cM": 0.010774126500000002
+    },
+    "6": {
+     "n": 79,
+     "median_cM": 0.010871424
+    },
+    "7": {
+     "n": 48,
+     "median_cM": 0.0104344265
+    }
+   }
+  },
+  "M2_GC": {
+   "n_all": 991,
+   "median_cM_all_detected": 0.026471502000000004,
+   "n_modeH": 188,
+   "median_cM_modeH": 0.015420887999999999,
+   "median_cM_non_modeH": 0.029869637999999997,
+   "MW_modeH_vs_non_p": 2.614317980771094e-30,
+   "median_kb_all": 53.657,
+   "median_kb_modeH": 42.94,
+   "KS_modeH_vs_real28_p": 0.003972452519947503,
+   "MW_modeH_vs_real28_p": 0.003302012958693844,
+   "KS_all_vs_real28_p": 1.3030610198512674e-08,
+   "modeH_cM_by_min_hom": {
+    "2": {
+     "n": 188,
+     "median_cM": 0.015420887999999999
+    },
+    "3": {
+     "n": 103,
+     "median_cM": 0.014076066
+    },
+    "4": {
+     "n": 69,
+     "median_cM": 0.010593504
+    },
+    "5": {
+     "n": 48,
+     "median_cM": 0.01001498
+    },
+    "6": {
+     "n": 35,
+     "median_cM": 0.009483600000000002
+    },
+    "7": {
+     "n": 19,
+     "median_cM": 0.009127184
+    }
+   }
+  },
+  "M3_2demeGhost": {
+   "n_all": 1283,
+   "median_cM_all_detected": 0.021546287,
+   "n_modeH": 329,
+   "median_cM_modeH": 0.01399834,
+   "median_cM_non_modeH": 0.0248229685,
+   "MW_modeH_vs_non_p": 3.9245296336615854e-38,
+   "median_kb_all": 46.029,
+   "median_kb_modeH": 41.055,
+   "KS_modeH_vs_real28_p": 0.0010663311149231602,
+   "MW_modeH_vs_real28_p": 0.0024291964909765834,
+   "KS_all_vs_real28_p": 5.274480088039318e-07,
+   "modeH_cM_by_min_hom": {
+    "2": {
+     "n": 329,
+     "median_cM": 0.01399834
+    },
+    "3": {
+     "n": 227,
+     "median_cM": 0.012734189999999998
+    },
+    "4": {
+     "n": 153,
+     "median_cM": 0.01211352
+    },
+    "5": {
+     "n": 115,
+     "median_cM": 0.011614038
+    },
+    "6": {
+     "n": 77,
+     "median_cM": 0.011547865
+    },
+    "7": {
+     "n": 52,
+     "median_cM": 0.011203559500000002
+    }
+   }
+  },
+  "M4_twoWave": {
+   "n_all": 1167,
+   "median_cM_all_detected": 0.017171448000000002,
+   "n_modeH": 431,
+   "median_cM_modeH": 0.013529744000000002,
+   "median_cM_non_modeH": 0.020426121000000002,
+   "MW_modeH_vs_non_p": 3.8441761168777496e-28,
+   "median_kb_all": 41.651,
+   "median_kb_modeH": 40.233,
+   "KS_modeH_vs_real28_p": 0.005438317988109125,
+   "MW_modeH_vs_real28_p": 0.00790679478244876,
+   "KS_all_vs_real28_p": 5.676341651121751e-05,
+   "modeH_cM_by_min_hom": {
+    "2": {
+     "n": 431,
+     "median_cM": 0.013529744000000002
+    },
+    "3": {
+     "n": 283,
+     "median_cM": 0.0126
+    },
+    "4": {
+     "n": 200,
+     "median_cM": 0.012180985499999998
+    },
+    "5": {
+     "n": 145,
+     "median_cM": 0.011351655
+    },
+    "6": {
+     "n": 107,
+     "median_cM": 0.010861619999999999
+    },
+    "7": {
+     "n": 78,
+     "median_cM": 0.010091107000000002
+    }
+   }
+  },
+  "M4b_protracted": {
+   "n_all": 1291,
+   "median_cM_all_detected": 0.02081784,
+   "n_modeH": 358,
+   "median_cM_modeH": 0.014109186999999999,
+   "median_cM_non_modeH": 0.024553422000000005,
+   "MW_modeH_vs_non_p": 5.365978736573531e-37,
+   "median_kb_all": 44.729,
+   "median_kb_modeH": 39.3685,
+   "KS_modeH_vs_real28_p": 0.001732303684052161,
+   "MW_modeH_vs_real28_p": 0.0030322963597282033,
+   "KS_all_vs_real28_p": 2.8574947984665633e-06,
+   "modeH_cM_by_min_hom": {
+    "2": {
+     "n": 358,
+     "median_cM": 0.014109186999999999
+    },
+    "3": {
+     "n": 242,
+     "median_cM": 0.013098680000000001
+    },
+    "4": {
+     "n": 166,
+     "median_cM": 0.012652943000000002
+    },
+    "5": {
+     "n": 119,
+     "median_cM": 0.012333835999999999
+    },
+    "6": {
+     "n": 89,
+     "median_cM": 0.012856371
+    },
+    "7": {
+     "n": 63,
+     "median_cM": 0.010753632
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+.venv/
+scratch/
+judge_review*/
+build-notes/
+personal-diagrams/
+*.npz
+*.pkl
+*.vcf
+*.vcf.gz
+__pycache__/
+*.html
